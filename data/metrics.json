@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-24T01:28:54Z",
+  "generated": "2026-12-01T04:26:44Z",
   "works_count": 41,
-  "cited_by_count": 392,
-  "h_index": 9,
-  "i10_index": 9,
+  "cited_by_count": 395,
+  "h_index": 10,
+  "i10_index": 10,
   "counts_by_year": [
     {
       "year": 2010,
@@ -28,7 +28,7 @@
     {
       "year": 2014,
       "works_count": 0,
-      "cited_by_count": 12
+      "cited_by_count": 11
     },
     {
       "year": 2015,
@@ -43,7 +43,7 @@
     {
       "year": 2017,
       "works_count": 0,
-      "cited_by_count": 14
+      "cited_by_count": 13
     },
     {
       "year": 2018,
@@ -63,7 +63,7 @@
     {
       "year": 2021,
       "works_count": 2,
-      "cited_by_count": 6
+      "cited_by_count": 7
     },
     {
       "year": 2022,
@@ -73,12 +73,12 @@
     {
       "year": 2023,
       "works_count": 0,
-      "cited_by_count": 19
+      "cited_by_count": 18
     },
     {
       "year": 2024,
       "works_count": 6,
-      "cited_by_count": 23
+      "cited_by_count": 22
     },
     {
       "year": 2025,
@@ -88,7 +88,7 @@
     {
       "year": 2026,
       "works_count": 15,
-      "cited_by_count": 128
+      "cited_by_count": 133
     }
   ],
   "by_year_role": [
@@ -180,7 +180,7 @@
   ],
   "charted_works_count": 39,
   "first_or_senior_count": 17,
-  "preprint_count": 10,
+  "preprint_count": 9,
   "openalex_works_count": 81,
   "openalex_author_id": "A5080035458",
   "openalex_counts_by_year": [
@@ -202,7 +202,7 @@
     {
       "year": 2014,
       "works_count": 0,
-      "cited_by_count": 12
+      "cited_by_count": 11
     },
     {
       "year": 2015,
@@ -217,7 +217,7 @@
     {
       "year": 2017,
       "works_count": 0,
-      "cited_by_count": 14
+      "cited_by_count": 13
     },
     {
       "year": 2018,
@@ -237,7 +237,7 @@
     {
       "year": 2021,
       "works_count": 22,
-      "cited_by_count": 6
+      "cited_by_count": 7
     },
     {
       "year": 2022,
@@ -247,12 +247,12 @@
     {
       "year": 2023,
       "works_count": 0,
-      "cited_by_count": 19
+      "cited_by_count": 18
     },
     {
       "year": 2024,
       "works_count": 11,
-      "cited_by_count": 23
+      "cited_by_count": 22
     },
     {
       "year": 2025,
@@ -262,7 +262,7 @@
     {
       "year": 2026,
       "works_count": 17,
-      "cited_by_count": 127
+      "cited_by_count": 133
     }
   ],
   "adjusted_for_hidden": false,

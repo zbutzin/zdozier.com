@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-24T01:28:54Z",
+  "generated": "2026-12-01T04:26:44Z",
   "works": [
     {
       "id": "manual:wiley-environmental-health-nursing-chapter",
@@ -585,6 +585,124 @@
       "first_seen": "2026-10-09",
       "alt_ids": [],
       "openalex_id": "W7167846090"
+    },
+    {
+      "id": "10.1016/j.ymgme.2026.110332",
+      "doi": "10.1016/j.ymgme.2026.110332",
+      "title": "Differential COVID-19 outcomes across lysosomal disorders",
+      "authors": [
+        {
+          "given": "Blake K.",
+          "family": "Byer",
+          "name": "Blake K. Byer",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Byer, B. K."
+        },
+        {
+          "given": "Zachary",
+          "family": "Butzin-Dozier",
+          "name": "Zachary Butzin-Dozier",
+          "is_me": true,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Butzin-Dozier, Z."
+        },
+        {
+          "given": "Brenda M.",
+          "family": "McGrath",
+          "name": "Brenda M. McGrath",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "McGrath, B. M."
+        },
+        {
+          "given": "Joseph",
+          "family": "Muenzer",
+          "name": "Joseph Muenzer",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Muenzer, J."
+        },
+        {
+          "given": "Lorne",
+          "family": "Clarke",
+          "name": "Lorne Clarke",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Clarke, L."
+        },
+        {
+          "given": "Melissa A.",
+          "family": "Haendel",
+          "name": "Melissa A. Haendel",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Haendel, M. A."
+        },
+        {
+          "given": "Shawn T.",
+          "family": "O'Neil",
+          "name": "Shawn T. O'Neil",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "O'Neil, S. T."
+        }
+      ],
+      "author_count": 7,
+      "my_position": 2,
+      "role": "coauthor",
+      "year": 2026,
+      "date": "2026-11-01",
+      "venue": "Molecular Genetics and Metabolism",
+      "volume": null,
+      "issue": null,
+      "pages": "110332",
+      "type": "article",
+      "status": "published",
+      "status_note": null,
+      "url": "https://doi.org/10.1016/j.ymgme.2026.110332",
+      "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2026/06/24/2026.06.22.26356274.full.pdf",
+      "pmid": "43109798",
+      "pmcid": "PMC13321181",
+      "cited_by": 0,
+      "versions": [
+        {
+          "doi": "10.64898/2026.06.22.26356274",
+          "server": "medRxiv",
+          "url": "https://doi.org/10.64898/2026.06.22.26356274",
+          "year": 2026,
+          "date": "2026-06-24"
+        }
+      ],
+      "topics": [
+        "covid"
+      ],
+      "contribution": null,
+      "featured": false,
+      "code_url": null,
+      "sources": [
+        "orcid",
+        "openalex",
+        "crossref",
+        "europepmc"
+      ],
+      "first_seen": "2026-10-09",
+      "alt_ids": [],
+      "openalex_id": "W7165812738"
     },
     {
       "id": "10.1002/art.70361",
@@ -1173,7 +1291,7 @@
       "oa_url": null,
       "pmid": "42497651",
       "pmcid": "PMC13445364",
-      "cited_by": 3,
+      "cited_by": 4,
       "versions": [
         {
           "doi": "10.1101/2025.04.22.25326224",
@@ -2133,116 +2251,6 @@
       "openalex_id": "W7170923009"
     },
     {
-      "id": "10.64898/2026.06.22.26356274",
-      "doi": "10.64898/2026.06.22.26356274",
-      "title": "Differential COVID-19 Outcomes Across Lysosomal Disorders",
-      "authors": [
-        {
-          "given": "Blake K.",
-          "family": "Byer",
-          "name": "Blake K. Byer",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0009-0002-1597-2198",
-          "suffix": null,
-          "apa": "Byer, B. K."
-        },
-        {
-          "given": "Zachary",
-          "family": "Butzin-Dozier",
-          "name": "Zachary Butzin-Dozier",
-          "is_me": true,
-          "is_group": false,
-          "orcid": "0000-0001-6419-0008",
-          "suffix": null,
-          "apa": "Butzin-Dozier, Z."
-        },
-        {
-          "given": "Brenda M.",
-          "family": "McGrath",
-          "name": "Brenda M. McGrath",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0000-0003-4208-1059",
-          "suffix": null,
-          "apa": "McGrath, B. M."
-        },
-        {
-          "given": "Joseph",
-          "family": "Muenzer",
-          "name": "Joseph Muenzer",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0000-0002-4035-6592",
-          "suffix": null,
-          "apa": "Muenzer, J."
-        },
-        {
-          "given": "Lorne",
-          "family": "Clarke",
-          "name": "Lorne Clarke",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0000-0003-0512-7281",
-          "suffix": null,
-          "apa": "Clarke, L."
-        },
-        {
-          "given": "Melissa A.",
-          "family": "Haendel",
-          "name": "Melissa A. Haendel",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0000-0001-9114-8737",
-          "suffix": null,
-          "apa": "Haendel, M. A."
-        },
-        {
-          "given": "Shawn T.",
-          "family": "O'Neil",
-          "name": "Shawn T. O'Neil",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0000-0001-6220-7080",
-          "suffix": null,
-          "apa": "O'Neil, S. T."
-        }
-      ],
-      "author_count": 7,
-      "my_position": 2,
-      "role": "coauthor",
-      "year": 2026,
-      "date": "2026-06-24",
-      "venue": "medRxiv",
-      "volume": null,
-      "issue": null,
-      "pages": null,
-      "type": "preprint",
-      "status": "preprint",
-      "status_note": null,
-      "url": "https://doi.org/10.64898/2026.06.22.26356274",
-      "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2026/06/24/2026.06.22.26356274.full.pdf",
-      "pmid": "42396310",
-      "pmcid": "PMC13321181",
-      "cited_by": 0,
-      "versions": [],
-      "topics": [
-        "covid"
-      ],
-      "contribution": null,
-      "featured": false,
-      "code_url": null,
-      "sources": [
-        "orcid",
-        "openalex",
-        "crossref",
-        "europepmc"
-      ],
-      "first_seen": "2026-10-09",
-      "alt_ids": [],
-      "openalex_id": "W7165812738"
-    },
-    {
       "id": "10.64898/2026.04.06.26350259",
       "doi": "10.64898/2026.04.06.26350259",
       "title": "Causal Machine Learning for Comparative Effectiveness of GLP-1 RA versus SGLT2i in Heart Failure Using Real-World EHR Data",
@@ -2314,7 +2322,7 @@
       "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2026/04/07/2026.04.06.26350259.full.pdf",
       "pmid": null,
       "pmcid": null,
-      "cited_by": 1,
+      "cited_by": 0,
       "versions": [],
       "topics": [
         "causal-ml"
@@ -2853,7 +2861,7 @@
       "oa_url": null,
       "pmid": null,
       "pmcid": null,
-      "cited_by": 3,
+      "cited_by": 5,
       "versions": [],
       "topics": [
         "causal-ml"
@@ -4489,7 +4497,7 @@
       "oa_url": null,
       "pmid": "39965021",
       "pmcid": "PMC11882089",
-      "cited_by": 9,
+      "cited_by": 10,
       "versions": [
         {
           "doi": "10.1101/2024.03.21.24304684",
@@ -5458,7 +5466,7 @@
       "oa_url": "https://bmcmedicine.biomedcentral.com/counter/pdf/10.1186/s12916-024-03655-x",
       "pmid": "39380062",
       "pmcid": "PMC11462648",
-      "cited_by": 25,
+      "cited_by": 24,
       "versions": [
         {
           "doi": "10.1101/2024.02.05.24302352",
@@ -5927,7 +5935,7 @@
       "oa_url": null,
       "pmid": "39321500",
       "pmcid": "PMC11462169",
-      "cited_by": 12,
+      "cited_by": 13,
       "versions": [],
       "topics": [
         "causal-ml",
@@ -6098,7 +6106,7 @@
       "oa_url": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-53322-accepted.pdf",
       "pmid": "39146534",
       "pmcid": "PMC11364083",
-      "cited_by": 21,
+      "cited_by": 22,
       "versions": [
         {
           "doi": "10.1101/2023.07.27.23293272",
@@ -7333,7 +7341,7 @@
       "oa_url": "https://www.mdpi.com/2079-6382/10/1/2/pdf?version=1608805768",
       "pmid": "33374513",
       "pmcid": "PMC7822171",
-      "cited_by": 15,
+      "cited_by": 14,
       "versions": [],
       "topics": [
         "hiv-id"
@@ -7413,7 +7421,7 @@
       "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3213033/",
       "pmid": "20439794",
       "pmcid": "PMC3213033",
-      "cited_by": 169,
+      "cited_by": 168,
       "versions": [],
       "topics": [
         "child-health"
