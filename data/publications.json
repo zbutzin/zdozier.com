@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T04:26:44Z",
+  "generated": "2026-12-08T03:21:13Z",
   "works": [
     {
       "id": "manual:wiley-environmental-health-nursing-chapter",
@@ -677,7 +677,7 @@
       "url": "https://doi.org/10.1016/j.ymgme.2026.110332",
       "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2026/06/24/2026.06.22.26356274.full.pdf",
       "pmid": "43109798",
-      "pmcid": "PMC13321181",
+      "pmcid": null,
       "cited_by": 0,
       "versions": [
         {
@@ -2441,7 +2441,7 @@
       "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2026/03/06/2026.03.06.26347799.full.pdf",
       "pmid": "41867235",
       "pmcid": "PMC13004077",
-      "cited_by": 2,
+      "cited_by": 3,
       "versions": [],
       "topics": [
         "digital-health"
@@ -3790,7 +3790,7 @@
       "oa_url": "https://formative.jmir.org/2025/1/e67585/PDF",
       "pmid": "40409746",
       "pmcid": "PMC12144471",
-      "cited_by": 8,
+      "cited_by": 9,
       "versions": [
         {
           "doi": "10.1101/2024.10.07.24315026",
@@ -4666,7 +4666,7 @@
       "oa_url": "https://drc.bmj.com/content/13/1/e004536.full.pdf",
       "pmid": "39904520",
       "pmcid": "PMC11795369",
-      "cited_by": 12,
+      "cited_by": 14,
       "versions": [],
       "topics": [
         "covid"
@@ -5197,7 +5197,7 @@
       "oa_url": "https://www.nature.com/articles/s41467-024-55801-x.pdf",
       "pmid": "39788996",
       "pmcid": "PMC11718192",
-      "cited_by": 14,
+      "cited_by": 15,
       "versions": [
         {
           "doi": "10.1101/2024.05.10.24307069",
@@ -6795,7 +6795,7 @@
       "oa_url": "https://bmcpublichealth.biomedcentral.com/track/pdf/10.1186/s12889-022-13073-4",
       "pmid": "35395759",
       "pmcid": "PMC8991794",
-      "cited_by": 13,
+      "cited_by": 14,
       "versions": [
         {
           "doi": "10.21203/rs.3.rs-455696/v1",

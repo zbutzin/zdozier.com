@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-01T04:26:31Z",
-  "finished": "2026-12-01T04:26:45Z",
+  "started": "2026-12-08T03:20:31Z",
+  "finished": "2026-12-08T03:21:14Z",
   "ok": true,
   "sources": {
     "orcid": {
@@ -8,7 +8,7 @@
       "count": 46,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-01T04:26:31Z",
+      "fetched_at": "2026-12-08T03:20:31Z",
       "requests": 3
     },
     "openalex": {
@@ -16,7 +16,7 @@
       "count": 46,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-01T04:26:32Z",
+      "fetched_at": "2026-12-08T03:20:31Z",
       "requests": 2
     },
     "europepmc": {
@@ -24,7 +24,7 @@
       "count": 45,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-01T04:26:33Z",
+      "fetched_at": "2026-12-08T03:20:32Z",
       "requests": 1
     },
     "crossref": {
@@ -32,23 +32,23 @@
       "count": 34,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-01T04:26:38Z",
-      "requests": 7
+      "fetched_at": "2026-12-08T03:21:03Z",
+      "requests": 6
     },
     "reporter": {
       "ok": true,
       "count": 1,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-01T04:26:40Z",
+      "fetched_at": "2026-12-08T03:21:08Z",
       "requests": 4
     },
     "github": {
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-01T04:26:44Z",
+      "fetched_at": "2026-12-08T03:21:12Z",
       "requests": 1
     }
   },
@@ -61,23 +61,10 @@
     "version link 10.2337/figshare.33894268 <-> 10.2337/doc26-0057 (crossref-relation) not applied: two published DOIs (10.2337/doc26-0057, 10.2337/figshare.33894268)",
     "version link 10.2337/figshare.33894268.v1 <-> 10.2337/doc26-0057 (crossref-relation) not applied: two published DOIs (10.2337/doc26-0057, 10.2337/figshare.33894268.v1)",
     "manual entry manual:singh-arthritis-rheumatology matches discovered work 10.1002/art.70361 (Arthritis & Rheumatology); the discovered record is used and the manual entry can be removed",
-    "found only by name search, please confirm: 10.2337/doc26-0057 \"Risk Factors for Incident Diabetes After SARS-CoV-2 Infection Across Variant Eras: Findings From the National Clinical Cohort Collaborative (N3C) COVID-19 Enclave\" (crossref)"
+    "found only by name search, please confirm: 10.2337/doc26-0057 \"Risk Factors for Incident Diabetes After SARS-CoV-2 Infection Across Variant Eras: Findings From the National Clinical Cohort Collaborative (N3C) COVID-19 Enclave\" (crossref)",
+    "software.include lists 'LongCOVID' but no such public repo"
   ],
-  "promoted_works": [
-    {
-      "id": "10.1016/j.ymgme.2026.110332",
-      "title": "Differential COVID-19 outcomes across lysosomal disorders",
-      "venue": "Molecular Genetics and Metabolism",
-      "year": 2026,
-      "sources": [
-        "orcid",
-        "openalex",
-        "crossref",
-        "europepmc"
-      ],
-      "previous_id": "10.64898/2026.06.22.26356274"
-    }
-  ],
+  "promoted_works": [],
   "sanity_guard": {
     "tripped": false,
     "previous": 41,
@@ -90,7 +77,7 @@
     "visible_works": 41,
     "hidden_works": 2,
     "grants": 3,
-    "repos_shown": 4
+    "repos_shown": 3
   },
   "version_links": [
     {
@@ -221,12 +208,12 @@
     }
   ],
   "fetch": {
-    "started": "2026-12-01T04:26:31Z",
-    "finished": "2026-12-01T04:26:44Z"
+    "started": "2026-12-08T03:20:31Z",
+    "finished": "2026-12-08T03:21:13Z"
   },
   "merge": {
-    "started": "2026-12-01T04:26:44Z",
-    "finished": "2026-12-01T04:26:45Z",
-    "today": "2026-12-01"
+    "started": "2026-12-08T03:21:13Z",
+    "finished": "2026-12-08T03:21:14Z",
+    "today": "2026-12-08"
   }
 }

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T04:26:44Z",
+  "generated": "2026-12-08T03:21:13Z",
   "works_count": 41,
-  "cited_by_count": 395,
+  "cited_by_count": 401,
   "h_index": 10,
   "i10_index": 10,
   "counts_by_year": [
@@ -78,7 +78,7 @@
     {
       "year": 2024,
       "works_count": 6,
-      "cited_by_count": 22
+      "cited_by_count": 23
     },
     {
       "year": 2025,
@@ -88,7 +88,7 @@
     {
       "year": 2026,
       "works_count": 15,
-      "cited_by_count": 133
+      "cited_by_count": 138
     }
   ],
   "by_year_role": [
@@ -181,7 +181,7 @@
   "charted_works_count": 39,
   "first_or_senior_count": 17,
   "preprint_count": 9,
-  "openalex_works_count": 81,
+  "openalex_works_count": 80,
   "openalex_author_id": "A5080035458",
   "openalex_counts_by_year": [
     {
@@ -251,8 +251,8 @@
     },
     {
       "year": 2024,
-      "works_count": 11,
-      "cited_by_count": 22
+      "works_count": 10,
+      "cited_by_count": 23
     },
     {
       "year": 2025,
@@ -262,7 +262,7 @@
     {
       "year": 2026,
       "works_count": 17,
-      "cited_by_count": 133
+      "cited_by_count": 138
     }
   ],
   "adjusted_for_hidden": false,

@@ -1,15 +1,15 @@
 {
   "source": "openalex",
-  "fetched_at": "2026-12-01T04:26:32Z",
+  "fetched_at": "2026-12-08T03:20:31Z",
   "filter": "author.orcid:0000-0001-6419-0008",
   "author": {
     "id": "A5080035458",
     "display_name": "Zachary Butzin-Dozier",
     "orcid": "0000-0001-6419-0008",
-    "works_count": 81,
-    "cited_by_count": 395,
+    "works_count": 80,
+    "cited_by_count": 401,
     "summary_stats": {
-      "2yr_mean_citedness": 3.090909090909091,
+      "2yr_mean_citedness": 3.4,
       "h_index": 10,
       "i10_index": 10
     },
@@ -94,9 +94,9 @@
       },
       {
         "year": 2024,
-        "works_count": 11,
-        "oa_works_count": 10,
-        "cited_by_count": 22
+        "works_count": 10,
+        "oa_works_count": 9,
+        "cited_by_count": 23
       },
       {
         "year": 2025,
@@ -108,205 +108,12 @@
         "year": 2026,
         "works_count": 17,
         "oa_works_count": 16,
-        "cited_by_count": 133
+        "cited_by_count": 138
       }
     ],
-    "updated_date": "2026-11-30T11:46:03"
+    "updated_date": "2026-12-07T09:39:41"
   },
   "works": [
-    {
-      "id": "W4396577947",
-      "doi": "10.2196/54622",
-      "title": "Harnessing Consumer Wearable Digital Biomarkers for Individualized Recognition of Postpartum Depression Using the All of Us Research Program Data Set: Cross-Sectional Study",
-      "publication_year": 2024,
-      "publication_date": "2024-05-02",
-      "type": "article",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/38696234",
-      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11099816",
-      "primary_location": {
-        "id": "doi:10.2196/54622",
-        "doi": "10.2196/54622",
-        "landing_page_url": "https://doi.org/10.2196/54622",
-        "pdf_url": "https://mhealth.jmir.org/2024/1/e54622/PDF",
-        "is_oa": true,
-        "version": "publishedVersion",
-        "source": "JMIR mhealth and uhealth",
-        "source_type": "journal"
-      },
-      "best_oa_location": {
-        "id": "doi:10.2196/54622",
-        "doi": "10.2196/54622",
-        "landing_page_url": "https://doi.org/10.2196/54622",
-        "pdf_url": "https://mhealth.jmir.org/2024/1/e54622/PDF",
-        "is_oa": true,
-        "version": "publishedVersion",
-        "source": "JMIR mhealth and uhealth",
-        "source_type": "journal"
-      },
-      "locations": [
-        {
-          "id": "doi:10.2196/54622",
-          "doi": "10.2196/54622",
-          "landing_page_url": "https://doi.org/10.2196/54622",
-          "pdf_url": "https://mhealth.jmir.org/2024/1/e54622/PDF",
-          "is_oa": true,
-          "version": "publishedVersion",
-          "source": "JMIR mhealth and uhealth",
-          "source_type": "journal"
-        },
-        {
-          "id": "doi:10.2196/preprints.54622",
-          "doi": "10.2196/preprints.54622",
-          "landing_page_url": "https://doi.org/10.2196/preprints.54622",
-          "pdf_url": null,
-          "is_oa": false,
-          "version": "submittedVersion",
-          "source": null,
-          "source_type": null
-        },
-        {
-          "id": "doi:10.1101/2023.10.13.23296965",
-          "doi": "10.1101/2023.10.13.23296965",
-          "landing_page_url": "https://doi.org/10.1101/2023.10.13.23296965",
-          "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2023/10/14/2023.10.13.23296965.full.pdf",
-          "is_oa": true,
-          "version": "submittedVersion",
-          "source": "medRxiv",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmh:oai:pubmedcentral.nih.gov:11099816",
-          "doi": null,
-          "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11099816",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": "publishedVersion",
-          "source": "PubMed Central",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmid:38696234",
-          "doi": null,
-          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38696234",
-          "pdf_url": null,
-          "is_oa": false,
-          "version": "publishedVersion",
-          "source": "PubMed",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmh:oai:pubmedcentral.nih.gov:10593061",
-          "doi": null,
-          "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10593061",
-          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593061/pdf/nihpp-2023.10.13.23296965v1.pdf",
-          "is_oa": true,
-          "version": "submittedVersion",
-          "source": "PubMed Central",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmid:37873471",
-          "doi": null,
-          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/37873471",
-          "pdf_url": null,
-          "is_oa": false,
-          "version": "submittedVersion",
-          "source": "PubMed",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmh:oai:doaj.org/article:ca3c47d0b41d4b9bbb60f160092e45c0",
-          "doi": null,
-          "landing_page_url": "https://doaj.org/article/ca3c47d0b41d4b9bbb60f160092e45c0",
-          "pdf_url": null,
-          "is_oa": false,
-          "version": "submittedVersion",
-          "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
-          "source_type": "repository"
-        }
-      ],
-      "authorships": [
-        {
-          "position": "first",
-          "author_id": "A5085274034",
-          "display_name": "Eric G. Hurwitz",
-          "raw_author_name": "Eric Hurwitz",
-          "orcid": "0000-0002-6581-7754"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5080035458",
-          "display_name": "Zachary Butzin-Dozier",
-          "raw_author_name": "Zachary Butzin-Dozier",
-          "orcid": "0000-0001-6419-0008"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5073857898",
-          "display_name": "Hiral Master",
-          "raw_author_name": "Hiral Master",
-          "orcid": "0000-0003-0019-3087"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5014471765",
-          "display_name": "Shawn Thomas O'Neil",
-          "raw_author_name": "Shawn T. O’Neil",
-          "orcid": "0000-0001-6220-7080"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5039048947",
-          "display_name": "Anita Walden",
-          "raw_author_name": "Anita Walden",
-          "orcid": "0000-0002-3327-7423"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5013664352",
-          "display_name": "Michelle Holko",
-          "raw_author_name": "Michelle Holko",
-          "orcid": "0000-0001-9325-4082"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5002618601",
-          "display_name": "Rena C. Patel",
-          "raw_author_name": "Rena C. Patel",
-          "orcid": "0000-0001-9893-5856"
-        },
-        {
-          "position": "last",
-          "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
-          "raw_author_name": "Melissa A. Haendel",
-          "orcid": "0000-0001-9114-8737"
-        }
-      ],
-      "cited_by_count": 45,
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 28
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 12
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 5
-        }
-      ],
-      "biblio": {
-        "volume": "12",
-        "issue": null,
-        "first_page": "e54622",
-        "last_page": "e54622"
-      },
-      "is_retracted": false,
-      "is_paratext": false
-    },
     {
       "id": "W2111183751",
       "doi": "10.1001/archpediatrics.2010.54",
@@ -466,6 +273,199 @@
         "issue": "5",
         "first_page": "438",
         "last_page": "443"
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W4396577947",
+      "doi": "10.2196/54622",
+      "title": "Harnessing Consumer Wearable Digital Biomarkers for Individualized Recognition of Postpartum Depression Using the All of Us Research Program Data Set: Cross-Sectional Study",
+      "publication_year": 2024,
+      "publication_date": "2024-05-02",
+      "type": "article",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/38696234",
+      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11099816",
+      "primary_location": {
+        "id": "doi:10.2196/54622",
+        "doi": "10.2196/54622",
+        "landing_page_url": "https://doi.org/10.2196/54622",
+        "pdf_url": "https://mhealth.jmir.org/2024/1/e54622/PDF",
+        "is_oa": true,
+        "version": "publishedVersion",
+        "source": "JMIR mhealth and uhealth",
+        "source_type": "journal"
+      },
+      "best_oa_location": {
+        "id": "doi:10.2196/54622",
+        "doi": "10.2196/54622",
+        "landing_page_url": "https://doi.org/10.2196/54622",
+        "pdf_url": "https://mhealth.jmir.org/2024/1/e54622/PDF",
+        "is_oa": true,
+        "version": "publishedVersion",
+        "source": "JMIR mhealth and uhealth",
+        "source_type": "journal"
+      },
+      "locations": [
+        {
+          "id": "doi:10.2196/54622",
+          "doi": "10.2196/54622",
+          "landing_page_url": "https://doi.org/10.2196/54622",
+          "pdf_url": "https://mhealth.jmir.org/2024/1/e54622/PDF",
+          "is_oa": true,
+          "version": "publishedVersion",
+          "source": "JMIR mhealth and uhealth",
+          "source_type": "journal"
+        },
+        {
+          "id": "doi:10.2196/preprints.54622",
+          "doi": "10.2196/preprints.54622",
+          "landing_page_url": "https://doi.org/10.2196/preprints.54622",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": null,
+          "source_type": null
+        },
+        {
+          "id": "doi:10.1101/2023.10.13.23296965",
+          "doi": "10.1101/2023.10.13.23296965",
+          "landing_page_url": "https://doi.org/10.1101/2023.10.13.23296965",
+          "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2023/10/14/2023.10.13.23296965.full.pdf",
+          "is_oa": true,
+          "version": "submittedVersion",
+          "source": "medRxiv",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmh:oai:pubmedcentral.nih.gov:11099816",
+          "doi": null,
+          "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11099816",
+          "pdf_url": null,
+          "is_oa": true,
+          "version": "publishedVersion",
+          "source": "PubMed Central",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmid:38696234",
+          "doi": null,
+          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38696234",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "publishedVersion",
+          "source": "PubMed",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmh:oai:pubmedcentral.nih.gov:10593061",
+          "doi": null,
+          "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10593061",
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593061/pdf/nihpp-2023.10.13.23296965v1.pdf",
+          "is_oa": true,
+          "version": "submittedVersion",
+          "source": "PubMed Central",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmid:37873471",
+          "doi": null,
+          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/37873471",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "PubMed",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmh:oai:doaj.org/article:ca3c47d0b41d4b9bbb60f160092e45c0",
+          "doi": null,
+          "landing_page_url": "https://doaj.org/article/ca3c47d0b41d4b9bbb60f160092e45c0",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5085274034",
+          "display_name": "Eric G. Hurwitz",
+          "raw_author_name": "Eric Hurwitz",
+          "orcid": "0000-0002-6581-7754"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5073857898",
+          "display_name": "Hiral Master",
+          "raw_author_name": "Hiral Master",
+          "orcid": "0000-0003-0019-3087"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5014471765",
+          "display_name": "Shawn Thomas O'Neil",
+          "raw_author_name": "Shawn T O'Neil",
+          "orcid": "0000-0001-6220-7080"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5039048947",
+          "display_name": "Anita Walden",
+          "raw_author_name": "Anita Walden",
+          "orcid": "0000-0002-3327-7423"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5013664352",
+          "display_name": "Michelle Holko",
+          "raw_author_name": "Michelle Holko",
+          "orcid": "0000-0001-9325-4082"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5002618601",
+          "display_name": "Rena C. Patel",
+          "raw_author_name": "Rena C Patel",
+          "orcid": "0000-0001-9893-5856"
+        },
+        {
+          "position": "last",
+          "author_id": "A5064320417",
+          "display_name": "Melissa Anne Haendel",
+          "raw_author_name": "Melissa A Haendel",
+          "orcid": "0000-0001-9114-8737"
+        }
+      ],
+      "cited_by_count": 45,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 28
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 12
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 5
+        }
+      ],
+      "biblio": {
+        "volume": "12",
+        "issue": null,
+        "first_page": "e54622",
+        "last_page": "e54622"
       },
       "is_retracted": false,
       "is_paratext": false
@@ -657,7 +657,7 @@
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M. Colford",
+          "raw_author_name": "John M. Colford Jr.",
           "orcid": "0000-0002-3288-6956"
         },
         {
@@ -1284,6 +1284,141 @@
       "is_paratext": false
     },
     {
+      "id": "W7134135067",
+      "doi": "10.64898/2026.03.06.26347799",
+      "title": "Population differences in wearable device wear time: Rescuing data to address biases and advance health equity",
+      "publication_year": 2026,
+      "publication_date": "2026-03-06",
+      "type": "preprint",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/41867235",
+      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13004077",
+      "primary_location": {
+        "id": "doi:10.64898/2026.03.06.26347799",
+        "doi": "10.64898/2026.03.06.26347799",
+        "landing_page_url": "https://doi.org/10.64898/2026.03.06.26347799",
+        "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2026/03/06/2026.03.06.26347799.full.pdf",
+        "is_oa": true,
+        "version": "submittedVersion",
+        "source": "medRxiv",
+        "source_type": "repository"
+      },
+      "best_oa_location": {
+        "id": "doi:10.64898/2026.03.06.26347799",
+        "doi": "10.64898/2026.03.06.26347799",
+        "landing_page_url": "https://doi.org/10.64898/2026.03.06.26347799",
+        "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2026/03/06/2026.03.06.26347799.full.pdf",
+        "is_oa": true,
+        "version": "submittedVersion",
+        "source": "medRxiv",
+        "source_type": "repository"
+      },
+      "locations": [
+        {
+          "id": "doi:10.64898/2026.03.06.26347799",
+          "doi": "10.64898/2026.03.06.26347799",
+          "landing_page_url": "https://doi.org/10.64898/2026.03.06.26347799",
+          "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2026/03/06/2026.03.06.26347799.full.pdf",
+          "is_oa": true,
+          "version": "submittedVersion",
+          "source": "medRxiv",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmh:oai:pubmedcentral.nih.gov:13004077",
+          "doi": null,
+          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13004077/",
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13004077/pdf/nihpp-2026.03.06.26347799v1.pdf",
+          "is_oa": true,
+          "version": "publishedVersion",
+          "source": "PubMed Central",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmid:41867235",
+          "doi": null,
+          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41867235",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "PubMed",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5085274034",
+          "display_name": "Eric G. Hurwitz",
+          "raw_author_name": "Eric Hurwitz",
+          "orcid": "0000-0002-6581-7754"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5069295845",
+          "display_name": "Evan Connelly",
+          "raw_author_name": "Evan Connelly",
+          "orcid": "0009-0001-4998-8617"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5035355821",
+          "display_name": "Miriam Sklerov",
+          "raw_author_name": "Miriam Sklerov",
+          "orcid": "0000-0001-6031-4763"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5073857898",
+          "display_name": "Hiral Master",
+          "raw_author_name": "Hiral Master",
+          "orcid": "0000-0003-0019-3087"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5082929960",
+          "display_name": "Harry Hochheiser",
+          "raw_author_name": "Harry Hochheiser",
+          "orcid": "0000-0001-8793-9982"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5005786784",
+          "display_name": "Jessilyn Dunn",
+          "raw_author_name": "Jessilyn Dunn",
+          "orcid": "0000-0002-3241-8183"
+        },
+        {
+          "position": "last",
+          "author_id": "A5064320417",
+          "display_name": "Melissa Anne Haendel",
+          "raw_author_name": "Melissa A. Haendel",
+          "orcid": "0000-0001-9114-8737"
+        }
+      ],
+      "cited_by_count": 3,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 3
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
       "id": "W4406199890",
       "doi": "10.1038/s41467-024-55801-x",
       "title": "Water, sanitation, handwashing, and nutritional interventions can reduce child antibiotic use: evidence from Bangladesh and Kenya",
@@ -1588,7 +1723,7 @@
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M. Colford",
+          "raw_author_name": "John M. Colford Jr",
           "orcid": "0000-0002-3288-6956"
         },
         {
@@ -1613,11 +1748,11 @@
           "orcid": "0000-0002-3877-3469"
         }
       ],
-      "cited_by_count": 14,
+      "cited_by_count": 15,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 11
+          "cited_by_count": 12
         },
         {
           "year": 2025,
@@ -1813,11 +1948,11 @@
           "orcid": "0000-0003-2723-5902"
         }
       ],
-      "cited_by_count": 12,
+      "cited_by_count": 14,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 8
+          "cited_by_count": 10
         },
         {
           "year": 2025,
@@ -1829,141 +1964,6 @@
         "issue": "1",
         "first_page": "e004536",
         "last_page": "e004536"
-      },
-      "is_retracted": false,
-      "is_paratext": false
-    },
-    {
-      "id": "W7134135067",
-      "doi": "10.64898/2026.03.06.26347799",
-      "title": "Population differences in wearable device wear time: Rescuing data to address biases and advance health equity",
-      "publication_year": 2026,
-      "publication_date": "2026-03-06",
-      "type": "preprint",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/41867235",
-      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13004077",
-      "primary_location": {
-        "id": "doi:10.64898/2026.03.06.26347799",
-        "doi": "10.64898/2026.03.06.26347799",
-        "landing_page_url": "https://doi.org/10.64898/2026.03.06.26347799",
-        "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2026/03/06/2026.03.06.26347799.full.pdf",
-        "is_oa": true,
-        "version": "submittedVersion",
-        "source": "medRxiv",
-        "source_type": "repository"
-      },
-      "best_oa_location": {
-        "id": "doi:10.64898/2026.03.06.26347799",
-        "doi": "10.64898/2026.03.06.26347799",
-        "landing_page_url": "https://doi.org/10.64898/2026.03.06.26347799",
-        "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2026/03/06/2026.03.06.26347799.full.pdf",
-        "is_oa": true,
-        "version": "submittedVersion",
-        "source": "medRxiv",
-        "source_type": "repository"
-      },
-      "locations": [
-        {
-          "id": "doi:10.64898/2026.03.06.26347799",
-          "doi": "10.64898/2026.03.06.26347799",
-          "landing_page_url": "https://doi.org/10.64898/2026.03.06.26347799",
-          "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2026/03/06/2026.03.06.26347799.full.pdf",
-          "is_oa": true,
-          "version": "submittedVersion",
-          "source": "medRxiv",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmh:oai:pubmedcentral.nih.gov:13004077",
-          "doi": null,
-          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13004077/",
-          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13004077/pdf/nihpp-2026.03.06.26347799v1.pdf",
-          "is_oa": true,
-          "version": "publishedVersion",
-          "source": "PubMed Central",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmid:41867235",
-          "doi": null,
-          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41867235",
-          "pdf_url": null,
-          "is_oa": false,
-          "version": "submittedVersion",
-          "source": "PubMed",
-          "source_type": "repository"
-        }
-      ],
-      "authorships": [
-        {
-          "position": "first",
-          "author_id": "A5085274034",
-          "display_name": "Eric G. Hurwitz",
-          "raw_author_name": "Eric Hurwitz",
-          "orcid": "0000-0002-6581-7754"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5069295845",
-          "display_name": "Evan Connelly",
-          "raw_author_name": "Evan Connelly",
-          "orcid": "0009-0001-4998-8617"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5035355821",
-          "display_name": "Miriam Sklerov",
-          "raw_author_name": "Miriam Sklerov",
-          "orcid": "0000-0001-6031-4763"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5073857898",
-          "display_name": "Hiral Master",
-          "raw_author_name": "Hiral Master",
-          "orcid": "0000-0003-0019-3087"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5082929960",
-          "display_name": "Harry Hochheiser",
-          "raw_author_name": "Harry Hochheiser",
-          "orcid": "0000-0001-8793-9982"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5080035458",
-          "display_name": "Zachary Butzin-Dozier",
-          "raw_author_name": "Zachary Butzin-Dozier",
-          "orcid": "0000-0001-6419-0008"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5005786784",
-          "display_name": "Jessilyn Dunn",
-          "raw_author_name": "Jessilyn Dunn",
-          "orcid": "0000-0002-3241-8183"
-        },
-        {
-          "position": "last",
-          "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
-          "raw_author_name": "Melissa A. Haendel",
-          "orcid": "0000-0001-9114-8737"
-        }
-      ],
-      "cited_by_count": 2,
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 2
-        }
-      ],
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
       },
       "is_retracted": false,
       "is_paratext": false
@@ -2312,7 +2312,7 @@
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M. Colford",
+          "raw_author_name": "John M. Colford Jr",
           "orcid": "0000-0002-3288-6956"
         },
         {
@@ -2478,21 +2478,21 @@
           "position": "middle",
           "author_id": "A5086728908",
           "display_name": "Junming Shi",
-          "raw_author_name": "Junming (Seraphina) Shi",
+          "raw_author_name": "Junming Shi",
           "orcid": "0000-0002-1520-8387"
         },
         {
           "position": "middle",
           "author_id": "A5016848069",
           "display_name": "Rachael V. Phillips",
-          "raw_author_name": "Rachael V. Philips",
+          "raw_author_name": "Rachael V Phillips",
           "orcid": "0000-0002-8474-591X"
         },
         {
           "position": "middle",
           "author_id": "A5011313784",
           "display_name": "Andrew Mertens",
-          "raw_author_name": "Andrew Mertens",
+          "raw_author_name": "Andrew N Mertens",
           "orcid": "0000-0002-1050-6721"
         },
         {
@@ -2506,28 +2506,28 @@
           "position": "middle",
           "author_id": "A5110130449",
           "display_name": "Mark J. van der Laan",
-          "raw_author_name": "Mark J. van der Laan",
+          "raw_author_name": "Mark J van der Laan",
           "orcid": "0000-0003-1432-5511"
         },
         {
           "position": "middle",
           "author_id": "A5002618601",
           "display_name": "Rena C. Patel",
-          "raw_author_name": "Rena Patel",
+          "raw_author_name": "Rena C Patel",
           "orcid": "0000-0001-9893-5856"
         },
         {
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M. Colford",
+          "raw_author_name": "John M Colford",
           "orcid": "0000-0002-3288-6956"
         },
         {
           "position": "last",
           "author_id": "A5013304554",
           "display_name": "Alan Hubbard",
-          "raw_author_name": "Alan E. Hubbard",
+          "raw_author_name": "Alan E Hubbard",
           "orcid": "0000-0002-3769-0127"
         }
       ],
@@ -2825,7 +2825,7 @@
           "position": "middle",
           "author_id": "A5112430840",
           "display_name": "Sarah T. Alauddin",
-          "raw_author_name": "Sarah Alauddin",
+          "raw_author_name": "Sarah T. Alauddin",
           "orcid": null
         },
         {
@@ -2846,7 +2846,7 @@
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M. Colford",
+          "raw_author_name": "John M. Colford Jr.",
           "orcid": "0000-0002-3288-6956"
         },
         {
@@ -3038,7 +3038,7 @@
           "position": "middle",
           "author_id": "A5002618601",
           "display_name": "Rena C. Patel",
-          "raw_author_name": "Rena C. Patel",
+          "raw_author_name": "Rena C Patel",
           "orcid": "0000-0001-9893-5856"
         },
         {
@@ -3052,15 +3052,15 @@
           "position": "last",
           "author_id": "A5064320417",
           "display_name": "Melissa Anne Haendel",
-          "raw_author_name": "Melissa A. Haendel",
+          "raw_author_name": "Melissa A Haendel",
           "orcid": "0000-0001-9114-8737"
         }
       ],
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2025,
@@ -3339,7 +3339,7 @@
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M. Colford",
+          "raw_author_name": "John M. Colford Jr.",
           "orcid": "0000-0002-3288-6956"
         },
         {
@@ -3673,10 +3673,10 @@
         },
         {
           "position": "middle",
-          "author_id": null,
-          "display_name": "Elif Yildirim",
+          "author_id": "A5069163371",
+          "display_name": "Elif Dede Yildirim",
           "raw_author_name": "Elif Yildirim",
-          "orcid": null
+          "orcid": "0000-0002-9576-5692"
         },
         {
           "position": "middle",
@@ -4357,7 +4357,7 @@
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M. Colford",
+          "raw_author_name": "John M. Colford Jr.",
           "orcid": "0000-0002-3288-6956"
         },
         {
@@ -4746,7 +4746,7 @@
           "orcid": "0000-0002-4587-8795"
         }
       ],
-      "cited_by_count": 13,
+      "cited_by_count": 14,
       "counts_by_year": [
         {
           "year": 2026,
@@ -4758,7 +4758,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2023,
@@ -4817,7 +4817,7 @@
         {
           "id": "pmh:oai:europepmc.org:6730077",
           "doi": null,
-          "landing_page_url": "http://europepmc.org/pmc/articles/PMC7822171",
+          "landing_page_url": "https://europepmc.org/articles/PMC7822171",
           "pdf_url": null,
           "is_oa": true,
           "version": "publishedVersion",
@@ -4932,7 +4932,7 @@
         "volume": "10",
         "issue": "1",
         "first_page": "2",
-        "last_page": "2"
+        "last_page": null
       },
       "is_retracted": false,
       "is_paratext": false
@@ -5381,7 +5381,7 @@
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M. Colford",
+          "raw_author_name": "John M. Colford Jr.",
           "orcid": "0000-0002-3288-6956"
         },
         {
@@ -5471,16 +5471,6 @@
           "is_oa": true,
           "version": "publishedVersion",
           "source": "PubMed Central",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmh:oai:europepmc.org:10719936",
-          "doi": null,
-          "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11903653",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": "publishedVersion",
-          "source": "Europe PMC (PubMed Central)",
           "source_type": "repository"
         },
         {
@@ -5732,7 +5722,7 @@
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M. Colford",
+          "raw_author_name": "John M. Colford Jr.",
           "orcid": "0000-0002-3288-6956"
         },
         {
@@ -5978,7 +5968,7 @@
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M Colford",
+          "raw_author_name": "John M Colford Jr.",
           "orcid": "0000-0002-3288-6956"
         },
         {
@@ -6333,7 +6323,7 @@
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M. Colford",
+          "raw_author_name": "John M. Colford Jr.",
           "orcid": "0000-0002-3288-6956"
         },
         {
@@ -6491,7 +6481,7 @@
         "landing_page_url": "https://doi.org/10.2139/ssrn.3918273",
         "pdf_url": null,
         "is_oa": true,
-        "version": "publishedVersion",
+        "version": "submittedVersion",
         "source": "SSRN Electronic Journal",
         "source_type": "repository"
       },
@@ -6501,7 +6491,7 @@
         "landing_page_url": "https://doi.org/10.2139/ssrn.3918273",
         "pdf_url": null,
         "is_oa": true,
-        "version": "publishedVersion",
+        "version": "submittedVersion",
         "source": "SSRN Electronic Journal",
         "source_type": "repository"
       },
@@ -6512,7 +6502,7 @@
           "landing_page_url": "https://doi.org/10.2139/ssrn.3918273",
           "pdf_url": null,
           "is_oa": true,
-          "version": "publishedVersion",
+          "version": "submittedVersion",
           "source": "SSRN Electronic Journal",
           "source_type": "repository"
         }
@@ -6583,10 +6573,10 @@
         },
         {
           "position": "middle",
-          "author_id": null,
+          "author_id": "A5076513732",
           "display_name": "Shahjahan Ali",
           "raw_author_name": "Shahjahan Ali",
-          "orcid": null
+          "orcid": "0000-0003-3883-1208"
         },
         {
           "position": "middle",
@@ -6597,8 +6587,8 @@
         },
         {
           "position": "middle",
-          "author_id": null,
-          "display_name": "Md. Saheen Hossen",
+          "author_id": "A5114006422",
+          "display_name": "Md Saheen Hossen",
           "raw_author_name": "Md. Saheen Hossen",
           "orcid": null
         },
@@ -6866,16 +6856,6 @@
           "version": "publishedVersion",
           "source": "Pediatric Diabetes",
           "source_type": "journal"
-        },
-        {
-          "id": "pmh:oai:europepmc.org:11516116",
-          "doi": null,
-          "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/12707300",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": "publishedVersion",
-          "source": "Europe PMC (PubMed Central)",
-          "source_type": "repository"
         },
         {
           "id": "pmh:oai:pubmedcentral.nih.gov:12707300",
@@ -7555,8 +7535,8 @@
       "publication_year": 2026,
       "publication_date": "2026-11-01",
       "type": "article",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42396310",
-      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13321181",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/43109798",
+      "pmcid": null,
       "primary_location": {
         "id": "doi:10.1016/j.ymgme.2026.110332",
         "doi": "10.1016/j.ymgme.2026.110332",
@@ -7601,11 +7581,21 @@
         {
           "id": "pmh:oai:pubmedcentral.nih.gov:13321181",
           "doi": null,
-          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321181/",
-          "pdf_url": null,
+          "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/13321181",
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321181/pdf/nihpp-2026.06.22.26356274v1.pdf",
           "is_oa": true,
           "version": "publishedVersion",
           "source": "PubMed Central",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmid:43109798",
+          "doi": null,
+          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/43109798",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "publishedVersion",
+          "source": "PubMed",
           "source_type": "repository"
         },
         {
@@ -8262,7 +8252,7 @@
           "position": "middle",
           "author_id": "A5044934375",
           "display_name": "John M. Colford",
-          "raw_author_name": "John M. Colford",
+          "raw_author_name": "John M. Colford Jr.",
           "orcid": "0000-0002-3288-6956"
         },
         {
