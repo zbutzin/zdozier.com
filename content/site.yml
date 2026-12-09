@@ -43,9 +43,7 @@ person:
   address: "3145 Porter Drive, Palo Alto, CA 94304"
   tagline: "Machine learning for causal inference with electronic health records"
   bio: |
-    Zach Dozier is an Assistant Professor at Stanford University in the Department of Pediatrics, Division of Clinical Informatics, with a joint appointment in the Department of Medicine, Division of Computational Medicine. He is an affiliate of the Center for Targeted Machine Learning (CTML) at UC Berkeley and an NIAID K01 recipient. He received his PhD in Epidemiology and MPH from UC Berkeley.
-
-    His research applies machine learning and artificial intelligence for causal inference via electronic health record data. He draws from large-scale databases, such as the UC Health Data Warehouse, Epic Cosmos, PEDSnet, and the National Clinical Cohort Collaborative, to answer pressing questions in pediatric and infectious disease medicine. This work evaluates vaccine effectiveness, drug repurposing, and the long-term sequelae of viral infection, including Long COVID. He aims to bridge rigorous biostatistical methodology with clinically meaningful research questions.
+    Zach Dozier is an Assistant Professor at Stanford University in the Department of Pediatrics, Division of Clinical Informatics, with a joint appointment in the Department of Medicine, Division of Computational Medicine. He is an NIAID K01 recipient, and he received his PhD in Epidemiology and MPH from UC Berkeley. His research applies machine learning and artificial intelligence methods for causal inference to electronic health record data. He draws from large-scale databases, such as the UC Health Data Warehouse, Epic Cosmos, PEDSnet, and the National Clinical Cohort Collaborative, to answer questions in pediatric and infectious disease medicine.
 
 # kind: stanford | orcid | openalex | scholar | github | email | cv | linkedin
 # A link with url: null is hidden until a URL is filled in.
