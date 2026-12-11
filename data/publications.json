@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T03:21:13Z",
+  "generated": "2026-12-11T17:50:23Z",
   "works": [
     {
       "id": "manual:wiley-environmental-health-nursing-chapter",
@@ -146,183 +146,6 @@
         "manual"
       ],
       "first_seen": "2026-10-09",
-      "alt_ids": [],
-      "openalex_id": null
-    },
-    {
-      "id": "10.2337/doc26-0057",
-      "doi": "10.2337/doc26-0057",
-      "title": "Risk Factors for Incident Diabetes After SARS-CoV-2 Infection Across Variant Eras: Findings From the National Clinical Cohort Collaborative (N3C) COVID-19 Enclave",
-      "authors": [
-        {
-          "given": "Rachel",
-          "family": "Wong",
-          "name": "Rachel Wong",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0000-0003-3108-7324",
-          "suffix": null,
-          "apa": "Wong, R."
-        },
-        {
-          "given": "Lindsey E.",
-          "family": "Turner",
-          "name": "Lindsey E. Turner",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Turner, L. E."
-        },
-        {
-          "given": "Margaret A.",
-          "family": "Hall",
-          "name": "Margaret A. Hall",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Hall, M. A."
-        },
-        {
-          "given": "Carolyn T.",
-          "family": "Bramante",
-          "name": "Carolyn T. Bramante",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Bramante, C. T."
-        },
-        {
-          "given": "John B.",
-          "family": "Buse",
-          "name": "John B. Buse",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Buse, J. B."
-        },
-        {
-          "given": "Jared D.",
-          "family": "Huling",
-          "name": "Jared D. Huling",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Huling, J. D."
-        },
-        {
-          "given": "Steven G.",
-          "family": "Johnson",
-          "name": "Steven G. Johnson",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Johnson, S. G."
-        },
-        {
-          "given": "Til",
-          "family": "Stürmer",
-          "name": "Til Stürmer",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Stürmer, T."
-        },
-        {
-          "given": "Talia D.",
-          "family": "Wiggen",
-          "name": "Talia D. Wiggen",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Wiggen, T. D."
-        },
-        {
-          "given": "Kenneth J.",
-          "family": "Wilkins",
-          "name": "Kenneth J. Wilkins",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Wilkins, K. J."
-        },
-        {
-          "given": "Hsin-Chieh",
-          "family": "Yeh",
-          "name": "Hsin-Chieh Yeh",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Yeh, H.-C."
-        },
-        {
-          "given": "Zachary B.",
-          "family": "Dozier",
-          "name": "Zachary B. Dozier",
-          "is_me": true,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Dozier, Z. B."
-        },
-        {
-          "given": "Jane",
-          "family": "Reusch",
-          "name": "Jane Reusch",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Reusch, J."
-        },
-        {
-          "given": null,
-          "family": null,
-          "name": "N3C Consortium",
-          "is_me": false,
-          "is_group": true,
-          "orcid": null,
-          "suffix": null,
-          "apa": "N3C Consortium"
-        }
-      ],
-      "author_count": 14,
-      "my_position": 12,
-      "role": "coauthor",
-      "year": 2026,
-      "date": "2026-11-05",
-      "venue": "Diabetes, Obesity, and CardioMetabolic CARE",
-      "volume": null,
-      "issue": null,
-      "pages": "doc260057",
-      "type": "article",
-      "status": "published",
-      "status_note": null,
-      "url": "https://doi.org/10.2337/doc26-0057",
-      "oa_url": null,
-      "pmid": null,
-      "pmcid": null,
-      "cited_by": null,
-      "versions": [],
-      "topics": [
-        "covid"
-      ],
-      "contribution": null,
-      "featured": false,
-      "code_url": null,
-      "sources": [
-        "crossref"
-      ],
-      "first_seen": "2026-11-09",
       "alt_ids": [],
       "openalex_id": null
     },
@@ -587,6 +410,185 @@
       "openalex_id": "W7167846090"
     },
     {
+      "id": "10.2337/doc26-0057",
+      "doi": "10.2337/doc26-0057",
+      "title": "Risk Factors for Incident Diabetes After SARS-CoV-2 Infection Across Variant Eras: Findings From the National Clinical Cohort Collaborative (N3C) COVID-19 Enclave",
+      "authors": [
+        {
+          "given": "Rachel",
+          "family": "Wong",
+          "name": "Rachel Wong",
+          "is_me": false,
+          "is_group": false,
+          "orcid": "0000-0003-3108-7324",
+          "suffix": null,
+          "apa": "Wong, R."
+        },
+        {
+          "given": "Lindsey E.",
+          "family": "Turner",
+          "name": "Lindsey E. Turner",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Turner, L. E."
+        },
+        {
+          "given": "Margaret A.",
+          "family": "Hall",
+          "name": "Margaret A. Hall",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Hall, M. A."
+        },
+        {
+          "given": "Carolyn T.",
+          "family": "Bramante",
+          "name": "Carolyn T. Bramante",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Bramante, C. T."
+        },
+        {
+          "given": "John B.",
+          "family": "Buse",
+          "name": "John B. Buse",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Buse, J. B."
+        },
+        {
+          "given": "Jared D.",
+          "family": "Huling",
+          "name": "Jared D. Huling",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Huling, J. D."
+        },
+        {
+          "given": "Steven G.",
+          "family": "Johnson",
+          "name": "Steven G. Johnson",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Johnson, S. G."
+        },
+        {
+          "given": "Til",
+          "family": "Stürmer",
+          "name": "Til Stürmer",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Stürmer, T."
+        },
+        {
+          "given": "Talia D.",
+          "family": "Wiggen",
+          "name": "Talia D. Wiggen",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Wiggen, T. D."
+        },
+        {
+          "given": "Kenneth J.",
+          "family": "Wilkins",
+          "name": "Kenneth J. Wilkins",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Wilkins, K. J."
+        },
+        {
+          "given": "Hsin-Chieh",
+          "family": "Yeh",
+          "name": "Hsin-Chieh Yeh",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Yeh, H.-C."
+        },
+        {
+          "given": "Zachary B.",
+          "family": "Dozier",
+          "name": "Zachary B. Dozier",
+          "is_me": true,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Dozier, Z. B."
+        },
+        {
+          "given": "Jane",
+          "family": "Reusch",
+          "name": "Jane Reusch",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Reusch, J."
+        },
+        {
+          "given": null,
+          "family": null,
+          "name": "N3C Consortium",
+          "is_me": false,
+          "is_group": true,
+          "orcid": null,
+          "suffix": null,
+          "apa": "N3C Consortium"
+        }
+      ],
+      "author_count": 14,
+      "my_position": 12,
+      "role": "coauthor",
+      "year": 2026,
+      "date": "2026-11-01",
+      "venue": "Diabetes, Obesity, and CardioMetabolic CARE",
+      "volume": "1",
+      "issue": "6",
+      "pages": "1041-1050",
+      "type": "article",
+      "status": "published",
+      "status_note": null,
+      "url": "https://doi.org/10.2337/doc26-0057",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849168/",
+      "pmid": "43163198",
+      "pmcid": "PMC13849168",
+      "cited_by": 0,
+      "versions": [],
+      "topics": [
+        "covid"
+      ],
+      "contribution": null,
+      "featured": false,
+      "code_url": null,
+      "sources": [
+        "openalex",
+        "crossref",
+        "europepmc"
+      ],
+      "first_seen": "2026-11-09",
+      "alt_ids": [],
+      "openalex_id": "W7225344353"
+    },
+    {
       "id": "10.1016/j.ymgme.2026.110332",
       "doi": "10.1016/j.ymgme.2026.110332",
       "title": "Differential COVID-19 outcomes across lysosomal disorders",
@@ -675,7 +677,7 @@
       "status": "published",
       "status_note": null,
       "url": "https://doi.org/10.1016/j.ymgme.2026.110332",
-      "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2026/06/24/2026.06.22.26356274.full.pdf",
+      "oa_url": null,
       "pmid": "43109798",
       "pmcid": null,
       "cited_by": 0,
@@ -1104,9 +1106,7 @@
         "forced"
       ],
       "first_seen": "2026-10-09",
-      "alt_ids": [
-        "10.17615/a2qk-mm89"
-      ],
+      "alt_ids": [],
       "openalex_id": "W7213609112"
     },
     {
@@ -1315,9 +1315,7 @@
         "europepmc"
       ],
       "first_seen": "2026-10-09",
-      "alt_ids": [
-        "10.17615/pg75-rh65"
-      ],
+      "alt_ids": [],
       "openalex_id": "W4409721707"
     },
     {
@@ -2851,14 +2849,14 @@
       "year": 2025,
       "date": "2025",
       "venue": "Advances in Neural Information Processing Systems 38",
-      "volume": null,
+      "volume": "38",
       "issue": null,
       "pages": "154476-154494",
       "type": "conference",
       "status": "published",
       "status_note": null,
       "url": "https://doi.org/10.52202/085713-4650",
-      "oa_url": null,
+      "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/cbacc0af7ca41fa6609aa13b7efd94ca-Paper-Position_Paper_Track.pdf",
       "pmid": null,
       "pmcid": null,
       "cited_by": 5,
@@ -3541,7 +3539,7 @@
       "oa_url": null,
       "pmid": "40644699",
       "pmcid": "PMC12299939",
-      "cited_by": 4,
+      "cited_by": 3,
       "versions": [
         {
           "doi": "10.2196/preprints.68143",
@@ -3790,7 +3788,7 @@
       "oa_url": "https://formative.jmir.org/2025/1/e67585/PDF",
       "pmid": "40409746",
       "pmcid": "PMC12144471",
-      "cited_by": 9,
+      "cited_by": 10,
       "versions": [
         {
           "doi": "10.1101/2024.10.07.24315026",
@@ -3820,9 +3818,7 @@
         "europepmc"
       ],
       "first_seen": "2026-10-09",
-      "alt_ids": [
-        "10.17615/0sh5-mt86"
-      ],
+      "alt_ids": [],
       "openalex_id": "W4410632753"
     },
     {
@@ -5466,7 +5462,7 @@
       "oa_url": "https://bmcmedicine.biomedcentral.com/counter/pdf/10.1186/s12916-024-03655-x",
       "pmid": "39380062",
       "pmcid": "PMC11462648",
-      "cited_by": 24,
+      "cited_by": 23,
       "versions": [
         {
           "doi": "10.1101/2024.02.05.24302352",
@@ -6106,7 +6102,7 @@
       "oa_url": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-53322-accepted.pdf",
       "pmid": "39146534",
       "pmcid": "PMC11364083",
-      "cited_by": 22,
+      "cited_by": 21,
       "versions": [
         {
           "doi": "10.1101/2023.07.27.23293272",
@@ -6242,7 +6238,7 @@
       "oa_url": "https://mhealth.jmir.org/2024/1/e54622/PDF",
       "pmid": "38696234",
       "pmcid": "PMC11099816",
-      "cited_by": 45,
+      "cited_by": 47,
       "versions": [
         {
           "doi": "10.1101/2023.10.13.23296965",
@@ -7111,7 +7107,7 @@
       "alt_ids": [
         "orcid:139853979"
       ],
-      "openalex_id": "W3212267884"
+      "openalex_id": "W3198931857"
     },
     {
       "id": "10.3396/ijic.v17.20628",
@@ -7341,7 +7337,7 @@
       "oa_url": "https://www.mdpi.com/2079-6382/10/1/2/pdf?version=1608805768",
       "pmid": "33374513",
       "pmcid": "PMC7822171",
-      "cited_by": 14,
+      "cited_by": 13,
       "versions": [],
       "topics": [
         "hiv-id"
@@ -7421,7 +7417,7 @@
       "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3213033/",
       "pmid": "20439794",
       "pmcid": "PMC3213033",
-      "cited_by": 168,
+      "cited_by": 167,
       "versions": [],
       "topics": [
         "child-health"

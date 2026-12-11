@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-08T03:21:13Z",
+  "generated": "2026-12-11T17:50:23Z",
   "works_count": 41,
-  "cited_by_count": 401,
+  "cited_by_count": 399,
   "h_index": 10,
-  "i10_index": 10,
+  "i10_index": 11,
   "counts_by_year": [
     {
       "year": 2010,
@@ -43,7 +43,7 @@
     {
       "year": 2017,
       "works_count": 0,
-      "cited_by_count": 13
+      "cited_by_count": 14
     },
     {
       "year": 2018,
@@ -58,7 +58,7 @@
     {
       "year": 2020,
       "works_count": 2,
-      "cited_by_count": 46
+      "cited_by_count": 44
     },
     {
       "year": 2021,
@@ -68,7 +68,7 @@
     {
       "year": 2022,
       "works_count": 2,
-      "cited_by_count": 15
+      "cited_by_count": 14
     },
     {
       "year": 2023,
@@ -83,12 +83,12 @@
     {
       "year": 2025,
       "works_count": 11,
-      "cited_by_count": 57
+      "cited_by_count": 56
     },
     {
       "year": 2026,
       "works_count": 15,
-      "cited_by_count": 138
+      "cited_by_count": 139
     }
   ],
   "by_year_role": [
@@ -181,7 +181,7 @@
   "charted_works_count": 39,
   "first_or_senior_count": 17,
   "preprint_count": 9,
-  "openalex_works_count": 80,
+  "openalex_works_count": 88,
   "openalex_author_id": "A5080035458",
   "openalex_counts_by_year": [
     {
@@ -217,7 +217,7 @@
     {
       "year": 2017,
       "works_count": 0,
-      "cited_by_count": 13
+      "cited_by_count": 14
     },
     {
       "year": 2018,
@@ -232,37 +232,37 @@
     {
       "year": 2020,
       "works_count": 5,
-      "cited_by_count": 46
+      "cited_by_count": 44
     },
     {
       "year": 2021,
-      "works_count": 22,
+      "works_count": 28,
       "cited_by_count": 7
     },
     {
       "year": 2022,
       "works_count": 4,
-      "cited_by_count": 15
+      "cited_by_count": 14
     },
     {
       "year": 2023,
-      "works_count": 0,
+      "works_count": 1,
       "cited_by_count": 18
     },
     {
       "year": 2024,
-      "works_count": 10,
+      "works_count": 12,
       "cited_by_count": 23
     },
     {
       "year": 2025,
-      "works_count": 14,
-      "cited_by_count": 58
+      "works_count": 12,
+      "cited_by_count": 57
     },
     {
       "year": 2026,
-      "works_count": 17,
-      "cited_by_count": 138
+      "works_count": 18,
+      "cited_by_count": 139
     }
   ],
   "adjusted_for_hidden": false,

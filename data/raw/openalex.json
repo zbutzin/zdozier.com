@@ -1,17 +1,17 @@
 {
   "source": "openalex",
-  "fetched_at": "2026-12-08T03:20:31Z",
+  "fetched_at": "2026-12-11T17:50:06Z",
   "filter": "author.orcid:0000-0001-6419-0008",
   "author": {
     "id": "A5080035458",
     "display_name": "Zachary Butzin-Dozier",
     "orcid": "0000-0001-6419-0008",
-    "works_count": 80,
-    "cited_by_count": 401,
+    "works_count": 88,
+    "cited_by_count": 399,
     "summary_stats": {
-      "2yr_mean_citedness": 3.4,
+      "2yr_mean_citedness": 2.6153846153846154,
       "h_index": 10,
-      "i10_index": 10
+      "i10_index": 11
     },
     "counts_by_year": [
       {
@@ -54,7 +54,7 @@
         "year": 2017,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 13
+        "cited_by_count": 14
       },
       {
         "year": 2018,
@@ -72,46 +72,46 @@
         "year": 2020,
         "works_count": 5,
         "oa_works_count": 5,
-        "cited_by_count": 46
+        "cited_by_count": 44
       },
       {
         "year": 2021,
-        "works_count": 22,
-        "oa_works_count": 22,
+        "works_count": 28,
+        "oa_works_count": 21,
         "cited_by_count": 7
       },
       {
         "year": 2022,
         "works_count": 4,
         "oa_works_count": 3,
-        "cited_by_count": 15
+        "cited_by_count": 14
       },
       {
         "year": 2023,
-        "works_count": 0,
+        "works_count": 1,
         "oa_works_count": 0,
         "cited_by_count": 18
       },
       {
         "year": 2024,
-        "works_count": 10,
+        "works_count": 12,
         "oa_works_count": 9,
         "cited_by_count": 23
       },
       {
         "year": 2025,
-        "works_count": 14,
-        "oa_works_count": 13,
-        "cited_by_count": 58
+        "works_count": 12,
+        "oa_works_count": 11,
+        "cited_by_count": 57
       },
       {
         "year": 2026,
-        "works_count": 17,
+        "works_count": 18,
         "oa_works_count": 16,
-        "cited_by_count": 138
+        "cited_by_count": 139
       }
     ],
-    "updated_date": "2026-12-07T09:39:41"
+    "updated_date": "2026-12-11T09:06:14"
   },
   "works": [
     {
@@ -205,7 +205,7 @@
           "orcid": "0000-0002-3618-4361"
         }
       ],
-      "cited_by_count": 168,
+      "cited_by_count": 167,
       "counts_by_year": [
         {
           "year": 2026,
@@ -233,7 +233,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 46
+          "cited_by_count": 44
         },
         {
           "year": 2019,
@@ -245,7 +245,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 13
+          "cited_by_count": 14
         },
         {
           "year": 2016,
@@ -383,7 +383,7 @@
           "landing_page_url": "https://doaj.org/article/ca3c47d0b41d4b9bbb60f160092e45c0",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
+          "version": "publishedVersion",
           "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
           "source_type": "repository"
         }
@@ -446,11 +446,11 @@
           "orcid": "0000-0001-9114-8737"
         }
       ],
-      "cited_by_count": 45,
+      "cited_by_count": 47,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 28
+          "cited_by_count": 30
         },
         {
           "year": 2025,
@@ -541,6 +541,16 @@
           "source_type": "repository"
         },
         {
+          "id": "pmh:cdr.lib.unc.edu:mp48sw19k",
+          "doi": null,
+          "landing_page_url": "https://doi.org/10.17615/pg75-rh65",
+          "pdf_url": "https://cdr.lib.unc.edu/downloads/fx71b3528",
+          "is_oa": true,
+          "version": "submittedVersion",
+          "source": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
+          "source_type": "repository"
+        },
+        {
           "id": "pmh:oai:pubmedcentral.nih.gov:12045423",
           "doi": null,
           "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12045423/",
@@ -558,6 +568,16 @@
           "is_oa": false,
           "version": "submittedVersion",
           "source": "PubMed",
+          "source_type": "repository"
+        },
+        {
+          "id": "doi:10.17615/pg75-rh65",
+          "doi": "10.17615/pg75-rh65",
+          "landing_page_url": "https://doi.org/10.17615/pg75-rh65",
+          "pdf_url": null,
+          "is_oa": true,
+          "version": null,
+          "source": "UNC Libraries",
           "source_type": "repository"
         }
       ],
@@ -634,10 +654,10 @@
         },
         {
           "position": "middle",
-          "author_id": "A5102542900",
+          "author_id": "A5086728908",
           "display_name": "Junming Shi",
           "raw_author_name": "Junming (Seraphina) Shi",
-          "orcid": null
+          "orcid": "0000-0002-1520-8387"
         },
         {
           "position": "middle",
@@ -1284,6 +1304,220 @@
       "is_paratext": false
     },
     {
+      "id": "W7128798745",
+      "doi": "10.1016/s2352-3018(25)00302-9",
+      "title": "Racial, ethnic, and regional disparities in HIV testing during the COVID-19 pandemic in the USA: a nationwide, retrospective, observational study using National Clinical Cohort Collaborative data",
+      "publication_year": 2026,
+      "publication_date": "2026-02-13",
+      "type": "article",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/41698379",
+      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12948494",
+      "primary_location": {
+        "id": "doi:10.1016/s2352-3018(25)00302-9",
+        "doi": "10.1016/s2352-3018(25)00302-9",
+        "landing_page_url": "https://doi.org/10.1016/s2352-3018(25)00302-9",
+        "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S2352301825003029",
+        "is_oa": true,
+        "version": "acceptedVersion",
+        "source": "The Lancet HIV",
+        "source_type": "journal"
+      },
+      "best_oa_location": {
+        "id": "doi:10.1016/s2352-3018(25)00302-9",
+        "doi": "10.1016/s2352-3018(25)00302-9",
+        "landing_page_url": "https://doi.org/10.1016/s2352-3018(25)00302-9",
+        "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S2352301825003029",
+        "is_oa": true,
+        "version": "acceptedVersion",
+        "source": "The Lancet HIV",
+        "source_type": "journal"
+      },
+      "locations": [
+        {
+          "id": "doi:10.1016/s2352-3018(25)00302-9",
+          "doi": "10.1016/s2352-3018(25)00302-9",
+          "landing_page_url": "https://doi.org/10.1016/s2352-3018(25)00302-9",
+          "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S2352301825003029",
+          "is_oa": true,
+          "version": "acceptedVersion",
+          "source": "The Lancet HIV",
+          "source_type": "journal"
+        },
+        {
+          "id": "doi:10.2139/ssrn.5273921",
+          "doi": "10.2139/ssrn.5273921",
+          "landing_page_url": "https://doi.org/10.2139/ssrn.5273921",
+          "pdf_url": null,
+          "is_oa": true,
+          "version": "submittedVersion",
+          "source": "SSRN Electronic Journal",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmid:41698379",
+          "doi": null,
+          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41698379",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "publishedVersion",
+          "source": "PubMed",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmh:oai:pubmedcentral.nih.gov:12948494",
+          "doi": null,
+          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12948494/",
+          "pdf_url": null,
+          "is_oa": true,
+          "version": "acceptedVersion",
+          "source": "PubMed Central",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmh:cdr.lib.unc.edu:8w32rn67r",
+          "doi": null,
+          "landing_page_url": "https://cdr.lib.unc.edu/downloads/j3860q53s",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
+          "source_type": "repository"
+        },
+        {
+          "id": "doi:10.17615/3br4-ep29",
+          "doi": "10.17615/3br4-ep29",
+          "landing_page_url": "https://doi.org/10.17615/3br4-ep29",
+          "pdf_url": null,
+          "is_oa": true,
+          "version": null,
+          "source": "UNC Libraries",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5104163838",
+          "display_name": "Haishan Yang",
+          "raw_author_name": "Haishan Yang",
+          "orcid": "0000-0001-9441-8990"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5042538268",
+          "display_name": "Duolan Han",
+          "raw_author_name": "Duolan Han",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5085274034",
+          "display_name": "Eric G. Hurwitz",
+          "raw_author_name": "Eric Hurwitz",
+          "orcid": "0000-0002-6581-7754"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5037363029",
+          "display_name": "Jerrod Anzalone",
+          "raw_author_name": "Jerrod Anzalone",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5050612973",
+          "display_name": "Cara D Varley",
+          "raw_author_name": "Cara D Varley",
+          "orcid": "0000-0003-3209-4489"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5070820216",
+          "display_name": "Sandra E. Safo",
+          "raw_author_name": "Sandra E Safo",
+          "orcid": "0000-0001-9593-4778"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5125905491",
+          "display_name": "Jing Sun",
+          "raw_author_name": "Jing Sun",
+          "orcid": "0000-0003-3741-0962"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5125909481",
+          "display_name": "Dongmei Li",
+          "raw_author_name": "Dongmei Li",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5058772437",
+          "display_name": "Marlene Camacho‐Rivera",
+          "raw_author_name": "Marlene Camacho-Rivera",
+          "orcid": "0000-0003-2343-2941"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5002778123",
+          "display_name": "Nada A. Fadul",
+          "raw_author_name": "Nada Fadul",
+          "orcid": "0000-0001-5022-9063"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5065274638",
+          "display_name": "Bohdan Nosyk",
+          "raw_author_name": "Bohdan Nosyk",
+          "orcid": "0000-0003-2513-3718"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5002618601",
+          "display_name": "Rena C. Patel",
+          "raw_author_name": "Rena C Patel",
+          "orcid": "0000-0001-9893-5856"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5035163426",
+          "display_name": "Xiao Zang",
+          "raw_author_name": "Xiao Zang",
+          "orcid": "0000-0002-5722-8255"
+        },
+        {
+          "position": "last",
+          "author_id": "A5060390916",
+          "display_name": "Christopher G. Chute",
+          "raw_author_name": "Christopher G Chute",
+          "orcid": "0000-0001-5437-2545"
+        }
+      ],
+      "cited_by_count": 3,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 3
+        }
+      ],
+      "biblio": {
+        "volume": "13",
+        "issue": "3",
+        "first_page": "e185",
+        "last_page": "e193"
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
       "id": "W7134135067",
       "doi": "10.64898/2026.03.06.26347799",
       "title": "Population differences in wearable device wear time: Rescuing data to address biases and advance health equity",
@@ -1524,7 +1758,7 @@
           "landing_page_url": "https://doaj.org/article/3443618f92024fd38ee5d7fcd235e2a5",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
+          "version": "publishedVersion",
           "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
           "source_type": "repository"
         }
@@ -1854,7 +2088,7 @@
           "landing_page_url": "https://doaj.org/article/3c1f9bb4182849c88d4cc56ab4cd95c7",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
+          "version": "publishedVersion",
           "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
           "source_type": "repository"
         },
@@ -2229,7 +2463,7 @@
           "landing_page_url": "https://doaj.org/article/1969af9d330a45e98fa675bf9ca85285",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
+          "version": "publishedVersion",
           "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
           "source_type": "repository"
         },
@@ -2330,11 +2564,11 @@
           "orcid": "0000-0002-3769-0127"
         }
       ],
-      "cited_by_count": 24,
+      "cited_by_count": 23,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 11
+          "cited_by_count": 10
         },
         {
           "year": 2025,
@@ -2350,207 +2584,6 @@
         "issue": "1",
         "first_page": "445",
         "last_page": "445"
-      },
-      "is_retracted": false,
-      "is_paratext": false
-    },
-    {
-      "id": "W4396983200",
-      "doi": "10.2196/53322",
-      "title": "Predicting Long COVID in the National COVID Cohort Collaborative Using Super Learner: Cohort Study",
-      "publication_year": 2024,
-      "publication_date": "2024-08-15",
-      "type": "article",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/39146534",
-      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11364083",
-      "primary_location": {
-        "id": "doi:10.2196/53322",
-        "doi": "10.2196/53322",
-        "landing_page_url": "https://doi.org/10.2196/53322",
-        "pdf_url": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-53322-accepted.pdf",
-        "is_oa": true,
-        "version": "publishedVersion",
-        "source": "JMIR Public Health and Surveillance",
-        "source_type": "journal"
-      },
-      "best_oa_location": {
-        "id": "doi:10.2196/53322",
-        "doi": "10.2196/53322",
-        "landing_page_url": "https://doi.org/10.2196/53322",
-        "pdf_url": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-53322-accepted.pdf",
-        "is_oa": true,
-        "version": "publishedVersion",
-        "source": "JMIR Public Health and Surveillance",
-        "source_type": "journal"
-      },
-      "locations": [
-        {
-          "id": "doi:10.2196/53322",
-          "doi": "10.2196/53322",
-          "landing_page_url": "https://doi.org/10.2196/53322",
-          "pdf_url": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-53322-accepted.pdf",
-          "is_oa": true,
-          "version": "publishedVersion",
-          "source": "JMIR Public Health and Surveillance",
-          "source_type": "journal"
-        },
-        {
-          "id": "doi:10.2196/preprints.53322",
-          "doi": "10.2196/preprints.53322",
-          "landing_page_url": "https://doi.org/10.2196/preprints.53322",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": "submittedVersion",
-          "source": null,
-          "source_type": null
-        },
-        {
-          "id": "doi:10.1101/2023.07.27.23293272",
-          "doi": "10.1101/2023.07.27.23293272",
-          "landing_page_url": "https://doi.org/10.1101/2023.07.27.23293272",
-          "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2023/09/19/2023.07.27.23293272.full.pdf",
-          "is_oa": true,
-          "version": "submittedVersion",
-          "source": "medRxiv",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmh:oai:pubmedcentral.nih.gov:11364083",
-          "doi": null,
-          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11364083/",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": "publishedVersion",
-          "source": "PubMed Central",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmid:39146534",
-          "doi": null,
-          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/39146534",
-          "pdf_url": null,
-          "is_oa": false,
-          "version": "publishedVersion",
-          "source": "PubMed",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmh:oai:doaj.org/article:54e3e207a3e34b1aa772b40f500dee76",
-          "doi": null,
-          "landing_page_url": "https://doaj.org/article/54e3e207a3e34b1aa772b40f500dee76",
-          "pdf_url": null,
-          "is_oa": false,
-          "version": "submittedVersion",
-          "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
-          "source_type": "repository"
-        }
-      ],
-      "authorships": [
-        {
-          "position": "first",
-          "author_id": "A5080035458",
-          "display_name": "Zachary Butzin-Dozier",
-          "raw_author_name": "Zachary Butzin-Dozier",
-          "orcid": "0000-0001-6419-0008"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5014831537",
-          "display_name": "Yunwen Ji",
-          "raw_author_name": "Yunwen Ji",
-          "orcid": "0000-0002-6077-5102"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5101554420",
-          "display_name": "Haodong Li",
-          "raw_author_name": "Haodong Li",
-          "orcid": "0000-0003-4069-5743"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5056213580",
-          "display_name": "Jeremy Coyle",
-          "raw_author_name": "Jeremy Coyle",
-          "orcid": "0000-0002-9874-6649"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5086728908",
-          "display_name": "Junming Shi",
-          "raw_author_name": "Junming Shi",
-          "orcid": "0000-0002-1520-8387"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5016848069",
-          "display_name": "Rachael V. Phillips",
-          "raw_author_name": "Rachael V Phillips",
-          "orcid": "0000-0002-8474-591X"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5011313784",
-          "display_name": "Andrew Mertens",
-          "raw_author_name": "Andrew N Mertens",
-          "orcid": "0000-0002-1050-6721"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5032275725",
-          "display_name": "Romain Pirracchio",
-          "raw_author_name": "Romain Pirracchio",
-          "orcid": "0000-0002-7007-4908"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5110130449",
-          "display_name": "Mark J. van der Laan",
-          "raw_author_name": "Mark J van der Laan",
-          "orcid": "0000-0003-1432-5511"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5002618601",
-          "display_name": "Rena C. Patel",
-          "raw_author_name": "Rena C Patel",
-          "orcid": "0000-0001-9893-5856"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5044934375",
-          "display_name": "John M. Colford",
-          "raw_author_name": "John M Colford",
-          "orcid": "0000-0002-3288-6956"
-        },
-        {
-          "position": "last",
-          "author_id": "A5013304554",
-          "display_name": "Alan Hubbard",
-          "raw_author_name": "Alan E Hubbard",
-          "orcid": "0000-0002-3769-0127"
-        }
-      ],
-      "cited_by_count": 22,
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 15
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 3
-        }
-      ],
-      "biblio": {
-        "volume": "10",
-        "issue": null,
-        "first_page": "e53322",
-        "last_page": "e53322"
       },
       "is_retracted": false,
       "is_paratext": false
@@ -2661,7 +2694,7 @@
           "landing_page_url": "https://doaj.org/article/eae57b1c7c5440b5affef9ed50556e0e",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
+          "version": "publishedVersion",
           "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
           "source_type": "repository"
         }
@@ -3007,8 +3040,18 @@
           "landing_page_url": "https://doaj.org/article/54ee9b548a9d4d2a97f7544411e0deb2",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
+          "version": "publishedVersion",
           "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
+          "source_type": "repository"
+        },
+        {
+          "id": "doi:10.17615/0sh5-mt86",
+          "doi": "10.17615/0sh5-mt86",
+          "landing_page_url": "https://doi.org/10.17615/0sh5-mt86",
+          "pdf_url": null,
+          "is_oa": true,
+          "version": null,
+          "source": "UNC Libraries",
           "source_type": "repository"
         }
       ],
@@ -3056,11 +3099,11 @@
           "orcid": "0000-0001-9114-8737"
         }
       ],
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 7
+          "cited_by_count": 8
         },
         {
           "year": 2025,
@@ -3072,6 +3115,207 @@
         "issue": null,
         "first_page": "e67585",
         "last_page": "e67585"
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W4396983200",
+      "doi": "10.2196/53322",
+      "title": "Predicting Long COVID in the National COVID Cohort Collaborative Using Super Learner: Cohort Study",
+      "publication_year": 2024,
+      "publication_date": "2024-08-15",
+      "type": "article",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/39146534",
+      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11364083",
+      "primary_location": {
+        "id": "doi:10.2196/53322",
+        "doi": "10.2196/53322",
+        "landing_page_url": "https://doi.org/10.2196/53322",
+        "pdf_url": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-53322-accepted.pdf",
+        "is_oa": true,
+        "version": "publishedVersion",
+        "source": "JMIR Public Health and Surveillance",
+        "source_type": "journal"
+      },
+      "best_oa_location": {
+        "id": "doi:10.2196/53322",
+        "doi": "10.2196/53322",
+        "landing_page_url": "https://doi.org/10.2196/53322",
+        "pdf_url": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-53322-accepted.pdf",
+        "is_oa": true,
+        "version": "publishedVersion",
+        "source": "JMIR Public Health and Surveillance",
+        "source_type": "journal"
+      },
+      "locations": [
+        {
+          "id": "doi:10.2196/53322",
+          "doi": "10.2196/53322",
+          "landing_page_url": "https://doi.org/10.2196/53322",
+          "pdf_url": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-53322-accepted.pdf",
+          "is_oa": true,
+          "version": "publishedVersion",
+          "source": "JMIR Public Health and Surveillance",
+          "source_type": "journal"
+        },
+        {
+          "id": "doi:10.2196/preprints.53322",
+          "doi": "10.2196/preprints.53322",
+          "landing_page_url": "https://doi.org/10.2196/preprints.53322",
+          "pdf_url": null,
+          "is_oa": true,
+          "version": "submittedVersion",
+          "source": null,
+          "source_type": null
+        },
+        {
+          "id": "doi:10.1101/2023.07.27.23293272",
+          "doi": "10.1101/2023.07.27.23293272",
+          "landing_page_url": "https://doi.org/10.1101/2023.07.27.23293272",
+          "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2023/09/19/2023.07.27.23293272.full.pdf",
+          "is_oa": true,
+          "version": "submittedVersion",
+          "source": "medRxiv",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmh:oai:pubmedcentral.nih.gov:11364083",
+          "doi": null,
+          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11364083/",
+          "pdf_url": null,
+          "is_oa": true,
+          "version": "publishedVersion",
+          "source": "PubMed Central",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmid:39146534",
+          "doi": null,
+          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/39146534",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "publishedVersion",
+          "source": "PubMed",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmh:oai:doaj.org/article:54e3e207a3e34b1aa772b40f500dee76",
+          "doi": null,
+          "landing_page_url": "https://doaj.org/article/54e3e207a3e34b1aa772b40f500dee76",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "publishedVersion",
+          "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5014831537",
+          "display_name": "Yunwen Ji",
+          "raw_author_name": "Yunwen Ji",
+          "orcid": "0000-0002-6077-5102"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5101554420",
+          "display_name": "Haodong Li",
+          "raw_author_name": "Haodong Li",
+          "orcid": "0000-0003-4069-5743"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5056213580",
+          "display_name": "Jeremy Coyle",
+          "raw_author_name": "Jeremy Coyle",
+          "orcid": "0000-0002-9874-6649"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5086728908",
+          "display_name": "Junming Shi",
+          "raw_author_name": "Junming Shi",
+          "orcid": "0000-0002-1520-8387"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5016848069",
+          "display_name": "Rachael V. Phillips",
+          "raw_author_name": "Rachael V Phillips",
+          "orcid": "0000-0002-8474-591X"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5011313784",
+          "display_name": "Andrew Mertens",
+          "raw_author_name": "Andrew N Mertens",
+          "orcid": "0000-0002-1050-6721"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5032275725",
+          "display_name": "Romain Pirracchio",
+          "raw_author_name": "Romain Pirracchio",
+          "orcid": "0000-0002-7007-4908"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5110130449",
+          "display_name": "Mark J. van der Laan",
+          "raw_author_name": "Mark J van der Laan",
+          "orcid": "0000-0003-1432-5511"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5002618601",
+          "display_name": "Rena C. Patel",
+          "raw_author_name": "Rena C Patel",
+          "orcid": "0000-0001-9893-5856"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5044934375",
+          "display_name": "John M. Colford",
+          "raw_author_name": "John M Colford",
+          "orcid": "0000-0002-3288-6956"
+        },
+        {
+          "position": "last",
+          "author_id": "A5013304554",
+          "display_name": "Alan Hubbard",
+          "raw_author_name": "Alan E Hubbard",
+          "orcid": "0000-0002-3769-0127"
+        }
+      ],
+      "cited_by_count": 21,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 14
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 3
+        }
+      ],
+      "biblio": {
+        "volume": "10",
+        "issue": null,
+        "first_page": "e53322",
+        "last_page": "e53322"
       },
       "is_retracted": false,
       "is_paratext": false
@@ -3172,7 +3416,7 @@
           "landing_page_url": "https://doaj.org/article/fc8b927c62764ca1b7f11ebc4c7f5aba",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
+          "version": "publishedVersion",
           "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
           "source_type": "repository"
         },
@@ -3191,7 +3435,7 @@
         {
           "position": "first",
           "author_id": "A5089789268",
-          "display_name": "Timothy Bergquist",
+          "display_name": "Timothy R. Bergquist",
           "raw_author_name": "Timothy Bergquist",
           "orcid": "0000-0001-5614-8977"
         },
@@ -3929,10 +4173,10 @@
         "source_type": "conference"
       },
       "best_oa_location": {
-        "id": "doi:10.52202/085713-4650",
-        "doi": "10.52202/085713-4650",
-        "landing_page_url": "https://doi.org/10.52202/085713-4650",
-        "pdf_url": null,
+        "id": "pmh:oai:proceedings.neurips.cc:2025/cbacc0af7ca41fa6609aa13b7efd94ca",
+        "doi": null,
+        "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/cbacc0af7ca41fa6609aa13b7efd94ca-Abstract-Position_Paper_Track.html",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/cbacc0af7ca41fa6609aa13b7efd94ca-Paper-Position_Paper_Track.pdf",
         "is_oa": true,
         "version": "publishedVersion",
         "source": "neural information processing systems",
@@ -3944,6 +4188,16 @@
           "doi": "10.52202/085713-4650",
           "landing_page_url": "https://doi.org/10.52202/085713-4650",
           "pdf_url": null,
+          "is_oa": true,
+          "version": "publishedVersion",
+          "source": "neural information processing systems",
+          "source_type": "conference"
+        },
+        {
+          "id": "pmh:oai:proceedings.neurips.cc:2025/cbacc0af7ca41fa6609aa13b7efd94ca",
+          "doi": null,
+          "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/cbacc0af7ca41fa6609aa13b7efd94ca-Abstract-Position_Paper_Track.html",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/cbacc0af7ca41fa6609aa13b7efd94ca-Paper-Position_Paper_Track.pdf",
           "is_oa": true,
           "version": "publishedVersion",
           "source": "neural information processing systems",
@@ -3991,253 +4245,10 @@
         }
       ],
       "biblio": {
-        "volume": null,
+        "volume": "38",
         "issue": null,
         "first_page": "154476",
         "last_page": "154494"
-      },
-      "is_retracted": false,
-      "is_paratext": false
-    },
-    {
-      "id": "W4410391103",
-      "doi": "10.2196/68143",
-      "title": "Identifying People Living With or Those at Risk for HIV in a Nationally Sampled Electronic Health Record Repository Called the National Clinical Cohort Collaborative: Computational Phenotyping Study",
-      "publication_year": 2025,
-      "publication_date": "2025-07-11",
-      "type": "article",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/40644699",
-      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12299939",
-      "primary_location": {
-        "id": "doi:10.2196/68143",
-        "doi": "10.2196/68143",
-        "landing_page_url": "https://doi.org/10.2196/68143",
-        "pdf_url": null,
-        "is_oa": true,
-        "version": "publishedVersion",
-        "source": "JMIR Medical Informatics",
-        "source_type": "journal"
-      },
-      "best_oa_location": {
-        "id": "doi:10.2196/68143",
-        "doi": "10.2196/68143",
-        "landing_page_url": "https://doi.org/10.2196/68143",
-        "pdf_url": null,
-        "is_oa": true,
-        "version": "publishedVersion",
-        "source": "JMIR Medical Informatics",
-        "source_type": "journal"
-      },
-      "locations": [
-        {
-          "id": "doi:10.2196/68143",
-          "doi": "10.2196/68143",
-          "landing_page_url": "https://doi.org/10.2196/68143",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": "publishedVersion",
-          "source": "JMIR Medical Informatics",
-          "source_type": "journal"
-        },
-        {
-          "id": "doi:10.2196/preprints.68143",
-          "doi": "10.2196/preprints.68143",
-          "landing_page_url": "https://doi.org/10.2196/preprints.68143",
-          "pdf_url": null,
-          "is_oa": false,
-          "version": "submittedVersion",
-          "source": null,
-          "source_type": null
-        },
-        {
-          "id": "pmh:oai:pubmedcentral.nih.gov:12299939",
-          "doi": null,
-          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12299939/",
-          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12299939/pdf/",
-          "is_oa": true,
-          "version": "publishedVersion",
-          "source": "PubMed Central",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmid:40644699",
-          "doi": null,
-          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40644699",
-          "pdf_url": null,
-          "is_oa": false,
-          "version": "publishedVersion",
-          "source": "PubMed",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmh:oai:doaj.org/article:31e666c9163a46448ed1640ce50ce87b",
-          "doi": null,
-          "landing_page_url": "https://doaj.org/article/31e666c9163a46448ed1640ce50ce87b",
-          "pdf_url": null,
-          "is_oa": false,
-          "version": "submittedVersion",
-          "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
-          "source_type": "repository"
-        }
-      ],
-      "authorships": [
-        {
-          "position": "first",
-          "author_id": "A5085274034",
-          "display_name": "Eric G. Hurwitz",
-          "raw_author_name": "Eric Hurwitz",
-          "orcid": "0000-0002-6581-7754"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5050612973",
-          "display_name": "Cara D Varley",
-          "raw_author_name": "Cara D Varley",
-          "orcid": "0000-0003-3209-4489"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5056664137",
-          "display_name": "Alfred Jerrod Anzalone",
-          "raw_author_name": "A Jerrod Anzolone",
-          "orcid": "0000-0002-3212-7845"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5048962942",
-          "display_name": "Vithal Madhira",
-          "raw_author_name": "Vithal Madhira",
-          "orcid": "0000-0001-5359-1703"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5000376105",
-          "display_name": "Amy L. Olex",
-          "raw_author_name": "Amy L Olex",
-          "orcid": "0000-0001-8064-521X"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5014310245",
-          "display_name": "Jing Sun",
-          "raw_author_name": "Jing Sun",
-          "orcid": "0000-0003-3741-0962"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5044326194",
-          "display_name": "Dimple Vaidya",
-          "raw_author_name": "Dimple Vaidya",
-          "orcid": "0000-0002-2850-8880"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5002778123",
-          "display_name": "Nada A. Fadul",
-          "raw_author_name": "Nada Fadul",
-          "orcid": "0000-0001-5022-9063"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5012690958",
-          "display_name": "Jessica Y. Islam",
-          "raw_author_name": "Jessica Y Islam",
-          "orcid": "0000-0002-3690-3848"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5084815102",
-          "display_name": "Lesley E. Jackson",
-          "raw_author_name": "Lesley E Jackson",
-          "orcid": "0000-0002-9373-7620"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5085983888",
-          "display_name": "Kenneth J. Wilkins",
-          "raw_author_name": "Kenneth J Wilkins",
-          "orcid": "0000-0003-0531-7165"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5080035458",
-          "display_name": "Zachary Butzin-Dozier",
-          "raw_author_name": "Zachary Butzin-Dozier",
-          "orcid": "0000-0001-6419-0008"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5100417601",
-          "display_name": "Dongmei Li",
-          "raw_author_name": "Dongmei Li",
-          "orcid": "0000-0001-9140-2483"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5070820216",
-          "display_name": "Sandra E. Safo",
-          "raw_author_name": "Sandra E Safo",
-          "orcid": "0000-0001-9593-4778"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5050577151",
-          "display_name": "Julie A. McMurry",
-          "raw_author_name": "Julie A McMurry",
-          "orcid": "0000-0002-9353-5498"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5117249010",
-          "display_name": "Pooja Maheria",
-          "raw_author_name": "Pooja Maheria",
-          "orcid": "0009-0003-8462-9323"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5008716136",
-          "display_name": "Tommy L Williams",
-          "raw_author_name": "Tommy Williams",
-          "orcid": "0009-0004-4153-1227"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5056366854",
-          "display_name": "Shukri Ahmed Hassan",
-          "raw_author_name": "Shukri A Hassan",
-          "orcid": "0000-0001-6732-9263"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
-          "raw_author_name": "Melissa A Haendel",
-          "orcid": "0000-0001-9114-8737"
-        },
-        {
-          "position": "last",
-          "author_id": "A5002618601",
-          "display_name": "Rena C. Patel",
-          "raw_author_name": "Rena C Patel",
-          "orcid": "0000-0001-9893-5856"
-        }
-      ],
-      "cited_by_count": 4,
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 2
-        }
-      ],
-      "biblio": {
-        "volume": "13",
-        "issue": null,
-        "first_page": "e68143",
-        "last_page": "e68143"
       },
       "is_retracted": false,
       "is_paratext": false
@@ -4385,59 +4396,69 @@
       "is_paratext": false
     },
     {
-      "id": "W7128798745",
-      "doi": "10.1016/s2352-3018(25)00302-9",
-      "title": "Racial, ethnic, and regional disparities in HIV testing during the COVID-19 pandemic in the USA: a nationwide, retrospective, observational study using National Clinical Cohort Collaborative data",
+      "id": "W4410391103",
+      "doi": "10.2196/68143",
+      "title": "Identifying People Living With or Those at Risk for HIV in a Nationally Sampled Electronic Health Record Repository Called the National Clinical Cohort Collaborative: Computational Phenotyping Study",
       "publication_year": 2025,
-      "publication_date": "2025-01-01",
+      "publication_date": "2025-07-11",
       "type": "article",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/41698379",
-      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12948494",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/40644699",
+      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12299939",
       "primary_location": {
-        "id": "doi:10.1016/s2352-3018(25)00302-9",
-        "doi": "10.1016/s2352-3018(25)00302-9",
-        "landing_page_url": "https://doi.org/10.1016/s2352-3018(25)00302-9",
-        "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S2352301825003029",
+        "id": "doi:10.2196/68143",
+        "doi": "10.2196/68143",
+        "landing_page_url": "https://doi.org/10.2196/68143",
+        "pdf_url": null,
         "is_oa": true,
-        "version": "acceptedVersion",
-        "source": "The Lancet HIV",
+        "version": "publishedVersion",
+        "source": "JMIR Medical Informatics",
         "source_type": "journal"
       },
       "best_oa_location": {
-        "id": "doi:10.1016/s2352-3018(25)00302-9",
-        "doi": "10.1016/s2352-3018(25)00302-9",
-        "landing_page_url": "https://doi.org/10.1016/s2352-3018(25)00302-9",
-        "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S2352301825003029",
+        "id": "doi:10.2196/68143",
+        "doi": "10.2196/68143",
+        "landing_page_url": "https://doi.org/10.2196/68143",
+        "pdf_url": null,
         "is_oa": true,
-        "version": "acceptedVersion",
-        "source": "The Lancet HIV",
+        "version": "publishedVersion",
+        "source": "JMIR Medical Informatics",
         "source_type": "journal"
       },
       "locations": [
         {
-          "id": "doi:10.1016/s2352-3018(25)00302-9",
-          "doi": "10.1016/s2352-3018(25)00302-9",
-          "landing_page_url": "https://doi.org/10.1016/s2352-3018(25)00302-9",
-          "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S2352301825003029",
+          "id": "doi:10.2196/68143",
+          "doi": "10.2196/68143",
+          "landing_page_url": "https://doi.org/10.2196/68143",
+          "pdf_url": null,
           "is_oa": true,
-          "version": "acceptedVersion",
-          "source": "The Lancet HIV",
+          "version": "publishedVersion",
+          "source": "JMIR Medical Informatics",
           "source_type": "journal"
         },
         {
-          "id": "doi:10.2139/ssrn.5273921",
-          "doi": "10.2139/ssrn.5273921",
-          "landing_page_url": "https://doi.org/10.2139/ssrn.5273921",
+          "id": "doi:10.2196/preprints.68143",
+          "doi": "10.2196/preprints.68143",
+          "landing_page_url": "https://doi.org/10.2196/preprints.68143",
           "pdf_url": null,
-          "is_oa": true,
+          "is_oa": false,
           "version": "submittedVersion",
-          "source": "SSRN Electronic Journal",
+          "source": null,
+          "source_type": null
+        },
+        {
+          "id": "pmh:oai:pubmedcentral.nih.gov:12299939",
+          "doi": null,
+          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12299939/",
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12299939/pdf/",
+          "is_oa": true,
+          "version": "publishedVersion",
+          "source": "PubMed Central",
           "source_type": "repository"
         },
         {
-          "id": "pmid:41698379",
+          "id": "pmid:40644699",
           "doi": null,
-          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41698379",
+          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40644699",
           "pdf_url": null,
           "is_oa": false,
           "version": "publishedVersion",
@@ -4445,64 +4466,23 @@
           "source_type": "repository"
         },
         {
-          "id": "pmh:oai:pubmedcentral.nih.gov:12948494",
+          "id": "pmh:oai:doaj.org/article:31e666c9163a46448ed1640ce50ce87b",
           "doi": null,
-          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12948494/",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": "acceptedVersion",
-          "source": "PubMed Central",
-          "source_type": "repository"
-        },
-        {
-          "id": "pmh:cdr.lib.unc.edu:8w32rn67r",
-          "doi": null,
-          "landing_page_url": "https://cdr.lib.unc.edu/downloads/j3860q53s",
+          "landing_page_url": "https://doaj.org/article/31e666c9163a46448ed1640ce50ce87b",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
-          "source": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
-          "source_type": "repository"
-        },
-        {
-          "id": "doi:10.17615/3br4-ep29",
-          "doi": "10.17615/3br4-ep29",
-          "landing_page_url": "https://doi.org/10.17615/3br4-ep29",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": null,
-          "source": "UNC Libraries",
+          "version": "publishedVersion",
+          "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
           "source_type": "repository"
         }
       ],
       "authorships": [
         {
           "position": "first",
-          "author_id": "A5104163838",
-          "display_name": "Haishan Yang",
-          "raw_author_name": "Haishan Yang",
-          "orcid": "0000-0001-9441-8990"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5042538268",
-          "display_name": "Duolan Han",
-          "raw_author_name": "Duolan Han",
-          "orcid": null
-        },
-        {
-          "position": "middle",
           "author_id": "A5085274034",
           "display_name": "Eric G. Hurwitz",
           "raw_author_name": "Eric Hurwitz",
           "orcid": "0000-0002-6581-7754"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5037363029",
-          "display_name": "Jerrod Anzalone",
-          "raw_author_name": "Jerrod Anzalone",
-          "orcid": null
         },
         {
           "position": "middle",
@@ -4513,31 +4493,38 @@
         },
         {
           "position": "middle",
-          "author_id": "A5070820216",
-          "display_name": "Sandra E. Safo",
-          "raw_author_name": "Sandra E Safo",
-          "orcid": "0000-0001-9593-4778"
+          "author_id": "A5056664137",
+          "display_name": "Alfred Jerrod Anzalone",
+          "raw_author_name": "A Jerrod Anzolone",
+          "orcid": "0000-0002-3212-7845"
         },
         {
           "position": "middle",
-          "author_id": "A5125905491",
+          "author_id": "A5048962942",
+          "display_name": "Vithal Madhira",
+          "raw_author_name": "Vithal Madhira",
+          "orcid": "0000-0001-5359-1703"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5000376105",
+          "display_name": "Amy L. Olex",
+          "raw_author_name": "Amy L Olex",
+          "orcid": "0000-0001-8064-521X"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5014310245",
           "display_name": "Jing Sun",
           "raw_author_name": "Jing Sun",
           "orcid": "0000-0003-3741-0962"
         },
         {
           "position": "middle",
-          "author_id": "A5125909481",
-          "display_name": "Dongmei Li",
-          "raw_author_name": "Dongmei Li",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5058772437",
-          "display_name": "Marlene Camacho‐Rivera",
-          "raw_author_name": "Marlene Camacho-Rivera",
-          "orcid": "0000-0003-2343-2941"
+          "author_id": "A5044326194",
+          "display_name": "Dimple Vaidya",
+          "raw_author_name": "Dimple Vaidya",
+          "orcid": "0000-0002-2850-8880"
         },
         {
           "position": "middle",
@@ -4548,6 +4535,27 @@
         },
         {
           "position": "middle",
+          "author_id": "A5012690958",
+          "display_name": "Jessica Y. Islam",
+          "raw_author_name": "Jessica Y Islam",
+          "orcid": "0000-0002-3690-3848"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5084815102",
+          "display_name": "Lesley E. Jackson",
+          "raw_author_name": "Lesley E Jackson",
+          "orcid": "0000-0002-9373-7620"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5085983888",
+          "display_name": "Kenneth J. Wilkins",
+          "raw_author_name": "Kenneth J Wilkins",
+          "orcid": "0000-0003-0531-7165"
+        },
+        {
+          "position": "middle",
           "author_id": "A5080035458",
           "display_name": "Zachary Butzin-Dozier",
           "raw_author_name": "Zachary Butzin-Dozier",
@@ -4555,45 +4563,77 @@
         },
         {
           "position": "middle",
-          "author_id": "A5065274638",
-          "display_name": "Bohdan Nosyk",
-          "raw_author_name": "Bohdan Nosyk",
-          "orcid": "0000-0003-2513-3718"
+          "author_id": "A5100417601",
+          "display_name": "Dongmei Li",
+          "raw_author_name": "Dongmei Li",
+          "orcid": "0000-0001-9140-2483"
         },
         {
           "position": "middle",
+          "author_id": "A5070820216",
+          "display_name": "Sandra E. Safo",
+          "raw_author_name": "Sandra E Safo",
+          "orcid": "0000-0001-9593-4778"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5050577151",
+          "display_name": "Julie A. McMurry",
+          "raw_author_name": "Julie A McMurry",
+          "orcid": "0000-0002-9353-5498"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5117249010",
+          "display_name": "Pooja Maheria",
+          "raw_author_name": "Pooja Maheria",
+          "orcid": "0009-0003-8462-9323"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5008716136",
+          "display_name": "Tommy L Williams",
+          "raw_author_name": "Tommy Williams",
+          "orcid": "0009-0004-4153-1227"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5056366854",
+          "display_name": "Shukri Ahmed Hassan",
+          "raw_author_name": "Shukri A Hassan",
+          "orcid": "0000-0001-6732-9263"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5064320417",
+          "display_name": "Melissa Anne Haendel",
+          "raw_author_name": "Melissa A Haendel",
+          "orcid": "0000-0001-9114-8737"
+        },
+        {
+          "position": "last",
           "author_id": "A5002618601",
           "display_name": "Rena C. Patel",
           "raw_author_name": "Rena C Patel",
           "orcid": "0000-0001-9893-5856"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5035163426",
-          "display_name": "Xiao Zang",
-          "raw_author_name": "Xiao Zang",
-          "orcid": "0000-0002-5722-8255"
-        },
-        {
-          "position": "last",
-          "author_id": "A5060390916",
-          "display_name": "Christopher G. Chute",
-          "raw_author_name": "Christopher G Chute",
-          "orcid": "0000-0001-5437-2545"
         }
       ],
       "cited_by_count": 3,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 3
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
         }
       ],
       "biblio": {
         "volume": "13",
-        "issue": "3",
-        "first_page": "e185",
-        "last_page": "e193"
+        "issue": null,
+        "first_page": "e68143",
+        "last_page": "e68143"
       },
       "is_retracted": false,
       "is_paratext": false
@@ -4674,7 +4714,7 @@
           "landing_page_url": "https://doaj.org/article/839c1ad96f0d419da348fbd5b518c474",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
+          "version": "publishedVersion",
           "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
           "source_type": "repository"
         },
@@ -4850,7 +4890,7 @@
           "landing_page_url": "https://doaj.org/article/98aec5b0164a41f8b19a1bf544f33121",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
+          "version": "publishedVersion",
           "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
           "source_type": "repository"
         },
@@ -4909,7 +4949,7 @@
           "orcid": "0000-0001-7062-6293"
         }
       ],
-      "cited_by_count": 14,
+      "cited_by_count": 13,
       "counts_by_year": [
         {
           "year": 2025,
@@ -4921,7 +4961,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2021,
@@ -5499,7 +5539,7 @@
           "landing_page_url": "https://doaj.org/article/4c1d8c920387435fab6a7959911b1053",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
+          "version": "publishedVersion",
           "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
           "source_type": "repository"
         },
@@ -5832,7 +5872,7 @@
           "landing_page_url": "https://doaj.org/article/99fbc5ba05b1493da4c2db068e3da45d",
           "pdf_url": null,
           "is_oa": false,
-          "version": "submittedVersion",
+          "version": "publishedVersion",
           "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
           "source_type": "repository"
         }
@@ -6114,9 +6154,9 @@
       "is_paratext": false
     },
     {
-      "id": "W3212267884",
+      "id": "W3198931857",
       "doi": "10.1101/2021.11.10.21266206",
-      "title": "Effects of drinking water, sanitation, handwashing, and nutritional interventions on immune status in young children: a cluster-randomized controlled trial in rural Bangladesh",
+      "title": "Effects of Drinking Water, Sanitation, Handwashing, and Nutritional Interventions on Immune Status in Young Children: A Cluster-Randomised Controlled Trial in Rural Bangladesh",
       "publication_year": 2021,
       "publication_date": "2021-11-14",
       "type": "preprint",
@@ -6154,6 +6194,16 @@
           "source_type": "repository"
         },
         {
+          "id": "doi:10.2139/ssrn.3918273",
+          "doi": "10.2139/ssrn.3918273",
+          "landing_page_url": "https://doi.org/10.2139/ssrn.3918273",
+          "pdf_url": null,
+          "is_oa": true,
+          "version": "submittedVersion",
+          "source": "SSRN Electronic Journal",
+          "source_type": "repository"
+        },
+        {
           "id": "pmh:oai:escholarship.org:ark:/13030/qt3m8801xp",
           "doi": null,
           "landing_page_url": "https://escholarship.org/uc/item/3m8801xp",
@@ -6174,8 +6224,8 @@
         },
         {
           "position": "middle",
-          "author_id": "A5011313784",
-          "display_name": "Andrew Mertens",
+          "author_id": null,
+          "display_name": "Andrew N. Mertens",
           "raw_author_name": "Andrew N. Mertens",
           "orcid": "0000-0002-1050-6721"
         },
@@ -6188,14 +6238,14 @@
         },
         {
           "position": "middle",
-          "author_id": "A5024900485",
-          "display_name": "Md Ziaur Rahman",
+          "author_id": null,
+          "display_name": "Md. Ziaur Rahman",
           "raw_author_name": "Md. Ziaur Rahman",
-          "orcid": "0000-0002-8058-4602"
+          "orcid": null
         },
         {
           "position": "middle",
-          "author_id": "A5047215382",
+          "author_id": null,
           "display_name": "Lisa Hester",
           "raw_author_name": "Lisa Hester",
           "orcid": null
@@ -6209,7 +6259,7 @@
         },
         {
           "position": "middle",
-          "author_id": "A5008209846",
+          "author_id": null,
           "display_name": "Benjamin F. Arnold",
           "raw_author_name": "Benjamin F. Arnold",
           "orcid": "0000-0001-6105-7295"
@@ -6237,10 +6287,10 @@
         },
         {
           "position": "middle",
-          "author_id": "A5063293194",
-          "display_name": "Abul Kashem Shoab",
+          "author_id": null,
+          "display_name": "Abul K. Shoab",
           "raw_author_name": "Abul K. Shoab",
-          "orcid": "0000-0002-6497-1661"
+          "orcid": null
         },
         {
           "position": "middle",
@@ -6272,10 +6322,10 @@
         },
         {
           "position": "middle",
-          "author_id": "A5089705081",
-          "display_name": "Mahbubur M. Rahman",
+          "author_id": null,
+          "display_name": "Mahbubur Rahman",
           "raw_author_name": "Mahbubur Rahman",
-          "orcid": "0000-0003-0520-2683"
+          "orcid": null
         },
         {
           "position": "middle",
@@ -6300,38 +6350,38 @@
         },
         {
           "position": "middle",
-          "author_id": "A5013304554",
-          "display_name": "Alan Hubbard",
+          "author_id": null,
+          "display_name": "Alan E. Hubbard",
           "raw_author_name": "Alan E. Hubbard",
           "orcid": "0000-0002-3769-0127"
         },
         {
           "position": "middle",
-          "author_id": "A5066146615",
+          "author_id": null,
           "display_name": "Christine P. Stewart",
           "raw_author_name": "Christine P. Stewart",
-          "orcid": "0000-0003-4575-8571"
+          "orcid": null
         },
         {
           "position": "middle",
-          "author_id": "A5059886126",
+          "author_id": null,
           "display_name": "Lia C. H. Fernald",
           "raw_author_name": "Lia C. H. Fernald",
-          "orcid": "0000-0003-1555-4607"
+          "orcid": null
         },
         {
           "position": "middle",
-          "author_id": "A5044934375",
-          "display_name": "John M. Colford",
+          "author_id": null,
+          "display_name": "John M. Colford Jr.",
           "raw_author_name": "John M. Colford Jr.",
-          "orcid": "0000-0002-3288-6956"
+          "orcid": null
         },
         {
           "position": "middle",
-          "author_id": "A5035517653",
+          "author_id": null,
           "display_name": "Stephen P. Luby",
           "raw_author_name": "Stephen P. Luby",
-          "orcid": "0000-0001-5385-899X"
+          "orcid": null
         },
         {
           "position": "last",
@@ -6459,235 +6509,6 @@
       ],
       "biblio": {
         "volume": "17",
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_paratext": false
-    },
-    {
-      "id": "W3198931857",
-      "doi": "10.2139/ssrn.3918273",
-      "title": "Effects of Drinking Water, Sanitation, Handwashing, and Nutritional Interventions on Immune Status in Young Children: A Cluster-Randomised Controlled Trial in Rural Bangladesh",
-      "publication_year": 2021,
-      "publication_date": "2021-01-01",
-      "type": "preprint",
-      "pmid": null,
-      "pmcid": null,
-      "primary_location": {
-        "id": "doi:10.2139/ssrn.3918273",
-        "doi": "10.2139/ssrn.3918273",
-        "landing_page_url": "https://doi.org/10.2139/ssrn.3918273",
-        "pdf_url": null,
-        "is_oa": true,
-        "version": "submittedVersion",
-        "source": "SSRN Electronic Journal",
-        "source_type": "repository"
-      },
-      "best_oa_location": {
-        "id": "doi:10.2139/ssrn.3918273",
-        "doi": "10.2139/ssrn.3918273",
-        "landing_page_url": "https://doi.org/10.2139/ssrn.3918273",
-        "pdf_url": null,
-        "is_oa": true,
-        "version": "submittedVersion",
-        "source": "SSRN Electronic Journal",
-        "source_type": "repository"
-      },
-      "locations": [
-        {
-          "id": "doi:10.2139/ssrn.3918273",
-          "doi": "10.2139/ssrn.3918273",
-          "landing_page_url": "https://doi.org/10.2139/ssrn.3918273",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": "submittedVersion",
-          "source": "SSRN Electronic Journal",
-          "source_type": "repository"
-        }
-      ],
-      "authorships": [
-        {
-          "position": "first",
-          "author_id": "A5056679159",
-          "display_name": "Audrie Lin",
-          "raw_author_name": "Audrie Lin",
-          "orcid": "0000-0002-3877-3469"
-        },
-        {
-          "position": "middle",
-          "author_id": null,
-          "display_name": "Andrew N. Mertens",
-          "raw_author_name": "Andrew N. Mertens",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5103212330",
-          "display_name": "Sophia T. Tan",
-          "raw_author_name": "Sophia Tan",
-          "orcid": "0009-0000-5421-4627"
-        },
-        {
-          "position": "middle",
-          "author_id": null,
-          "display_name": "Md. Ziaur Rahman",
-          "raw_author_name": "Md. Ziaur Rahman",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": null,
-          "display_name": "Lisa Hester",
-          "raw_author_name": "Lisa Hester",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": null,
-          "display_name": "Lisa Kim",
-          "raw_author_name": "Lisa Kim",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": null,
-          "display_name": "Benjamin F. Arnold",
-          "raw_author_name": "Benjamin F. Arnold",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": null,
-          "display_name": "Md. Rabiul Karim",
-          "raw_author_name": "Md. Rabiul Karim",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5111143777",
-          "display_name": "Sunny Shahriar",
-          "raw_author_name": "Sunny Shahriar",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5076513732",
-          "display_name": "Shahjahan Ali",
-          "raw_author_name": "Shahjahan Ali",
-          "orcid": "0000-0003-3883-1208"
-        },
-        {
-          "position": "middle",
-          "author_id": null,
-          "display_name": "Abul K. Shoab",
-          "raw_author_name": "Abul K. Shoab",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5114006422",
-          "display_name": "Md Saheen Hossen",
-          "raw_author_name": "Md. Saheen Hossen",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5084062604",
-          "display_name": "Palash Mutsuddi",
-          "raw_author_name": "Palash Mutsuddi",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5046245557",
-          "display_name": "Syeda Luthfa Famida",
-          "raw_author_name": "Syeda Luthfa Famida",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5110859709",
-          "display_name": "Salma Akther",
-          "raw_author_name": "Salma Akther",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": null,
-          "display_name": "Mahbubur Rahman",
-          "raw_author_name": "Mahbubur Rahman",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5039005269",
-          "display_name": "Leanne E. Unicomb",
-          "raw_author_name": "Leanne Unicomb",
-          "orcid": "0000-0002-7757-5641"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5080035458",
-          "display_name": "Zachary Butzin-Dozier",
-          "raw_author_name": "Zachary Butzin-Dozier",
-          "orcid": "0000-0001-6419-0008"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5010604844",
-          "display_name": "Caitlin Hemlock",
-          "raw_author_name": "Caitlin Hemlock",
-          "orcid": "0000-0002-1714-1016"
-        },
-        {
-          "position": "middle",
-          "author_id": null,
-          "display_name": "Alan E. Hubbard",
-          "raw_author_name": "Alan E. Hubbard",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": null,
-          "display_name": "Christine P. Stewart",
-          "raw_author_name": "Christine P. Stewart",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5059886126",
-          "display_name": "Lia C. H. Fernald",
-          "raw_author_name": "Lia Fernald",
-          "orcid": "0000-0003-1555-4607"
-        },
-        {
-          "position": "middle",
-          "author_id": null,
-          "display_name": "John M. Colford, Jr.",
-          "raw_author_name": "John M. Colford, Jr.",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5035517653",
-          "display_name": "Stephen P. Luby",
-          "raw_author_name": "Stephen Luby",
-          "orcid": "0000-0001-5385-899X"
-        },
-        {
-          "position": "last",
-          "author_id": "A5045948196",
-          "display_name": "Firdaus S. Dhabhar",
-          "raw_author_name": "Firdaus S. Dhabhar",
-          "orcid": "0000-0002-2721-6130"
-        }
-      ],
-      "cited_by_count": 0,
-      "counts_by_year": [],
-      "biblio": {
-        "volume": null,
         "issue": null,
         "first_page": null,
         "last_page": null
@@ -6998,6 +6819,778 @@
         "issue": "1",
         "first_page": "3545727",
         "last_page": "3545727"
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W7110532613",
+      "doi": null,
+      "title": "Analysis Plan",
+      "publication_year": 2021,
+      "publication_date": "2021-11-27",
+      "type": "preprint",
+      "pmid": null,
+      "pmcid": null,
+      "primary_location": {
+        "id": "pmh:oai:share.osf.io:ddde42e8-18b9-4ec9-8bd1-d88fca772211",
+        "doi": null,
+        "landing_page_url": "https://osf.io/8kwuh",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "submittedVersion",
+        "source": "OSF Preprints (OSF Preprints)",
+        "source_type": "repository"
+      },
+      "best_oa_location": null,
+      "locations": [
+        {
+          "id": "pmh:oai:share.osf.io:ddde42e8-18b9-4ec9-8bd1-d88fca772211",
+          "doi": null,
+          "landing_page_url": "https://osf.io/8kwuh",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "OSF Preprints (OSF Preprints)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": null,
+          "display_name": "Caitlin Hemlock",
+          "raw_author_name": "Caitlin Hemlock",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5056679159",
+          "display_name": "Audrie Lin",
+          "raw_author_name": "Audrie Lin",
+          "orcid": "0000-0002-3877-3469"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5111062196",
+          "display_name": "Farheen Jamshed",
+          "raw_author_name": "Farheen Jamshed",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5103212330",
+          "display_name": "Sophia T. Tan",
+          "raw_author_name": "Sophia Tan",
+          "orcid": "0009-0000-5421-4627"
+        },
+        {
+          "position": "last",
+          "author_id": null,
+          "display_name": "Andrew Mertens",
+          "raw_author_name": "Andrew Mertens",
+          "orcid": null
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W7110557839",
+      "doi": null,
+      "title": "Analysis Plan",
+      "publication_year": 2021,
+      "publication_date": "2021-11-27",
+      "type": "preprint",
+      "pmid": null,
+      "pmcid": null,
+      "primary_location": {
+        "id": "pmh:oai:share.osf.io:bf264ae9-9e44-426d-9768-9e87dc0620d3",
+        "doi": null,
+        "landing_page_url": "https://osf.io/yf9wz",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "submittedVersion",
+        "source": "OSF Preprints (OSF Preprints)",
+        "source_type": "repository"
+      },
+      "best_oa_location": null,
+      "locations": [
+        {
+          "id": "pmh:oai:share.osf.io:bf264ae9-9e44-426d-9768-9e87dc0620d3",
+          "doi": null,
+          "landing_page_url": "https://osf.io/yf9wz",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "OSF Preprints (OSF Preprints)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5103212330",
+          "display_name": "Sophia T. Tan",
+          "raw_author_name": "Sophia Tan",
+          "orcid": "0009-0000-5421-4627"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5056679159",
+          "display_name": "Audrie Lin",
+          "raw_author_name": "Audrie Lin",
+          "orcid": "0000-0002-3877-3469"
+        },
+        {
+          "position": "last",
+          "author_id": null,
+          "display_name": "Andrew Mertens",
+          "raw_author_name": "Andrew Mertens",
+          "orcid": null
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W7110592270",
+      "doi": null,
+      "title": "Analysis Plan",
+      "publication_year": 2021,
+      "publication_date": "2021-11-23",
+      "type": "preprint",
+      "pmid": null,
+      "pmcid": null,
+      "primary_location": {
+        "id": "pmh:oai:share.osf.io:582362e4-7546-4e2d-bf09-ce839dd3487e",
+        "doi": null,
+        "landing_page_url": "https://osf.io/hzb6m",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "submittedVersion",
+        "source": "OSF Preprints (OSF Preprints)",
+        "source_type": "repository"
+      },
+      "best_oa_location": null,
+      "locations": [
+        {
+          "id": "pmh:oai:share.osf.io:582362e4-7546-4e2d-bf09-ce839dd3487e",
+          "doi": null,
+          "landing_page_url": "https://osf.io/hzb6m",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "OSF Preprints (OSF Preprints)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5056679159",
+          "display_name": "Audrie Lin",
+          "raw_author_name": "Audrie Lin",
+          "orcid": "0000-0002-3877-3469"
+        },
+        {
+          "position": "middle",
+          "author_id": null,
+          "display_name": "Andrew Mertens",
+          "raw_author_name": "Andrew Mertens",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5103212330",
+          "display_name": "Sophia T. Tan",
+          "raw_author_name": "Sophia Tan",
+          "orcid": "0009-0000-5421-4627"
+        },
+        {
+          "position": "middle",
+          "author_id": null,
+          "display_name": "Amy Li",
+          "raw_author_name": "Amy Li",
+          "orcid": null
+        },
+        {
+          "position": "last",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W7110610240",
+      "doi": null,
+      "title": "Analysis Plan",
+      "publication_year": 2021,
+      "publication_date": "2021-11-29",
+      "type": "preprint",
+      "pmid": null,
+      "pmcid": null,
+      "primary_location": {
+        "id": "pmh:oai:share.osf.io:3c8bdc8f-a3f7-47c3-936e-70422b2523f2",
+        "doi": null,
+        "landing_page_url": "https://osf.io/bvhqa",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "submittedVersion",
+        "source": "OSF Preprints (OSF Preprints)",
+        "source_type": "repository"
+      },
+      "best_oa_location": null,
+      "locations": [
+        {
+          "id": "pmh:oai:share.osf.io:3c8bdc8f-a3f7-47c3-936e-70422b2523f2",
+          "doi": null,
+          "landing_page_url": "https://osf.io/bvhqa",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "OSF Preprints (OSF Preprints)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": null,
+          "display_name": "Andrew Mertens",
+          "raw_author_name": "Andrew Mertens",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5103212330",
+          "display_name": "Sophia T. Tan",
+          "raw_author_name": "Sophia Tan",
+          "orcid": "0009-0000-5421-4627"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "last",
+          "author_id": "A5056679159",
+          "display_name": "Audrie Lin",
+          "raw_author_name": "Audrie Lin",
+          "orcid": "0000-0002-3877-3469"
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W7110620671",
+      "doi": null,
+      "title": "Analysis Plan",
+      "publication_year": 2021,
+      "publication_date": "2021-11-27",
+      "type": "preprint",
+      "pmid": null,
+      "pmcid": null,
+      "primary_location": {
+        "id": "pmh:oai:share.osf.io:d5924a9b-36cf-4451-8796-8c488a1c799c",
+        "doi": null,
+        "landing_page_url": "https://osf.io/jgbep",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "submittedVersion",
+        "source": "OSF Preprints (OSF Preprints)",
+        "source_type": "repository"
+      },
+      "best_oa_location": null,
+      "locations": [
+        {
+          "id": "pmh:oai:share.osf.io:d5924a9b-36cf-4451-8796-8c488a1c799c",
+          "doi": null,
+          "landing_page_url": "https://osf.io/jgbep",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "OSF Preprints (OSF Preprints)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": null,
+          "display_name": "Amy Li",
+          "raw_author_name": "Amy Li",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5056679159",
+          "display_name": "Audrie Lin",
+          "raw_author_name": "Audrie Lin",
+          "orcid": "0000-0002-3877-3469"
+        },
+        {
+          "position": "middle",
+          "author_id": null,
+          "display_name": "Andrew Mertens",
+          "raw_author_name": "Andrew Mertens",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5103212330",
+          "display_name": "Sophia T. Tan",
+          "raw_author_name": "Sophia Tan",
+          "orcid": "0009-0000-5421-4627"
+        },
+        {
+          "position": "last",
+          "author_id": "A5135757527",
+          "display_name": "Alexis V. Silvera",
+          "raw_author_name": "Alexis V. Silvera",
+          "orcid": null
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W7110697253",
+      "doi": null,
+      "title": "Analysis Plan",
+      "publication_year": 2021,
+      "publication_date": "2021-11-27",
+      "type": "preprint",
+      "pmid": null,
+      "pmcid": null,
+      "primary_location": {
+        "id": "pmh:oai:share.osf.io:17809e61-88e6-4e0d-a436-4d5680e39a9e",
+        "doi": null,
+        "landing_page_url": "https://osf.io/fqsjb",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "submittedVersion",
+        "source": "OSF Preprints (OSF Preprints)",
+        "source_type": "repository"
+      },
+      "best_oa_location": null,
+      "locations": [
+        {
+          "id": "pmh:oai:share.osf.io:17809e61-88e6-4e0d-a436-4d5680e39a9e",
+          "doi": null,
+          "landing_page_url": "https://osf.io/fqsjb",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "OSF Preprints (OSF Preprints)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": null,
+          "display_name": "Amy Li",
+          "raw_author_name": "Amy Li",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5056679159",
+          "display_name": "Audrie Lin",
+          "raw_author_name": "Audrie Lin",
+          "orcid": "0000-0002-3877-3469"
+        },
+        {
+          "position": "middle",
+          "author_id": null,
+          "display_name": "Andrew Mertens",
+          "raw_author_name": "Andrew Mertens",
+          "orcid": null
+        },
+        {
+          "position": "last",
+          "author_id": "A5103212330",
+          "display_name": "Sophia T. Tan",
+          "raw_author_name": "Sophia Tan",
+          "orcid": "0009-0000-5421-4627"
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W7112344622",
+      "doi": null,
+      "title": "Optimized Impact of Water, Sanitation, Hygiene, and Nutrition Interventions on Child Growth by Environmental Enteric Dysfunction and Pathogen Status for Young Children in Bangladesh",
+      "publication_year": 2024,
+      "publication_date": "2024-03-21",
+      "type": "preprint",
+      "pmid": null,
+      "pmcid": null,
+      "primary_location": {
+        "id": "pmh:oai:share.osf.io:888797a9-670f-4073-aba7-4b954bfd1994",
+        "doi": null,
+        "landing_page_url": "https://osf.io/cg8dv",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "submittedVersion",
+        "source": "OSF Preprints (OSF Preprints)",
+        "source_type": "repository"
+      },
+      "best_oa_location": null,
+      "locations": [
+        {
+          "id": "pmh:oai:share.osf.io:888797a9-670f-4073-aba7-4b954bfd1994",
+          "doi": null,
+          "landing_page_url": "https://osf.io/cg8dv",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "OSF Preprints (OSF Preprints)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "middle",
+          "author_id": null,
+          "display_name": "Andrew Mertens",
+          "raw_author_name": "Andrew Mertens",
+          "orcid": null
+        },
+        {
+          "position": "last",
+          "author_id": "A5056679159",
+          "display_name": "Audrie Lin",
+          "raw_author_name": "Audrie Lin",
+          "orcid": "0000-0002-3877-3469"
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W7112832871",
+      "doi": null,
+      "title": "Analysis plan",
+      "publication_year": 2023,
+      "publication_date": "2023-09-28",
+      "type": "preprint",
+      "pmid": null,
+      "pmcid": null,
+      "primary_location": {
+        "id": "pmh:oai:share.osf.io:b7a90a54-1ddc-4471-9f8e-963b3e0213ad",
+        "doi": null,
+        "landing_page_url": "https://osf.io/qtdm8",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "submittedVersion",
+        "source": "OSF Preprints (OSF Preprints)",
+        "source_type": "repository"
+      },
+      "best_oa_location": null,
+      "locations": [
+        {
+          "id": "pmh:oai:share.osf.io:b7a90a54-1ddc-4471-9f8e-963b3e0213ad",
+          "doi": null,
+          "landing_page_url": "https://osf.io/qtdm8",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "OSF Preprints (OSF Preprints)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "middle",
+          "author_id": null,
+          "display_name": "Andrew Mertens",
+          "raw_author_name": "Andrew Mertens",
+          "orcid": null
+        },
+        {
+          "position": "last",
+          "author_id": "A5056679159",
+          "display_name": "Audrie Lin",
+          "raw_author_name": "Audrie Lin",
+          "orcid": "0000-0002-3877-3469"
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W7113116432",
+      "doi": null,
+      "title": "Data and Analysis Scripts",
+      "publication_year": 2024,
+      "publication_date": "2024-03-21",
+      "type": "preprint",
+      "pmid": null,
+      "pmcid": null,
+      "primary_location": {
+        "id": "pmh:oai:share.osf.io:2f94e4ac-50f1-4d8b-9fc3-023e71c9eadb",
+        "doi": null,
+        "landing_page_url": "https://osf.io/ruz5f",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "submittedVersion",
+        "source": "OSF Preprints (OSF Preprints)",
+        "source_type": "repository"
+      },
+      "best_oa_location": null,
+      "locations": [
+        {
+          "id": "pmh:oai:share.osf.io:2f94e4ac-50f1-4d8b-9fc3-023e71c9eadb",
+          "doi": null,
+          "landing_page_url": "https://osf.io/ruz5f",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "OSF Preprints (OSF Preprints)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5056679159",
+          "display_name": "Audrie Lin",
+          "raw_author_name": "Audrie Lin",
+          "orcid": "0000-0002-3877-3469"
+        },
+        {
+          "position": "middle",
+          "author_id": null,
+          "display_name": "Andrew Mertens",
+          "raw_author_name": "Andrew Mertens",
+          "orcid": null
+        },
+        {
+          "position": "last",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W7113462464",
+      "doi": null,
+      "title": "Analysis Plan",
+      "publication_year": 2021,
+      "publication_date": "2021-11-27",
+      "type": "preprint",
+      "pmid": null,
+      "pmcid": null,
+      "primary_location": {
+        "id": "pmh:oai:share.osf.io:a0e56afc-fa8e-4d32-8e73-008f899ed46f",
+        "doi": null,
+        "landing_page_url": "https://osf.io/48tsz",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "submittedVersion",
+        "source": "OSF Preprints (OSF Preprints)",
+        "source_type": "repository"
+      },
+      "best_oa_location": null,
+      "locations": [
+        {
+          "id": "pmh:oai:share.osf.io:a0e56afc-fa8e-4d32-8e73-008f899ed46f",
+          "doi": null,
+          "landing_page_url": "https://osf.io/48tsz",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "submittedVersion",
+          "source": "OSF Preprints (OSF Preprints)",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5135757527",
+          "display_name": "Alexis V. Silvera",
+          "raw_author_name": "Alexis V. Silvera",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5056679159",
+          "display_name": "Audrie Lin",
+          "raw_author_name": "Audrie Lin",
+          "orcid": "0000-0002-3877-3469"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5111062196",
+          "display_name": "Farheen Jamshed",
+          "raw_author_name": "Farheen Jamshed",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5103212330",
+          "display_name": "Sophia T. Tan",
+          "raw_author_name": "Sophia Tan",
+          "orcid": "0009-0000-5421-4627"
+        },
+        {
+          "position": "middle",
+          "author_id": null,
+          "display_name": "Caitlin Hemlock",
+          "raw_author_name": "Caitlin Hemlock",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": null,
+          "display_name": "Andrew Mertens",
+          "raw_author_name": "Andrew Mertens",
+          "orcid": null
+        },
+        {
+          "position": "last",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary Butzin-Dozier",
+          "orcid": "0000-0001-6419-0008"
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
       },
       "is_retracted": false,
       "is_paratext": false
@@ -7542,20 +8135,20 @@
         "doi": "10.1016/j.ymgme.2026.110332",
         "landing_page_url": "https://doi.org/10.1016/j.ymgme.2026.110332",
         "pdf_url": null,
-        "is_oa": false,
+        "is_oa": true,
         "version": "publishedVersion",
         "source": "Molecular Genetics and Metabolism",
         "source_type": "journal"
       },
       "best_oa_location": {
-        "id": "doi:10.64898/2026.06.22.26356274",
-        "doi": "10.64898/2026.06.22.26356274",
-        "landing_page_url": "https://doi.org/10.64898/2026.06.22.26356274",
-        "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2026/06/24/2026.06.22.26356274.full.pdf",
+        "id": "doi:10.1016/j.ymgme.2026.110332",
+        "doi": "10.1016/j.ymgme.2026.110332",
+        "landing_page_url": "https://doi.org/10.1016/j.ymgme.2026.110332",
+        "pdf_url": null,
         "is_oa": true,
-        "version": "submittedVersion",
-        "source": "medRxiv",
-        "source_type": "repository"
+        "version": "publishedVersion",
+        "source": "Molecular Genetics and Metabolism",
+        "source_type": "journal"
       },
       "locations": [
         {
@@ -7563,7 +8156,7 @@
           "doi": "10.1016/j.ymgme.2026.110332",
           "landing_page_url": "https://doi.org/10.1016/j.ymgme.2026.110332",
           "pdf_url": null,
-          "is_oa": false,
+          "is_oa": true,
           "version": "publishedVersion",
           "source": "Molecular Genetics and Metabolism",
           "source_type": "journal"
@@ -7667,102 +8260,6 @@
         "issue": null,
         "first_page": "110332",
         "last_page": "110332"
-      },
-      "is_retracted": false,
-      "is_paratext": false
-    },
-    {
-      "id": "W7166855572",
-      "doi": "10.17615/0sh5-mt86",
-      "title": "Unlocking the Potential of Wear Time of a Wearable Device to Enhance Postpartum Depression Screening and Detection: Cross-Sectional Study.",
-      "publication_year": 2025,
-      "publication_date": "2025-01-01",
-      "type": "article",
-      "pmid": null,
-      "pmcid": null,
-      "primary_location": {
-        "id": "doi:10.17615/0sh5-mt86",
-        "doi": "10.17615/0sh5-mt86",
-        "landing_page_url": "https://doi.org/10.17615/0sh5-mt86",
-        "pdf_url": null,
-        "is_oa": true,
-        "version": null,
-        "source": "UNC Libraries",
-        "source_type": "repository"
-      },
-      "best_oa_location": {
-        "id": "doi:10.17615/0sh5-mt86",
-        "doi": "10.17615/0sh5-mt86",
-        "landing_page_url": "https://doi.org/10.17615/0sh5-mt86",
-        "pdf_url": null,
-        "is_oa": true,
-        "version": null,
-        "source": "UNC Libraries",
-        "source_type": "repository"
-      },
-      "locations": [
-        {
-          "id": "doi:10.17615/0sh5-mt86",
-          "doi": "10.17615/0sh5-mt86",
-          "landing_page_url": "https://doi.org/10.17615/0sh5-mt86",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": null,
-          "source": "UNC Libraries",
-          "source_type": "repository"
-        }
-      ],
-      "authorships": [
-        {
-          "position": "first",
-          "author_id": "A5000446863",
-          "display_name": "Samantha E Meltzer-Brody",
-          "raw_author_name": "Meltzer-Brody, Samantha",
-          "orcid": "0000-0002-8509-408X"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5085274034",
-          "display_name": "Eric G. Hurwitz",
-          "raw_author_name": "Hurwitz, Eric",
-          "orcid": "0000-0002-6581-7754"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5080035458",
-          "display_name": "Zachary Butzin-Dozier",
-          "raw_author_name": "Butzin-Dozier, Zachary",
-          "orcid": "0000-0001-6419-0008"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5002618601",
-          "display_name": "Rena C. Patel",
-          "raw_author_name": "Patel, Rena C",
-          "orcid": "0000-0001-9893-5856"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
-          "raw_author_name": "Haendel, Melissa A",
-          "orcid": "0000-0001-9114-8737"
-        },
-        {
-          "position": "last",
-          "author_id": "A5047270546",
-          "display_name": "Noémie Elhadad",
-          "raw_author_name": "Elhadad, Noémie",
-          "orcid": "0000-0001-9721-5240"
-        }
-      ],
-      "cited_by_count": 0,
-      "counts_by_year": [],
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
       },
       "is_retracted": false,
       "is_paratext": false
@@ -8683,182 +9180,6 @@
       "is_paratext": false
     },
     {
-      "id": "W7196923174",
-      "doi": "10.17615/pg75-rh65",
-      "title": "COVID-19 vaccination timing, relative to acute COVID-19, and subsequent risk of long COVID",
-      "publication_year": 2026,
-      "publication_date": "2026-08-06",
-      "type": "article",
-      "pmid": null,
-      "pmcid": null,
-      "primary_location": {
-        "id": "pmh:cdr.lib.unc.edu:mp48sw19k",
-        "doi": null,
-        "landing_page_url": "https://doi.org/10.17615/pg75-rh65",
-        "pdf_url": "https://cdr.lib.unc.edu/downloads/fx71b3528",
-        "is_oa": true,
-        "version": "submittedVersion",
-        "source": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
-        "source_type": "repository"
-      },
-      "best_oa_location": {
-        "id": "pmh:cdr.lib.unc.edu:mp48sw19k",
-        "doi": null,
-        "landing_page_url": "https://doi.org/10.17615/pg75-rh65",
-        "pdf_url": "https://cdr.lib.unc.edu/downloads/fx71b3528",
-        "is_oa": true,
-        "version": "submittedVersion",
-        "source": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
-        "source_type": "repository"
-      },
-      "locations": [
-        {
-          "id": "pmh:cdr.lib.unc.edu:mp48sw19k",
-          "doi": null,
-          "landing_page_url": "https://doi.org/10.17615/pg75-rh65",
-          "pdf_url": "https://cdr.lib.unc.edu/downloads/fx71b3528",
-          "is_oa": true,
-          "version": "submittedVersion",
-          "source": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
-          "source_type": "repository"
-        },
-        {
-          "id": "doi:10.17615/pg75-rh65",
-          "doi": "10.17615/pg75-rh65",
-          "landing_page_url": "https://doi.org/10.17615/pg75-rh65",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": null,
-          "source": "UNC Libraries",
-          "source_type": "repository"
-        }
-      ],
-      "authorships": [
-        {
-          "position": "first",
-          "author_id": "A5085274034",
-          "display_name": "Eric G. Hurwitz",
-          "raw_author_name": "Hurwitz, Eric",
-          "orcid": "0000-0002-6581-7754"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5144227871",
-          "display_name": "National Clinical Cohort Collaborative Consortium",
-          "raw_author_name": "National Clinical Cohort Collaborative Consortium",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5159382334",
-          "display_name": "Sarang Deshpande",
-          "raw_author_name": "Deshpande, Sarang",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5145601513",
-          "display_name": "Junming Shi",
-          "raw_author_name": "Shi, Junming",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5013304554",
-          "display_name": "Alan Hubbard",
-          "raw_author_name": "Hubbard, Alan E.",
-          "orcid": "0000-0002-3769-0127"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5082284400",
-          "display_name": "Letianchu Wang",
-          "raw_author_name": "Wang, Lin-Chiun",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5016848069",
-          "display_name": "Rachael V. Phillips",
-          "raw_author_name": "Phillips, Rachael V.",
-          "orcid": "0000-0002-8474-591X"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5110130449",
-          "display_name": "Mark J. van der Laan",
-          "raw_author_name": "van der Laan, Mark J.",
-          "orcid": "0000-0003-1432-5511"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5044934375",
-          "display_name": "John M. Colford",
-          "raw_author_name": "Colford, John M.",
-          "orcid": "0000-0002-3288-6956"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5014831537",
-          "display_name": "Yunwen Ji",
-          "raw_author_name": "Ji, Yunwen",
-          "orcid": "0000-0002-6077-5102"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5002618601",
-          "display_name": "Rena C. Patel",
-          "raw_author_name": "Patel, Rena C.",
-          "orcid": "0000-0001-9893-5856"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5080035458",
-          "display_name": "Zachary Butzin-Dozier",
-          "raw_author_name": "Butzin-Dozier, Zachary",
-          "orcid": "0000-0001-6419-0008"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5136221094",
-          "display_name": "Andrew Mertens",
-          "raw_author_name": "Mertens, Andrew",
-          "orcid": "0000-0002-1050-6721"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5125905491",
-          "display_name": "Jing Sun",
-          "raw_author_name": "Sun, Jing",
-          "orcid": "0000-0003-3741-0962"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5122873197",
-          "display_name": "A. Jerrod Anzalone",
-          "raw_author_name": "Anzalone, A. Jerrod",
-          "orcid": null
-        },
-        {
-          "position": "last",
-          "author_id": "A5120099409",
-          "display_name": "Jeremy Coyle",
-          "raw_author_name": "Coyle, Jeremy",
-          "orcid": null
-        }
-      ],
-      "cited_by_count": 0,
-      "counts_by_year": [],
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_paratext": false
-    },
-    {
       "id": "W7213609112",
       "doi": "10.1093/ofid/ofag560",
       "title": "Increasing Multimorbidity Burden After COVID-19 Infection Among People With and Without HIV in the United States: Insights From the National Clinical Cohort Collaborative (N3C)",
@@ -8916,6 +9237,26 @@
           "is_oa": false,
           "version": "publishedVersion",
           "source": "PubMed",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmh:cdr.lib.unc.edu:9880w771k",
+          "doi": null,
+          "landing_page_url": "https://doi.org/10.17615/a2qk-mm89",
+          "pdf_url": "https://cdr.lib.unc.edu/downloads/pk02ct795",
+          "is_oa": true,
+          "version": "submittedVersion",
+          "source": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
+          "source_type": "repository"
+        },
+        {
+          "id": "doi:10.17615/a2qk-mm89",
+          "doi": "10.17615/a2qk-mm89",
+          "landing_page_url": "https://doi.org/10.17615/a2qk-mm89",
+          "pdf_url": null,
+          "is_oa": true,
+          "version": null,
+          "source": "UNC Libraries",
           "source_type": "repository"
         }
       ],
@@ -9633,210 +9974,6 @@
       "is_paratext": false
     },
     {
-      "id": "W7214183104",
-      "doi": "10.17615/a2qk-mm89",
-      "title": "Increasing multimorbidity burden after COVID-19 Infection Among People with and without HIV in the United States: Insights from the National Clinical Cohort Collaborative (N3C)",
-      "publication_year": 2026,
-      "publication_date": "2026-09-24",
-      "type": "article",
-      "pmid": null,
-      "pmcid": null,
-      "primary_location": {
-        "id": "pmh:cdr.lib.unc.edu:9880w771k",
-        "doi": null,
-        "landing_page_url": "https://doi.org/10.17615/a2qk-mm89",
-        "pdf_url": "https://cdr.lib.unc.edu/downloads/pk02ct795",
-        "is_oa": true,
-        "version": "submittedVersion",
-        "source": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
-        "source_type": "repository"
-      },
-      "best_oa_location": {
-        "id": "pmh:cdr.lib.unc.edu:9880w771k",
-        "doi": null,
-        "landing_page_url": "https://doi.org/10.17615/a2qk-mm89",
-        "pdf_url": "https://cdr.lib.unc.edu/downloads/pk02ct795",
-        "is_oa": true,
-        "version": "submittedVersion",
-        "source": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
-        "source_type": "repository"
-      },
-      "locations": [
-        {
-          "id": "pmh:cdr.lib.unc.edu:9880w771k",
-          "doi": null,
-          "landing_page_url": "https://doi.org/10.17615/a2qk-mm89",
-          "pdf_url": "https://cdr.lib.unc.edu/downloads/pk02ct795",
-          "is_oa": true,
-          "version": "submittedVersion",
-          "source": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
-          "source_type": "repository"
-        },
-        {
-          "id": "doi:10.17615/a2qk-mm89",
-          "doi": "10.17615/a2qk-mm89",
-          "landing_page_url": "https://doi.org/10.17615/a2qk-mm89",
-          "pdf_url": null,
-          "is_oa": true,
-          "version": null,
-          "source": "UNC Libraries",
-          "source_type": "repository"
-        }
-      ],
-      "authorships": [
-        {
-          "position": "first",
-          "author_id": "A5152654496",
-          "display_name": "National Clinical Cohort Collaborative (N3C)",
-          "raw_author_name": "National Clinical Cohort Collaborative (N3C)",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5070820216",
-          "display_name": "Sandra E. Safo",
-          "raw_author_name": "Safo, Sandra E",
-          "orcid": "0000-0001-9593-4778"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
-          "raw_author_name": "Haendel, Melissa A",
-          "orcid": "0000-0001-9114-8737"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5058772437",
-          "display_name": "Marlene Camacho‐Rivera",
-          "raw_author_name": "Camacho-Rivera, Marlene",
-          "orcid": "0000-0003-2343-2941"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5023914977",
-          "display_name": "Shixiong Wei",
-          "raw_author_name": "Wei, Shixiong",
-          "orcid": "0000-0002-1370-7967"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5080035458",
-          "display_name": "Zachary Butzin-Dozier",
-          "raw_author_name": "Butzin-Dozier, Zachary",
-          "orcid": "0000-0001-6419-0008"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5012690958",
-          "display_name": "Jessica Y. Islam",
-          "raw_author_name": "Islam, Jessica Y",
-          "orcid": "0000-0002-3690-3848"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5002778123",
-          "display_name": "Nada A. Fadul",
-          "raw_author_name": "Fadul, Nada",
-          "orcid": "0000-0001-5022-9063"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5138888541",
-          "display_name": "Yumeng Wang",
-          "raw_author_name": "Wang, Yumeng",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5060390916",
-          "display_name": "Christopher G. Chute",
-          "raw_author_name": "Chute, Christopher G",
-          "orcid": "0000-0001-5437-2545"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5091618924",
-          "display_name": "Ahmed H. Sabit",
-          "raw_author_name": "Sabit, Ahmed",
-          "orcid": "0000-0002-6535-0672"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5085274034",
-          "display_name": "Eric G. Hurwitz",
-          "raw_author_name": "Hurwitz, Eric",
-          "orcid": "0000-0002-6581-7754"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5050612973",
-          "display_name": "Cara D Varley",
-          "raw_author_name": "Varley, Cara D",
-          "orcid": "0000-0003-3209-4489"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5152709521",
-          "display_name": "Rena C Patel",
-          "raw_author_name": "Patel, Rena C",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5100417629",
-          "display_name": "Dongmei Li",
-          "raw_author_name": "Li, Dongmei",
-          "orcid": "0000-0003-3819-355X"
-        },
-        {
-          "position": "middle",
-          "author_id": "A5152578974",
-          "display_name": "Todd T Brown",
-          "raw_author_name": "Brown, Todd T",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5037363029",
-          "display_name": "Jerrod Anzalone",
-          "raw_author_name": "Anzalone, Jerrod",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5152710730",
-          "display_name": "Jing Sun",
-          "raw_author_name": "Sun, Jing",
-          "orcid": null
-        },
-        {
-          "position": "middle",
-          "author_id": "A5000376105",
-          "display_name": "Amy L. Olex",
-          "raw_author_name": "Olex, Amy L",
-          "orcid": "0000-0001-8064-521X"
-        },
-        {
-          "position": "last",
-          "author_id": "A5116074964",
-          "display_name": "Emmanuel Nazaire Essam Nkodo",
-          "raw_author_name": "Nkodo, Emmanuel Nazaire Essam",
-          "orcid": "0009-0006-4388-8398"
-        }
-      ],
-      "cited_by_count": 0,
-      "counts_by_year": [],
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_paratext": false
-    },
-    {
       "id": "W7221831451",
       "doi": "10.1002/art.70361",
       "title": "Higher Risk of Long COVID Among Patients With Autoimmune Rheumatic Diseases and Immunomodulatory Therapy: A Retrospective Cohort Analysis of National US Data",
@@ -10123,6 +10260,171 @@
       "is_paratext": false
     },
     {
+      "id": "W7225344353",
+      "doi": "10.2337/doc26-0057",
+      "title": "Risk Factors for Incident Diabetes After SARS-CoV-2 Infection Across Variant Eras: Findings From the National Clinical Cohort Collaborative (N3C) COVID-19 Enclave",
+      "publication_year": 2026,
+      "publication_date": "2026-11-01",
+      "type": "article",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/43163198",
+      "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13849168",
+      "primary_location": {
+        "id": "doi:10.2337/doc26-0057",
+        "doi": "10.2337/doc26-0057",
+        "landing_page_url": "https://doi.org/10.2337/doc26-0057",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "publishedVersion",
+        "source": "Diabetes Obesity and Cardiometabolic CARE",
+        "source_type": "journal"
+      },
+      "best_oa_location": {
+        "id": "pmh:oai:pubmedcentral.nih.gov:13849168",
+        "doi": null,
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849168/",
+        "pdf_url": null,
+        "is_oa": true,
+        "version": "publishedVersion",
+        "source": "PubMed Central",
+        "source_type": "repository"
+      },
+      "locations": [
+        {
+          "id": "doi:10.2337/doc26-0057",
+          "doi": "10.2337/doc26-0057",
+          "landing_page_url": "https://doi.org/10.2337/doc26-0057",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "publishedVersion",
+          "source": "Diabetes Obesity and Cardiometabolic CARE",
+          "source_type": "journal"
+        },
+        {
+          "id": "pmh:oai:pubmedcentral.nih.gov:13849168",
+          "doi": null,
+          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849168/",
+          "pdf_url": null,
+          "is_oa": true,
+          "version": "publishedVersion",
+          "source": "PubMed Central",
+          "source_type": "repository"
+        },
+        {
+          "id": "pmid:43163198",
+          "doi": null,
+          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/43163198",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "publishedVersion",
+          "source": "PubMed",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5086498395",
+          "display_name": "Rachel Wong",
+          "raw_author_name": "Rachel Wong",
+          "orcid": "0000-0003-3108-7324"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5111306521",
+          "display_name": "Lindsey E. Turner",
+          "raw_author_name": "Lindsey E. Turner",
+          "orcid": "0000-0003-2839-901X"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5115444811",
+          "display_name": "Margaret A Hall",
+          "raw_author_name": "Margaret A. Hall",
+          "orcid": "0000-0002-6263-440X"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5009702241",
+          "display_name": "Carolyn T. Bramante",
+          "raw_author_name": "Carolyn T. Bramante",
+          "orcid": "0000-0001-5858-2080"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5040182038",
+          "display_name": "John B. Buse",
+          "raw_author_name": "John B. Buse",
+          "orcid": "0000-0002-9723-3876"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5077107233",
+          "display_name": "Jared D. Huling",
+          "raw_author_name": "Jared D. Huling",
+          "orcid": "0000-0003-0670-4845"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5126237661",
+          "display_name": "Steven G. Johnson",
+          "raw_author_name": "Steven G. Johnson",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5043069598",
+          "display_name": "Til Stürmer",
+          "raw_author_name": "Til Stürmer",
+          "orcid": "0000-0002-9204-7177"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5017119016",
+          "display_name": "Talia D. Wiggen",
+          "raw_author_name": "Talia D. Wiggen",
+          "orcid": "0000-0002-5234-3238"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5085983888",
+          "display_name": "Kenneth J. Wilkins",
+          "raw_author_name": "Kenneth J. Wilkins",
+          "orcid": "0000-0003-0531-7165"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5072378317",
+          "display_name": "Hsin‐Chieh Yeh",
+          "raw_author_name": "Hsin-Chieh Yeh",
+          "orcid": "0000-0002-5738-0652"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary B. Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "last",
+          "author_id": "A5029406825",
+          "display_name": "Jane E.B. Reusch",
+          "raw_author_name": "Jane Reusch",
+          "orcid": "0000-0001-8620-1003"
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": "1",
+        "issue": "6",
+        "first_page": "1041",
+        "last_page": "1050"
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
       "id": "W7225347184",
       "doi": "10.2337/figshare.33894268.v1",
       "title": "Risk Factors for Incident Diabetes following SARS-CoV-2 Infection Across Variant Eras: Findings from the National Clinical Cohort Collaborative (N3C) COVID-19 Enclave",
@@ -10254,6 +10556,191 @@
           "display_name": "Jane Reusch",
           "raw_author_name": "Jane Reusch",
           "orcid": null
+        }
+      ],
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_paratext": false
+    },
+    {
+      "id": "W7225401426",
+      "doi": "10.1111/dom.71502/v2/response1",
+      "title": "Author response for \"Metformin and Severe Post-COVID-19 Outcomes Among Individuals with Diabetes Mellitus\"",
+      "publication_year": 2026,
+      "publication_date": "2026-10-06",
+      "type": "peer-review",
+      "pmid": null,
+      "pmcid": null,
+      "primary_location": {
+        "id": "doi:10.1111/dom.71502/v2/response1",
+        "doi": "10.1111/dom.71502/v2/response1",
+        "landing_page_url": "https://doi.org/10.1111/dom.71502/v2/response1",
+        "pdf_url": null,
+        "is_oa": false,
+        "version": "publishedVersion",
+        "source": "Publons reviews and discussion",
+        "source_type": "repository"
+      },
+      "best_oa_location": null,
+      "locations": [
+        {
+          "id": "doi:10.1111/dom.71502/v2/response1",
+          "doi": "10.1111/dom.71502/v2/response1",
+          "landing_page_url": "https://doi.org/10.1111/dom.71502/v2/response1",
+          "pdf_url": null,
+          "is_oa": false,
+          "version": "publishedVersion",
+          "source": "Publons reviews and discussion",
+          "source_type": "repository"
+        }
+      ],
+      "authorships": [
+        {
+          "position": "first",
+          "author_id": "A5080035458",
+          "display_name": "Zachary Butzin-Dozier",
+          "raw_author_name": "Zachary B. Dozier",
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5161045241",
+          "display_name": "Lin‐Chiun Wang",
+          "raw_author_name": "Lin‐Chiun Wang",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5014831537",
+          "display_name": "Yunwen Ji",
+          "raw_author_name": "Yunwen Ji",
+          "orcid": "0000-0002-6077-5102"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5056664137",
+          "display_name": "Alfred Jerrod Anzalone",
+          "raw_author_name": "A. Jerrod Anzalone",
+          "orcid": "0000-0002-3212-7845"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5073021334",
+          "display_name": "Oluwasolape Olawore",
+          "raw_author_name": "Oluwasolape Olawore",
+          "orcid": "0000-0002-8954-6426"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5004210323",
+          "display_name": "Ryan Hafen",
+          "raw_author_name": "Ryan Hafen",
+          "orcid": "0000-0002-5516-8367"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5085274034",
+          "display_name": "Eric G. Hurwitz",
+          "raw_author_name": "Eric Hurwitz",
+          "orcid": "0000-0002-6581-7754"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5161058281",
+          "display_name": "Manav Kumar",
+          "raw_author_name": "Manav Kumar",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5002618601",
+          "display_name": "Rena C. Patel",
+          "raw_author_name": "Rena C. Patel",
+          "orcid": "0000-0001-9893-5856"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5094170197",
+          "display_name": "Ariana Budhihartanto",
+          "raw_author_name": "Ariana Budhihartanto",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5158702397",
+          "display_name": "Mark van der Laan",
+          "raw_author_name": "Mark van der Laan",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5044934375",
+          "display_name": "John M. Colford",
+          "raw_author_name": "John M. Colford",
+          "orcid": "0000-0002-3288-6956"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5161051400",
+          "display_name": "Alan E. Hubbard",
+          "raw_author_name": "Alan E. Hubbard",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5040182038",
+          "display_name": "John B. Buse",
+          "raw_author_name": "John B. Buse",
+          "orcid": "0000-0002-9723-3876"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5126237661",
+          "display_name": "Steven G. Johnson",
+          "raw_author_name": "Steven G. Johnson",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5029406825",
+          "display_name": "Jane E.B. Reusch",
+          "raw_author_name": "Jane Reusch",
+          "orcid": "0000-0001-8620-1003"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5161037520",
+          "display_name": "Lauren E. Chan",
+          "raw_author_name": "Lauren E. Chan",
+          "orcid": null
+        },
+        {
+          "position": "middle",
+          "author_id": "A5130361035",
+          "display_name": "Richard Moffitt",
+          "raw_author_name": "Richard Moffitt",
+          "orcid": "0000-0003-2723-5902"
+        },
+        {
+          "position": "middle",
+          "author_id": "A5086498395",
+          "display_name": "Rachel Wong",
+          "raw_author_name": "Rachel Wong",
+          "orcid": "0000-0003-3108-7324"
+        },
+        {
+          "position": "last",
+          "author_id": "A5009702241",
+          "display_name": "Carolyn T. Bramante",
+          "raw_author_name": "Carolyn Bramante",
+          "orcid": "0000-0001-5858-2080"
         }
       ],
       "cited_by_count": 0,

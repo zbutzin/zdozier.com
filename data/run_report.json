@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-08T03:20:31Z",
-  "finished": "2026-12-08T03:21:14Z",
+  "started": "2026-12-11T17:50:05Z",
+  "finished": "2026-12-11T17:50:23Z",
   "ok": true,
   "sources": {
     "orcid": {
@@ -8,23 +8,23 @@
       "count": 46,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-08T03:20:31Z",
+      "fetched_at": "2026-12-11T17:50:05Z",
       "requests": 3
     },
     "openalex": {
       "ok": true,
-      "count": 46,
+      "count": 54,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-08T03:20:31Z",
+      "fetched_at": "2026-12-11T17:50:06Z",
       "requests": 2
     },
     "europepmc": {
       "ok": true,
-      "count": 45,
+      "count": 46,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-08T03:20:32Z",
+      "fetched_at": "2026-12-11T17:50:07Z",
       "requests": 1
     },
     "crossref": {
@@ -32,15 +32,15 @@
       "count": 34,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-08T03:21:03Z",
-      "requests": 6
+      "fetched_at": "2026-12-11T17:50:09Z",
+      "requests": 26
     },
     "reporter": {
       "ok": true,
       "count": 1,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-08T03:21:08Z",
+      "fetched_at": "2026-12-11T17:50:18Z",
       "requests": 4
     },
     "github": {
@@ -48,7 +48,7 @@
       "count": 7,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-08T03:21:12Z",
+      "fetched_at": "2026-12-11T17:50:22Z",
       "requests": 1
     }
   },
@@ -56,12 +56,21 @@
   "removed_works": [],
   "new_grants": [],
   "warnings": [
+    "OpenAlex work without a DOI skipped: W7110532613 \"Analysis Plan\"",
+    "OpenAlex work without a DOI skipped: W7110557839 \"Analysis Plan\"",
+    "OpenAlex work without a DOI skipped: W7110592270 \"Analysis Plan\"",
+    "OpenAlex work without a DOI skipped: W7110610240 \"Analysis Plan\"",
+    "OpenAlex work without a DOI skipped: W7110620671 \"Analysis Plan\"",
+    "OpenAlex work without a DOI skipped: W7110697253 \"Analysis Plan\"",
+    "OpenAlex work without a DOI skipped: W7112344622 \"Optimized Impact of Water, Sanitation, Hygiene, and Nutrition Interventions on Child Growt\"",
+    "OpenAlex work without a DOI skipped: W7112832871 \"Analysis plan\"",
+    "OpenAlex work without a DOI skipped: W7113116432 \"Data and Analysis Scripts\"",
+    "OpenAlex work without a DOI skipped: W7113462464 \"Analysis Plan\"",
     "OpenAlex work without a DOI skipped: W7160730250 \"WASH Benefits Bangladesh Analysis of Nutrition, Stress, Estriol, and Inflammation During P\"",
-    "OpenAlex items that are not publications were skipped: 10.1162/2e3983f5.ce1c98c7 (peer-review), 10.1162/2e3983f5.c3345096 (peer-review)",
+    "OpenAlex items that are not publications were skipped: 10.1162/2e3983f5.ce1c98c7 (peer-review), 10.1162/2e3983f5.c3345096 (peer-review), 10.1111/dom.71502/v2/response1 (peer-review)",
     "version link 10.2337/figshare.33894268 <-> 10.2337/doc26-0057 (crossref-relation) not applied: two published DOIs (10.2337/doc26-0057, 10.2337/figshare.33894268)",
     "version link 10.2337/figshare.33894268.v1 <-> 10.2337/doc26-0057 (crossref-relation) not applied: two published DOIs (10.2337/doc26-0057, 10.2337/figshare.33894268.v1)",
     "manual entry manual:singh-arthritis-rheumatology matches discovered work 10.1002/art.70361 (Arthritis & Rheumatology); the discovered record is used and the manual entry can be removed",
-    "found only by name search, please confirm: 10.2337/doc26-0057 \"Risk Factors for Incident Diabetes After SARS-CoV-2 Infection Across Variant Eras: Findings From the National Clinical Cohort Collaborative (N3C) COVID-19 Enclave\" (crossref)",
     "software.include lists 'LongCOVID' but no such public repo"
   ],
   "promoted_works": [],
@@ -177,43 +186,25 @@
       "detail": ""
     },
     {
-      "a": "10.2196/67585",
-      "b": "10.17615/0sh5-mt86",
+      "a": "10.1101/2021.11.10.21266206",
+      "b": "10.2139/ssrn.3918273",
       "rule": "openalex-location",
       "detail": ""
-    },
-    {
-      "a": "10.1016/j.ebiom.2026.106382",
-      "b": "10.17615/pg75-rh65",
-      "rule": "fuzzy-title",
-      "detail": "title 1.00, 15 shared authors"
-    },
-    {
-      "a": "10.1093/ofid/ofag560",
-      "b": "10.17615/a2qk-mm89",
-      "rule": "fuzzy-title",
-      "detail": "title 1.00, 19 shared authors"
     },
     {
       "a": "10.1101/2021.11.10.21266206",
       "b": "orcid:139853979",
       "rule": "fuzzy-title",
       "detail": "title 1.00, 24 shared authors"
-    },
-    {
-      "a": "10.1101/2021.11.10.21266206",
-      "b": "10.2139/ssrn.3918273",
-      "rule": "fuzzy-title",
-      "detail": "title 0.99, 23 shared authors"
     }
   ],
   "fetch": {
-    "started": "2026-12-08T03:20:31Z",
-    "finished": "2026-12-08T03:21:13Z"
+    "started": "2026-12-11T17:50:05Z",
+    "finished": "2026-12-11T17:50:23Z"
   },
   "merge": {
-    "started": "2026-12-08T03:21:13Z",
-    "finished": "2026-12-08T03:21:14Z",
-    "today": "2026-12-08"
+    "started": "2026-12-11T17:50:23Z",
+    "finished": "2026-12-11T17:50:23Z",
+    "today": "2026-12-11"
   }
 }

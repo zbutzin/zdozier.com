@@ -1,6 +1,6 @@
 {
   "source": "europepmc",
-  "fetched_at": "2026-12-08T03:20:32Z",
+  "fetched_at": "2026-12-11T17:50:07Z",
   "query": "AUTH:\"Butzin-Dozier Z\" OR AUTHORID:\"0000-0001-6419-0008\" OR AUTH:\"Dozier ZB\"",
   "results": [
     {
@@ -1222,6 +1222,144 @@
         "Preprint"
       ],
       "publisher": "medRxiv",
+      "commentCorrections": [],
+      "citedByCount": 0,
+      "isOpenAccess": "N"
+    },
+    {
+      "id": "43163198",
+      "source": "MED",
+      "pmid": "43163198",
+      "pmcid": null,
+      "doi": "10.2337/doc26-0057",
+      "title": "Risk Factors for Incident Diabetes After SARS-CoV-2 Infection Across Variant Eras: Findings From the National Clinical Cohort Collaborative (N3C) COVID-19 Enclave.",
+      "authorString": "Wong R, Turner LE, Hall MA, Bramante CT, Buse JB, Huling JD, Johnson SG, Stürmer T, Wiggen TD, Wilkins KJ, Yeh HC, Dozier ZB, Reusch J, N3C Consortium*.",
+      "authors": [
+        {
+          "fullName": "Wong R",
+          "firstName": "Rachel",
+          "lastName": "Wong",
+          "initials": "R",
+          "collectiveName": null,
+          "orcid": "0000-0003-3108-7324"
+        },
+        {
+          "fullName": "Turner LE",
+          "firstName": "Lindsey E",
+          "lastName": "Turner",
+          "initials": "LE",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Hall MA",
+          "firstName": "Margaret A",
+          "lastName": "Hall",
+          "initials": "MA",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Bramante CT",
+          "firstName": "Carolyn T",
+          "lastName": "Bramante",
+          "initials": "CT",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Buse JB",
+          "firstName": "John B",
+          "lastName": "Buse",
+          "initials": "JB",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Huling JD",
+          "firstName": "Jared D",
+          "lastName": "Huling",
+          "initials": "JD",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Johnson SG",
+          "firstName": "Steven G",
+          "lastName": "Johnson",
+          "initials": "SG",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Stürmer T",
+          "firstName": "Til",
+          "lastName": "Stürmer",
+          "initials": "T",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Wiggen TD",
+          "firstName": "Talia D",
+          "lastName": "Wiggen",
+          "initials": "TD",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Wilkins KJ",
+          "firstName": "Kenneth J",
+          "lastName": "Wilkins",
+          "initials": "KJ",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Yeh HC",
+          "firstName": "Hsin-Chieh",
+          "lastName": "Yeh",
+          "initials": "HC",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Dozier ZB",
+          "firstName": "Zachary B",
+          "lastName": "Dozier",
+          "initials": "ZB",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Reusch J",
+          "firstName": "Jane",
+          "lastName": "Reusch",
+          "initials": "J",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": null,
+          "firstName": null,
+          "lastName": null,
+          "initials": null,
+          "collectiveName": "N3C Consortium*",
+          "orcid": null
+        }
+      ],
+      "journal": "Diabetes, obesity, and cardiometabolic CARE",
+      "volume": "1",
+      "issue": "6",
+      "pageInfo": "1041-1050",
+      "pubYear": "2026",
+      "firstPublicationDate": "2026-11-05",
+      "electronicPublicationDate": "2026-11-05",
+      "printPublicationDate": "2026-11-01",
+      "pubTypes": [
+        "Journal Article"
+      ],
+      "publisher": null,
       "commentCorrections": [],
       "citedByCount": 0,
       "isOpenAccess": "N"
@@ -5158,6 +5296,158 @@
       "isOpenAccess": "Y"
     },
     {
+      "id": "PPR1008105",
+      "source": "PPR",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.1101/2025.04.22.25326224",
+      "title": "COVID-19 Vaccination Timing, Relative to Acute COVID-19, and Subsequent Risk of Long COVID",
+      "authorString": "Butzin-Dozier Z, Ji Y, Wang L, Anzalone AJ, Coyle J, Phillips RV, Patel RC, Sun J, Hurwitz E, Deshpande S, Shi J(, Mertens A, van der Laan MJ, Colford JM, Hubbard AE.",
+      "authors": [
+        {
+          "fullName": "Butzin-Dozier Z",
+          "firstName": "Zachary",
+          "lastName": "Butzin-Dozier",
+          "initials": "Z",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Ji Y",
+          "firstName": "Yunwen",
+          "lastName": "Ji",
+          "initials": "Y",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Wang L",
+          "firstName": "Lin-Chiun",
+          "lastName": "Wang",
+          "initials": "L",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Anzalone AJ",
+          "firstName": "Jerrod",
+          "lastName": "Anzalone",
+          "initials": "AJ",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Coyle J",
+          "firstName": "Jeremy",
+          "lastName": "Coyle",
+          "initials": "J",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Phillips RV",
+          "firstName": "Rachael",
+          "lastName": "Phillips",
+          "initials": "RV",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Patel RC",
+          "firstName": "Rena",
+          "lastName": "Patel",
+          "initials": "RC",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Sun J",
+          "firstName": "Jing",
+          "lastName": "Sun",
+          "initials": "J",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Hurwitz E",
+          "firstName": "Eric",
+          "lastName": "Hurwitz",
+          "initials": "E",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Deshpande S",
+          "firstName": "Sarang",
+          "lastName": "Deshpande",
+          "initials": "S",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Shi J(",
+          "firstName": "Junming (Seraphina)",
+          "lastName": "Shi",
+          "initials": "J(",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Mertens A",
+          "firstName": "Andrew",
+          "lastName": "Mertens",
+          "initials": "A",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "van der Laan MJ",
+          "firstName": "Mark",
+          "lastName": "van der Laan",
+          "initials": "MJ",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Colford JM",
+          "firstName": "John",
+          "lastName": "Colford",
+          "initials": "JM",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Hubbard AE",
+          "firstName": "Alan",
+          "lastName": "Hubbard",
+          "initials": "AE",
+          "collectiveName": null,
+          "orcid": null
+        }
+      ],
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pageInfo": null,
+      "pubYear": "2025",
+      "firstPublicationDate": "2025-04-23",
+      "electronicPublicationDate": null,
+      "printPublicationDate": null,
+      "pubTypes": [
+        "Preprint"
+      ],
+      "publisher": "medRxiv",
+      "commentCorrections": [
+        {
+          "type": "Preprint of",
+          "id": "42497651",
+          "source": "MED"
+        }
+      ],
+      "citedByCount": 0,
+      "isOpenAccess": "N"
+    },
+    {
       "id": "PPR741678",
       "source": "PPR",
       "pmid": null,
@@ -5342,158 +5632,6 @@
       ],
       "publisher": "medRxiv",
       "commentCorrections": [],
-      "citedByCount": 0,
-      "isOpenAccess": "N"
-    },
-    {
-      "id": "PPR1008105",
-      "source": "PPR",
-      "pmid": null,
-      "pmcid": null,
-      "doi": "10.1101/2025.04.22.25326224",
-      "title": "COVID-19 Vaccination Timing, Relative to Acute COVID-19, and Subsequent Risk of Long COVID",
-      "authorString": "Butzin-Dozier Z, Ji Y, Wang L, Anzalone AJ, Coyle J, Phillips RV, Patel RC, Sun J, Hurwitz E, Deshpande S, Shi J(, Mertens A, van der Laan MJ, Colford JM, Hubbard AE.",
-      "authors": [
-        {
-          "fullName": "Butzin-Dozier Z",
-          "firstName": "Zachary",
-          "lastName": "Butzin-Dozier",
-          "initials": "Z",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Ji Y",
-          "firstName": "Yunwen",
-          "lastName": "Ji",
-          "initials": "Y",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Wang L",
-          "firstName": "Lin-Chiun",
-          "lastName": "Wang",
-          "initials": "L",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Anzalone AJ",
-          "firstName": "Jerrod",
-          "lastName": "Anzalone",
-          "initials": "AJ",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Coyle J",
-          "firstName": "Jeremy",
-          "lastName": "Coyle",
-          "initials": "J",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Phillips RV",
-          "firstName": "Rachael",
-          "lastName": "Phillips",
-          "initials": "RV",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Patel RC",
-          "firstName": "Rena",
-          "lastName": "Patel",
-          "initials": "RC",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Sun J",
-          "firstName": "Jing",
-          "lastName": "Sun",
-          "initials": "J",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Hurwitz E",
-          "firstName": "Eric",
-          "lastName": "Hurwitz",
-          "initials": "E",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Deshpande S",
-          "firstName": "Sarang",
-          "lastName": "Deshpande",
-          "initials": "S",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Shi J(",
-          "firstName": "Junming (Seraphina)",
-          "lastName": "Shi",
-          "initials": "J(",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Mertens A",
-          "firstName": "Andrew",
-          "lastName": "Mertens",
-          "initials": "A",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "van der Laan MJ",
-          "firstName": "Mark",
-          "lastName": "van der Laan",
-          "initials": "MJ",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Colford JM",
-          "firstName": "John",
-          "lastName": "Colford",
-          "initials": "JM",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Hubbard AE",
-          "firstName": "Alan",
-          "lastName": "Hubbard",
-          "initials": "AE",
-          "collectiveName": null,
-          "orcid": null
-        }
-      ],
-      "journal": null,
-      "volume": null,
-      "issue": null,
-      "pageInfo": null,
-      "pubYear": "2025",
-      "firstPublicationDate": "2025-04-23",
-      "electronicPublicationDate": null,
-      "printPublicationDate": null,
-      "pubTypes": [
-        "Preprint"
-      ],
-      "publisher": "medRxiv",
-      "commentCorrections": [
-        {
-          "type": "Preprint of",
-          "id": "42497651",
-          "source": "MED"
-        }
-      ],
       "citedByCount": 0,
       "isOpenAccess": "N"
     },
