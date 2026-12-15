@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T17:50:23Z",
+  "generated": "2026-12-15T11:10:39Z",
   "works": [
     {
       "id": "manual:wiley-environmental-health-nursing-chapter",
@@ -568,7 +568,7 @@
       "status": "published",
       "status_note": null,
       "url": "https://doi.org/10.2337/doc26-0057",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849168/",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849168/pdf/docm260057.pdf",
       "pmid": "43163198",
       "pmcid": "PMC13849168",
       "cited_by": 0,
@@ -3788,7 +3788,7 @@
       "oa_url": "https://formative.jmir.org/2025/1/e67585/PDF",
       "pmid": "40409746",
       "pmcid": "PMC12144471",
-      "cited_by": 10,
+      "cited_by": 11,
       "versions": [
         {
           "doi": "10.1101/2024.10.07.24315026",
@@ -4493,7 +4493,7 @@
       "oa_url": null,
       "pmid": "39965021",
       "pmcid": "PMC11882089",
-      "cited_by": 10,
+      "cited_by": 11,
       "versions": [
         {
           "doi": "10.1101/2024.03.21.24304684",
@@ -7081,7 +7081,7 @@
       "venue": "medRxiv",
       "volume": "105",
       "issue": "5",
-      "pages": null,
+      "pages": "287",
       "type": "preprint",
       "status": "preprint",
       "status_note": null,
@@ -7414,10 +7414,10 @@
       "status": "published",
       "status_note": null,
       "url": "https://doi.org/10.1001/archpediatrics.2010.54",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3213033/",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3213033/pdf/nihms333504.pdf",
       "pmid": "20439794",
       "pmcid": "PMC3213033",
-      "cited_by": 167,
+      "cited_by": 166,
       "versions": [],
       "topics": [
         "child-health"

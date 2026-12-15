@@ -1,16 +1,16 @@
 {
   "source": "openalex",
-  "fetched_at": "2026-12-11T17:50:06Z",
+  "fetched_at": "2026-12-15T11:10:27Z",
   "filter": "author.orcid:0000-0001-6419-0008",
   "author": {
     "id": "A5080035458",
     "display_name": "Zachary Butzin-Dozier",
     "orcid": "0000-0001-6419-0008",
     "works_count": 88,
-    "cited_by_count": 399,
+    "cited_by_count": 400,
     "summary_stats": {
       "2yr_mean_citedness": 2.6153846153846154,
-      "h_index": 10,
+      "h_index": 11,
       "i10_index": 11
     },
     "counts_by_year": [
@@ -48,7 +48,7 @@
         "year": 2016,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 15
+        "cited_by_count": 14
       },
       {
         "year": 2017,
@@ -108,10 +108,10 @@
         "year": 2026,
         "works_count": 18,
         "oa_works_count": 16,
-        "cited_by_count": 139
+        "cited_by_count": 141
       }
     ],
-    "updated_date": "2026-12-11T09:06:14"
+    "updated_date": "2026-12-15T08:32:39"
   },
   "works": [
     {
@@ -137,7 +137,7 @@
         "id": "pmh:oai:pubmedcentral.nih.gov:3213033",
         "doi": null,
         "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3213033/",
-        "pdf_url": null,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3213033/pdf/nihms333504.pdf",
         "is_oa": true,
         "version": "acceptedVersion",
         "source": "PubMed Central",
@@ -168,7 +168,7 @@
           "id": "pmh:oai:pubmedcentral.nih.gov:3213033",
           "doi": null,
           "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3213033/",
-          "pdf_url": null,
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3213033/pdf/nihms333504.pdf",
           "is_oa": true,
           "version": "acceptedVersion",
           "source": "PubMed Central",
@@ -205,7 +205,7 @@
           "orcid": "0000-0002-3618-4361"
         }
       ],
-      "cited_by_count": 167,
+      "cited_by_count": 166,
       "counts_by_year": [
         {
           "year": 2026,
@@ -249,7 +249,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 15
+          "cited_by_count": 14
         },
         {
           "year": 2015,
@@ -441,7 +441,7 @@
         {
           "position": "last",
           "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
+          "display_name": "Melissa Haendel",
           "raw_author_name": "Melissa A Haendel",
           "orcid": "0000-0001-9114-8737"
         }
@@ -783,7 +783,7 @@
           "author_id": "A5035214967",
           "display_name": "Benjamin Amor",
           "raw_author_name": "Benjamin Amor",
-          "orcid": "0000-0002-7841-8672"
+          "orcid": null
         },
         {
           "position": "middle",
@@ -1271,7 +1271,7 @@
         {
           "position": "middle",
           "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
+          "display_name": "Melissa Haendel",
           "raw_author_name": "Melissa A. Haendel",
           "orcid": "0000-0001-9114-8737"
         },
@@ -1631,7 +1631,7 @@
         {
           "position": "last",
           "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
+          "display_name": "Melissa Haendel",
           "raw_author_name": "Melissa A. Haendel",
           "orcid": "0000-0001-9114-8737"
         }
@@ -2745,7 +2745,7 @@
         {
           "position": "middle",
           "author_id": "A5051818098",
-          "display_name": "James Alexander Platts-Mills",
+          "display_name": "James A Platts-Mills",
           "raw_author_name": "James A. Platts-Mills",
           "orcid": "0000-0002-4956-0418"
         },
@@ -2904,11 +2904,11 @@
           "orcid": "0000-0002-3877-3469"
         }
       ],
-      "cited_by_count": 10,
+      "cited_by_count": 11,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 8
+          "cited_by_count": 9
         },
         {
           "year": 2025,
@@ -3066,7 +3066,7 @@
         {
           "position": "middle",
           "author_id": "A5000446863",
-          "display_name": "Samantha E Meltzer-Brody",
+          "display_name": "Samantha Meltzer‐Brody",
           "raw_author_name": "Samantha Meltzer-Brody",
           "orcid": "0000-0002-8509-408X"
         },
@@ -3094,16 +3094,16 @@
         {
           "position": "last",
           "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
+          "display_name": "Melissa Haendel",
           "raw_author_name": "Melissa A Haendel",
           "orcid": "0000-0001-9114-8737"
         }
       ],
-      "cited_by_count": 10,
+      "cited_by_count": 11,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 8
+          "cited_by_count": 9
         },
         {
           "year": 2025,
@@ -4106,10 +4106,10 @@
         },
         {
           "position": "middle",
-          "author_id": null,
+          "author_id": "A5041075056",
           "display_name": "Nathaniel Hendrix",
           "raw_author_name": "Nathaniel Hendrix",
-          "orcid": null
+          "orcid": "0000-0001-8154-0276"
         },
         {
           "position": "middle",
@@ -4606,7 +4606,7 @@
         {
           "position": "middle",
           "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
+          "display_name": "Melissa Haendel",
           "raw_author_name": "Melissa A Haendel",
           "orcid": "0000-0001-9114-8737"
         },
@@ -6224,8 +6224,8 @@
         },
         {
           "position": "middle",
-          "author_id": null,
-          "display_name": "Andrew N. Mertens",
+          "author_id": "A5011313784",
+          "display_name": "Andrew Mertens",
           "raw_author_name": "Andrew N. Mertens",
           "orcid": "0000-0002-1050-6721"
         },
@@ -6259,7 +6259,7 @@
         },
         {
           "position": "middle",
-          "author_id": null,
+          "author_id": "A5008209846",
           "display_name": "Benjamin F. Arnold",
           "raw_author_name": "Benjamin F. Arnold",
           "orcid": "0000-0001-6105-7295"
@@ -6287,10 +6287,10 @@
         },
         {
           "position": "middle",
-          "author_id": null,
-          "display_name": "Abul K. Shoab",
+          "author_id": "A5063293194",
+          "display_name": "Abul Kashem Shoab",
           "raw_author_name": "Abul K. Shoab",
-          "orcid": null
+          "orcid": "0000-0002-6497-1661"
         },
         {
           "position": "middle",
@@ -6357,31 +6357,31 @@
         },
         {
           "position": "middle",
-          "author_id": null,
+          "author_id": "A5066146615",
           "display_name": "Christine P. Stewart",
           "raw_author_name": "Christine P. Stewart",
-          "orcid": null
+          "orcid": "0000-0003-4575-8571"
         },
         {
           "position": "middle",
-          "author_id": null,
+          "author_id": "A5059886126",
           "display_name": "Lia C. H. Fernald",
           "raw_author_name": "Lia C. H. Fernald",
-          "orcid": null
+          "orcid": "0000-0003-1555-4607"
         },
         {
           "position": "middle",
-          "author_id": null,
-          "display_name": "John M. Colford Jr.",
+          "author_id": "A5044934375",
+          "display_name": "John M. Colford",
           "raw_author_name": "John M. Colford Jr.",
-          "orcid": null
+          "orcid": "0000-0002-3288-6956"
         },
         {
           "position": "middle",
-          "author_id": null,
+          "author_id": "A5035517653",
           "display_name": "Stephen P. Luby",
           "raw_author_name": "Stephen P. Luby",
-          "orcid": null
+          "orcid": "0000-0001-5385-899X"
         },
         {
           "position": "last",
@@ -6413,8 +6413,8 @@
       "biblio": {
         "volume": "105",
         "issue": "5",
-        "first_page": null,
-        "last_page": null
+        "first_page": "287",
+        "last_page": "287"
       },
       "is_retracted": false,
       "is_paratext": false
@@ -8241,7 +8241,7 @@
         {
           "position": "middle",
           "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
+          "display_name": "Melissa Haendel",
           "raw_author_name": "Melissa A. Haendel",
           "orcid": "0000-0001-9114-8737"
         },
@@ -8920,7 +8920,7 @@
         {
           "position": "middle",
           "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
+          "display_name": "Melissa Haendel",
           "raw_author_name": "Melissa A. Haendel",
           "orcid": "0000-0001-9114-8737"
         },
@@ -9348,7 +9348,7 @@
         {
           "position": "middle",
           "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
+          "display_name": "Melissa Haendel",
           "raw_author_name": "Melissa A Haendel",
           "orcid": "0000-0001-9114-8737"
         },
@@ -9490,7 +9490,7 @@
           "author_id": "A5035214967",
           "display_name": "Benjamin Amor",
           "raw_author_name": "Benjamin Amor",
-          "orcid": "0000-0002-7841-8672"
+          "orcid": null
         },
         {
           "position": "middle",
@@ -9929,7 +9929,7 @@
         {
           "position": "middle",
           "author_id": "A5064320417",
-          "display_name": "Melissa Anne Haendel",
+          "display_name": "Melissa Haendel",
           "raw_author_name": "Melissa A Haendel",
           "orcid": "0000-0001-9114-8737"
         },
@@ -10281,8 +10281,8 @@
       "best_oa_location": {
         "id": "pmh:oai:pubmedcentral.nih.gov:13849168",
         "doi": null,
-        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849168/",
-        "pdf_url": null,
+        "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/13849168",
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849168/pdf/docm260057.pdf",
         "is_oa": true,
         "version": "publishedVersion",
         "source": "PubMed Central",
@@ -10302,8 +10302,8 @@
         {
           "id": "pmh:oai:pubmedcentral.nih.gov:13849168",
           "doi": null,
-          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849168/",
-          "pdf_url": null,
+          "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/13849168",
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849168/pdf/docm260057.pdf",
           "is_oa": true,
           "version": "publishedVersion",
           "source": "PubMed Central",

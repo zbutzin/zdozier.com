@@ -1,6 +1,6 @@
 {
   "source": "europepmc",
-  "fetched_at": "2026-12-11T17:50:07Z",
+  "fetched_at": "2026-12-15T11:10:28Z",
   "query": "AUTH:\"Butzin-Dozier Z\" OR AUTHORID:\"0000-0001-6419-0008\" OR AUTH:\"Dozier ZB\"",
   "results": [
     {
@@ -1227,144 +1227,6 @@
       "isOpenAccess": "N"
     },
     {
-      "id": "43163198",
-      "source": "MED",
-      "pmid": "43163198",
-      "pmcid": null,
-      "doi": "10.2337/doc26-0057",
-      "title": "Risk Factors for Incident Diabetes After SARS-CoV-2 Infection Across Variant Eras: Findings From the National Clinical Cohort Collaborative (N3C) COVID-19 Enclave.",
-      "authorString": "Wong R, Turner LE, Hall MA, Bramante CT, Buse JB, Huling JD, Johnson SG, Stürmer T, Wiggen TD, Wilkins KJ, Yeh HC, Dozier ZB, Reusch J, N3C Consortium*.",
-      "authors": [
-        {
-          "fullName": "Wong R",
-          "firstName": "Rachel",
-          "lastName": "Wong",
-          "initials": "R",
-          "collectiveName": null,
-          "orcid": "0000-0003-3108-7324"
-        },
-        {
-          "fullName": "Turner LE",
-          "firstName": "Lindsey E",
-          "lastName": "Turner",
-          "initials": "LE",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Hall MA",
-          "firstName": "Margaret A",
-          "lastName": "Hall",
-          "initials": "MA",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Bramante CT",
-          "firstName": "Carolyn T",
-          "lastName": "Bramante",
-          "initials": "CT",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Buse JB",
-          "firstName": "John B",
-          "lastName": "Buse",
-          "initials": "JB",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Huling JD",
-          "firstName": "Jared D",
-          "lastName": "Huling",
-          "initials": "JD",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Johnson SG",
-          "firstName": "Steven G",
-          "lastName": "Johnson",
-          "initials": "SG",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Stürmer T",
-          "firstName": "Til",
-          "lastName": "Stürmer",
-          "initials": "T",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Wiggen TD",
-          "firstName": "Talia D",
-          "lastName": "Wiggen",
-          "initials": "TD",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Wilkins KJ",
-          "firstName": "Kenneth J",
-          "lastName": "Wilkins",
-          "initials": "KJ",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Yeh HC",
-          "firstName": "Hsin-Chieh",
-          "lastName": "Yeh",
-          "initials": "HC",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Dozier ZB",
-          "firstName": "Zachary B",
-          "lastName": "Dozier",
-          "initials": "ZB",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Reusch J",
-          "firstName": "Jane",
-          "lastName": "Reusch",
-          "initials": "J",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": null,
-          "firstName": null,
-          "lastName": null,
-          "initials": null,
-          "collectiveName": "N3C Consortium*",
-          "orcid": null
-        }
-      ],
-      "journal": "Diabetes, obesity, and cardiometabolic CARE",
-      "volume": "1",
-      "issue": "6",
-      "pageInfo": "1041-1050",
-      "pubYear": "2026",
-      "firstPublicationDate": "2026-11-05",
-      "electronicPublicationDate": "2026-11-05",
-      "printPublicationDate": "2026-11-01",
-      "pubTypes": [
-        "Journal Article"
-      ],
-      "publisher": null,
-      "commentCorrections": [],
-      "citedByCount": 0,
-      "isOpenAccess": "N"
-    },
-    {
       "id": "42787535",
       "source": "MED",
       "pmid": "42787535",
@@ -1560,6 +1422,145 @@
       "isOpenAccess": "Y"
     },
     {
+      "id": "43163198",
+      "source": "MED",
+      "pmid": "43163198",
+      "pmcid": "PMC13849168",
+      "doi": "10.2337/doc26-0057",
+      "title": "Risk Factors for Incident Diabetes After SARS-CoV-2 Infection Across Variant Eras: Findings From the National Clinical Cohort Collaborative (N3C) COVID-19 Enclave.",
+      "authorString": "Wong R, Turner LE, Hall MA, Bramante CT, Buse JB, Huling JD, Johnson SG, Stürmer T, Wiggen TD, Wilkins KJ, Yeh HC, Dozier ZB, Reusch J, N3C Consortium*.",
+      "authors": [
+        {
+          "fullName": "Wong R",
+          "firstName": "Rachel",
+          "lastName": "Wong",
+          "initials": "R",
+          "collectiveName": null,
+          "orcid": "0000-0003-3108-7324"
+        },
+        {
+          "fullName": "Turner LE",
+          "firstName": "Lindsey E",
+          "lastName": "Turner",
+          "initials": "LE",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Hall MA",
+          "firstName": "Margaret A",
+          "lastName": "Hall",
+          "initials": "MA",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Bramante CT",
+          "firstName": "Carolyn T",
+          "lastName": "Bramante",
+          "initials": "CT",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Buse JB",
+          "firstName": "John B",
+          "lastName": "Buse",
+          "initials": "JB",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Huling JD",
+          "firstName": "Jared D",
+          "lastName": "Huling",
+          "initials": "JD",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Johnson SG",
+          "firstName": "Steven G",
+          "lastName": "Johnson",
+          "initials": "SG",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Stürmer T",
+          "firstName": "Til",
+          "lastName": "Stürmer",
+          "initials": "T",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Wiggen TD",
+          "firstName": "Talia D",
+          "lastName": "Wiggen",
+          "initials": "TD",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Wilkins KJ",
+          "firstName": "Kenneth J",
+          "lastName": "Wilkins",
+          "initials": "KJ",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Yeh HC",
+          "firstName": "Hsin-Chieh",
+          "lastName": "Yeh",
+          "initials": "HC",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Dozier ZB",
+          "firstName": "Zachary B",
+          "lastName": "Dozier",
+          "initials": "ZB",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": "Reusch J",
+          "firstName": "Jane",
+          "lastName": "Reusch",
+          "initials": "J",
+          "collectiveName": null,
+          "orcid": null
+        },
+        {
+          "fullName": null,
+          "firstName": null,
+          "lastName": null,
+          "initials": null,
+          "collectiveName": "N3C Consortium*",
+          "orcid": null
+        }
+      ],
+      "journal": "Diabetes, obesity, and cardiometabolic CARE",
+      "volume": "1",
+      "issue": "6",
+      "pageInfo": "1041-1050",
+      "pubYear": "2026",
+      "firstPublicationDate": "2026-11-05",
+      "electronicPublicationDate": "2026-11-05",
+      "printPublicationDate": "2026-11-01",
+      "pubTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "publisher": null,
+      "commentCorrections": [],
+      "citedByCount": 0,
+      "isOpenAccess": "N"
+    },
+    {
       "id": "43109798",
       "source": "MED",
       "pmid": "43109798",
@@ -1590,7 +1591,7 @@
           "lastName": "McGrath",
           "initials": "BM",
           "collectiveName": null,
-          "orcid": null
+          "orcid": "0000-0003-4208-1059"
         },
         {
           "fullName": "Muenzer J",
@@ -3132,202 +3133,6 @@
       "isOpenAccess": "N"
     },
     {
-      "id": "40644699",
-      "source": "MED",
-      "pmid": "40644699",
-      "pmcid": "PMC12299939",
-      "doi": "10.2196/68143",
-      "title": "Identifying People Living With or Those at Risk for HIV in a Nationally Sampled Electronic Health Record Repository Called the National Clinical Cohort Collaborative: Computational Phenotyping Study.",
-      "authorString": "Hurwitz E, Varley CD, Anzolone AJ, Madhira V, Olex AL, Sun J, Vaidya D, Fadul N, Islam JY, Jackson LE, Wilkins KJ, Butzin-Dozier Z, Li D, Safo SE, McMurry JA, Maheria P, Williams T, Hassan SA, Haendel MA, Patel RC, National Clinical Cohort Collaborative (N3C) Consortium.",
-      "authors": [
-        {
-          "fullName": "Hurwitz E",
-          "firstName": "Eric",
-          "lastName": "Hurwitz",
-          "initials": "E",
-          "collectiveName": null,
-          "orcid": "0000-0002-6581-7754"
-        },
-        {
-          "fullName": "Varley CD",
-          "firstName": "Cara D",
-          "lastName": "Varley",
-          "initials": "CD",
-          "collectiveName": null,
-          "orcid": "0000-0003-3209-4489"
-        },
-        {
-          "fullName": "Anzolone AJ",
-          "firstName": "A Jerrod",
-          "lastName": "Anzolone",
-          "initials": "AJ",
-          "collectiveName": null,
-          "orcid": "0000-0002-3212-7845"
-        },
-        {
-          "fullName": "Madhira V",
-          "firstName": "Vithal",
-          "lastName": "Madhira",
-          "initials": "V",
-          "collectiveName": null,
-          "orcid": "0000-0001-5359-1703"
-        },
-        {
-          "fullName": "Olex AL",
-          "firstName": "Amy L",
-          "lastName": "Olex",
-          "initials": "AL",
-          "collectiveName": null,
-          "orcid": "0000-0001-8064-521X"
-        },
-        {
-          "fullName": "Sun J",
-          "firstName": "Jing",
-          "lastName": "Sun",
-          "initials": "J",
-          "collectiveName": null,
-          "orcid": "0000-0003-3741-0962"
-        },
-        {
-          "fullName": "Vaidya D",
-          "firstName": "Dimple",
-          "lastName": "Vaidya",
-          "initials": "D",
-          "collectiveName": null,
-          "orcid": "0000-0002-2850-8880"
-        },
-        {
-          "fullName": "Fadul N",
-          "firstName": "Nada",
-          "lastName": "Fadul",
-          "initials": "N",
-          "collectiveName": null,
-          "orcid": "0000-0001-5022-9063"
-        },
-        {
-          "fullName": "Islam JY",
-          "firstName": "Jessica Y",
-          "lastName": "Islam",
-          "initials": "JY",
-          "collectiveName": null,
-          "orcid": "0000-0002-3690-3848"
-        },
-        {
-          "fullName": "Jackson LE",
-          "firstName": "Lesley E",
-          "lastName": "Jackson",
-          "initials": "LE",
-          "collectiveName": null,
-          "orcid": "0000-0002-9373-7620"
-        },
-        {
-          "fullName": "Wilkins KJ",
-          "firstName": "Kenneth J",
-          "lastName": "Wilkins",
-          "initials": "KJ",
-          "collectiveName": null,
-          "orcid": "0000-0003-0531-7165"
-        },
-        {
-          "fullName": "Butzin-Dozier Z",
-          "firstName": "Zachary",
-          "lastName": "Butzin-Dozier",
-          "initials": "Z",
-          "collectiveName": null,
-          "orcid": "0000-0001-6419-0008"
-        },
-        {
-          "fullName": "Li D",
-          "firstName": "Dongmei",
-          "lastName": "Li",
-          "initials": "D",
-          "collectiveName": null,
-          "orcid": "0000-0001-9140-2483"
-        },
-        {
-          "fullName": "Safo SE",
-          "firstName": "Sandra E",
-          "lastName": "Safo",
-          "initials": "SE",
-          "collectiveName": null,
-          "orcid": "0000-0001-9593-4778"
-        },
-        {
-          "fullName": "McMurry JA",
-          "firstName": "Julie A",
-          "lastName": "McMurry",
-          "initials": "JA",
-          "collectiveName": null,
-          "orcid": "0000-0002-9353-5498"
-        },
-        {
-          "fullName": "Maheria P",
-          "firstName": "Pooja",
-          "lastName": "Maheria",
-          "initials": "P",
-          "collectiveName": null,
-          "orcid": "0009-0003-8462-9323"
-        },
-        {
-          "fullName": "Williams T",
-          "firstName": "Tommy",
-          "lastName": "Williams",
-          "initials": "T",
-          "collectiveName": null,
-          "orcid": "0009-0004-4153-1227"
-        },
-        {
-          "fullName": "Hassan SA",
-          "firstName": "Shukri A",
-          "lastName": "Hassan",
-          "initials": "SA",
-          "collectiveName": null,
-          "orcid": "0000-0001-6732-9263"
-        },
-        {
-          "fullName": "Haendel MA",
-          "firstName": "Melissa A",
-          "lastName": "Haendel",
-          "initials": "MA",
-          "collectiveName": null,
-          "orcid": "0000-0001-9114-8737"
-        },
-        {
-          "fullName": "Patel RC",
-          "firstName": "Rena C",
-          "lastName": "Patel",
-          "initials": "RC",
-          "collectiveName": null,
-          "orcid": "0000-0001-9893-5856"
-        },
-        {
-          "fullName": null,
-          "firstName": null,
-          "lastName": null,
-          "initials": null,
-          "collectiveName": "National Clinical Cohort Collaborative (N3C) Consortium",
-          "orcid": null
-        }
-      ],
-      "journal": "JMIR medical informatics",
-      "volume": "13",
-      "issue": null,
-      "pageInfo": "e68143",
-      "pubYear": "2025",
-      "firstPublicationDate": "2025-07-11",
-      "electronicPublicationDate": "2025-07-11",
-      "printPublicationDate": "2025-07-01",
-      "pubTypes": [
-        "research-article",
-        "Journal Article",
-        "Research Support, N.I.H., Extramural"
-      ],
-      "publisher": null,
-      "commentCorrections": [],
-      "citedByCount": 3,
-      "isOpenAccess": "Y"
-    },
-    {
       "id": "39965021",
       "source": "MED",
       "pmid": "39965021",
@@ -3596,6 +3401,202 @@
         }
       ],
       "citedByCount": 2,
+      "isOpenAccess": "Y"
+    },
+    {
+      "id": "40644699",
+      "source": "MED",
+      "pmid": "40644699",
+      "pmcid": "PMC12299939",
+      "doi": "10.2196/68143",
+      "title": "Identifying People Living With or Those at Risk for HIV in a Nationally Sampled Electronic Health Record Repository Called the National Clinical Cohort Collaborative: Computational Phenotyping Study.",
+      "authorString": "Hurwitz E, Varley CD, Anzolone AJ, Madhira V, Olex AL, Sun J, Vaidya D, Fadul N, Islam JY, Jackson LE, Wilkins KJ, Butzin-Dozier Z, Li D, Safo SE, McMurry JA, Maheria P, Williams T, Hassan SA, Haendel MA, Patel RC, National Clinical Cohort Collaborative (N3C) Consortium.",
+      "authors": [
+        {
+          "fullName": "Hurwitz E",
+          "firstName": "Eric",
+          "lastName": "Hurwitz",
+          "initials": "E",
+          "collectiveName": null,
+          "orcid": "0000-0002-6581-7754"
+        },
+        {
+          "fullName": "Varley CD",
+          "firstName": "Cara D",
+          "lastName": "Varley",
+          "initials": "CD",
+          "collectiveName": null,
+          "orcid": "0000-0003-3209-4489"
+        },
+        {
+          "fullName": "Anzolone AJ",
+          "firstName": "A Jerrod",
+          "lastName": "Anzolone",
+          "initials": "AJ",
+          "collectiveName": null,
+          "orcid": "0000-0002-3212-7845"
+        },
+        {
+          "fullName": "Madhira V",
+          "firstName": "Vithal",
+          "lastName": "Madhira",
+          "initials": "V",
+          "collectiveName": null,
+          "orcid": "0000-0001-5359-1703"
+        },
+        {
+          "fullName": "Olex AL",
+          "firstName": "Amy L",
+          "lastName": "Olex",
+          "initials": "AL",
+          "collectiveName": null,
+          "orcid": "0000-0001-8064-521X"
+        },
+        {
+          "fullName": "Sun J",
+          "firstName": "Jing",
+          "lastName": "Sun",
+          "initials": "J",
+          "collectiveName": null,
+          "orcid": "0000-0003-3741-0962"
+        },
+        {
+          "fullName": "Vaidya D",
+          "firstName": "Dimple",
+          "lastName": "Vaidya",
+          "initials": "D",
+          "collectiveName": null,
+          "orcid": "0000-0002-2850-8880"
+        },
+        {
+          "fullName": "Fadul N",
+          "firstName": "Nada",
+          "lastName": "Fadul",
+          "initials": "N",
+          "collectiveName": null,
+          "orcid": "0000-0001-5022-9063"
+        },
+        {
+          "fullName": "Islam JY",
+          "firstName": "Jessica Y",
+          "lastName": "Islam",
+          "initials": "JY",
+          "collectiveName": null,
+          "orcid": "0000-0002-3690-3848"
+        },
+        {
+          "fullName": "Jackson LE",
+          "firstName": "Lesley E",
+          "lastName": "Jackson",
+          "initials": "LE",
+          "collectiveName": null,
+          "orcid": "0000-0002-9373-7620"
+        },
+        {
+          "fullName": "Wilkins KJ",
+          "firstName": "Kenneth J",
+          "lastName": "Wilkins",
+          "initials": "KJ",
+          "collectiveName": null,
+          "orcid": "0000-0003-0531-7165"
+        },
+        {
+          "fullName": "Butzin-Dozier Z",
+          "firstName": "Zachary",
+          "lastName": "Butzin-Dozier",
+          "initials": "Z",
+          "collectiveName": null,
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "fullName": "Li D",
+          "firstName": "Dongmei",
+          "lastName": "Li",
+          "initials": "D",
+          "collectiveName": null,
+          "orcid": "0000-0001-9140-2483"
+        },
+        {
+          "fullName": "Safo SE",
+          "firstName": "Sandra E",
+          "lastName": "Safo",
+          "initials": "SE",
+          "collectiveName": null,
+          "orcid": "0000-0001-9593-4778"
+        },
+        {
+          "fullName": "McMurry JA",
+          "firstName": "Julie A",
+          "lastName": "McMurry",
+          "initials": "JA",
+          "collectiveName": null,
+          "orcid": "0000-0002-9353-5498"
+        },
+        {
+          "fullName": "Maheria P",
+          "firstName": "Pooja",
+          "lastName": "Maheria",
+          "initials": "P",
+          "collectiveName": null,
+          "orcid": "0009-0003-8462-9323"
+        },
+        {
+          "fullName": "Williams T",
+          "firstName": "Tommy",
+          "lastName": "Williams",
+          "initials": "T",
+          "collectiveName": null,
+          "orcid": "0009-0004-4153-1227"
+        },
+        {
+          "fullName": "Hassan SA",
+          "firstName": "Shukri A",
+          "lastName": "Hassan",
+          "initials": "SA",
+          "collectiveName": null,
+          "orcid": "0000-0001-6732-9263"
+        },
+        {
+          "fullName": "Haendel MA",
+          "firstName": "Melissa A",
+          "lastName": "Haendel",
+          "initials": "MA",
+          "collectiveName": null,
+          "orcid": "0000-0001-9114-8737"
+        },
+        {
+          "fullName": "Patel RC",
+          "firstName": "Rena C",
+          "lastName": "Patel",
+          "initials": "RC",
+          "collectiveName": null,
+          "orcid": "0000-0001-9893-5856"
+        },
+        {
+          "fullName": null,
+          "firstName": null,
+          "lastName": null,
+          "initials": null,
+          "collectiveName": "National Clinical Cohort Collaborative (N3C) Consortium",
+          "orcid": null
+        }
+      ],
+      "journal": "JMIR medical informatics",
+      "volume": "13",
+      "issue": null,
+      "pageInfo": "e68143",
+      "pubYear": "2025",
+      "firstPublicationDate": "2025-07-11",
+      "electronicPublicationDate": "2025-07-11",
+      "printPublicationDate": "2025-07-01",
+      "pubTypes": [
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "publisher": null,
+      "commentCorrections": [],
+      "citedByCount": 3,
       "isOpenAccess": "Y"
     },
     {
@@ -5064,6 +5065,105 @@
       "isOpenAccess": "Y"
     },
     {
+      "id": "38696234",
+      "source": "MED",
+      "pmid": "38696234",
+      "pmcid": "PMC11099816",
+      "doi": "10.2196/54622",
+      "title": "Harnessing Consumer Wearable Digital Biomarkers for Individualized Recognition of Postpartum Depression Using the All of Us Research Program Data Set: Cross-Sectional Study.",
+      "authorString": "Hurwitz E, Butzin-Dozier Z, Master H, O'Neil ST, Walden A, Holko M, Patel RC, Haendel MA.",
+      "authors": [
+        {
+          "fullName": "Hurwitz E",
+          "firstName": "Eric",
+          "lastName": "Hurwitz",
+          "initials": "E",
+          "collectiveName": null,
+          "orcid": "0000-0002-6581-7754"
+        },
+        {
+          "fullName": "Butzin-Dozier Z",
+          "firstName": "Zachary",
+          "lastName": "Butzin-Dozier",
+          "initials": "Z",
+          "collectiveName": null,
+          "orcid": "0000-0001-6419-0008"
+        },
+        {
+          "fullName": "Master H",
+          "firstName": "Hiral",
+          "lastName": "Master",
+          "initials": "H",
+          "collectiveName": null,
+          "orcid": "0000-0003-0019-3087"
+        },
+        {
+          "fullName": "O'Neil ST",
+          "firstName": "Shawn T",
+          "lastName": "O'Neil",
+          "initials": "ST",
+          "collectiveName": null,
+          "orcid": "0000-0001-6220-7080"
+        },
+        {
+          "fullName": "Walden A",
+          "firstName": "Anita",
+          "lastName": "Walden",
+          "initials": "A",
+          "collectiveName": null,
+          "orcid": "0000-0002-3327-7423"
+        },
+        {
+          "fullName": "Holko M",
+          "firstName": "Michelle",
+          "lastName": "Holko",
+          "initials": "M",
+          "collectiveName": null,
+          "orcid": "0000-0001-9325-4082"
+        },
+        {
+          "fullName": "Patel RC",
+          "firstName": "Rena C",
+          "lastName": "Patel",
+          "initials": "RC",
+          "collectiveName": null,
+          "orcid": "0000-0001-9893-5856"
+        },
+        {
+          "fullName": "Haendel MA",
+          "firstName": "Melissa A",
+          "lastName": "Haendel",
+          "initials": "MA",
+          "collectiveName": null,
+          "orcid": "0000-0001-9114-8737"
+        }
+      ],
+      "journal": "JMIR mHealth and uHealth",
+      "volume": "12",
+      "issue": null,
+      "pageInfo": "e54622",
+      "pubYear": "2024",
+      "firstPublicationDate": "2024-05-02",
+      "electronicPublicationDate": "2024-05-02",
+      "printPublicationDate": "2024-05-01",
+      "pubTypes": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "publisher": null,
+      "commentCorrections": [
+        {
+          "type": "Update of",
+          "id": "37873471",
+          "source": "MED"
+        }
+      ],
+      "citedByCount": 24,
+      "isOpenAccess": "Y"
+    },
+    {
       "id": "39146534",
       "source": "MED",
       "pmid": "39146534",
@@ -5197,13 +5297,13 @@
       "isOpenAccess": "Y"
     },
     {
-      "id": "38696234",
-      "source": "MED",
-      "pmid": "38696234",
-      "pmcid": "PMC11099816",
-      "doi": "10.2196/54622",
-      "title": "Harnessing Consumer Wearable Digital Biomarkers for Individualized Recognition of Postpartum Depression Using the All of Us Research Program Data Set: Cross-Sectional Study.",
-      "authorString": "Hurwitz E, Butzin-Dozier Z, Master H, O'Neil ST, Walden A, Holko M, Patel RC, Haendel MA.",
+      "id": "PPR741678",
+      "source": "PPR",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.1101/2023.10.13.23296965",
+      "title": "Harnessing consumer wearable digital biomarkers for individualized recognition of postpartum depression using the<i>All of Us</i>Research Program dataset",
+      "authorString": "Hurwitz E, Butzin-Dozier Z, Master H, O’Neil ST, Walden A, Holko M, Patel RC, Haendel MA.",
       "authors": [
         {
           "fullName": "Hurwitz E",
@@ -5211,7 +5311,7 @@
           "lastName": "Hurwitz",
           "initials": "E",
           "collectiveName": null,
-          "orcid": "0000-0002-6581-7754"
+          "orcid": null
         },
         {
           "fullName": "Butzin-Dozier Z",
@@ -5230,12 +5330,12 @@
           "orcid": "0000-0003-0019-3087"
         },
         {
-          "fullName": "O'Neil ST",
-          "firstName": "Shawn T",
-          "lastName": "O'Neil",
+          "fullName": "O’Neil ST",
+          "firstName": "Shawn",
+          "lastName": "O’Neil",
           "initials": "ST",
           "collectiveName": null,
-          "orcid": "0000-0001-6220-7080"
+          "orcid": null
         },
         {
           "fullName": "Walden A",
@@ -5243,7 +5343,7 @@
           "lastName": "Walden",
           "initials": "A",
           "collectiveName": null,
-          "orcid": "0000-0002-3327-7423"
+          "orcid": null
         },
         {
           "fullName": "Holko M",
@@ -5251,49 +5351,40 @@
           "lastName": "Holko",
           "initials": "M",
           "collectiveName": null,
-          "orcid": "0000-0001-9325-4082"
+          "orcid": null
         },
         {
           "fullName": "Patel RC",
-          "firstName": "Rena C",
+          "firstName": "Rena",
           "lastName": "Patel",
           "initials": "RC",
           "collectiveName": null,
-          "orcid": "0000-0001-9893-5856"
+          "orcid": null
         },
         {
           "fullName": "Haendel MA",
-          "firstName": "Melissa A",
+          "firstName": "Melissa",
           "lastName": "Haendel",
           "initials": "MA",
           "collectiveName": null,
           "orcid": "0000-0001-9114-8737"
         }
       ],
-      "journal": "JMIR mHealth and uHealth",
-      "volume": "12",
+      "journal": null,
+      "volume": null,
       "issue": null,
-      "pageInfo": "e54622",
-      "pubYear": "2024",
-      "firstPublicationDate": "2024-05-02",
-      "electronicPublicationDate": "2024-05-02",
-      "printPublicationDate": "2024-05-01",
+      "pageInfo": null,
+      "pubYear": "2023",
+      "firstPublicationDate": "2023-10-14",
+      "electronicPublicationDate": null,
+      "printPublicationDate": null,
       "pubTypes": [
-        "Research Support, Non-U.S. Gov't",
-        "research-article",
-        "Journal Article",
-        "Research Support, N.I.H., Extramural"
+        "Preprint"
       ],
-      "publisher": null,
-      "commentCorrections": [
-        {
-          "type": "Update of",
-          "id": "37873471",
-          "source": "MED"
-        }
-      ],
-      "citedByCount": 24,
-      "isOpenAccess": "Y"
+      "publisher": "medRxiv",
+      "commentCorrections": [],
+      "citedByCount": 0,
+      "isOpenAccess": "N"
     },
     {
       "id": "PPR1008105",
@@ -5444,96 +5535,6 @@
           "source": "MED"
         }
       ],
-      "citedByCount": 0,
-      "isOpenAccess": "N"
-    },
-    {
-      "id": "PPR741678",
-      "source": "PPR",
-      "pmid": null,
-      "pmcid": null,
-      "doi": "10.1101/2023.10.13.23296965",
-      "title": "Harnessing consumer wearable digital biomarkers for individualized recognition of postpartum depression using the<i>All of Us</i>Research Program dataset",
-      "authorString": "Hurwitz E, Butzin-Dozier Z, Master H, O’Neil ST, Walden A, Holko M, Patel RC, Haendel MA.",
-      "authors": [
-        {
-          "fullName": "Hurwitz E",
-          "firstName": "Eric",
-          "lastName": "Hurwitz",
-          "initials": "E",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Butzin-Dozier Z",
-          "firstName": "Zachary",
-          "lastName": "Butzin-Dozier",
-          "initials": "Z",
-          "collectiveName": null,
-          "orcid": "0000-0001-6419-0008"
-        },
-        {
-          "fullName": "Master H",
-          "firstName": "Hiral",
-          "lastName": "Master",
-          "initials": "H",
-          "collectiveName": null,
-          "orcid": "0000-0003-0019-3087"
-        },
-        {
-          "fullName": "O’Neil ST",
-          "firstName": "Shawn",
-          "lastName": "O’Neil",
-          "initials": "ST",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Walden A",
-          "firstName": "Anita",
-          "lastName": "Walden",
-          "initials": "A",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Holko M",
-          "firstName": "Michelle",
-          "lastName": "Holko",
-          "initials": "M",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Patel RC",
-          "firstName": "Rena",
-          "lastName": "Patel",
-          "initials": "RC",
-          "collectiveName": null,
-          "orcid": null
-        },
-        {
-          "fullName": "Haendel MA",
-          "firstName": "Melissa",
-          "lastName": "Haendel",
-          "initials": "MA",
-          "collectiveName": null,
-          "orcid": "0000-0001-9114-8737"
-        }
-      ],
-      "journal": null,
-      "volume": null,
-      "issue": null,
-      "pageInfo": null,
-      "pubYear": "2023",
-      "firstPublicationDate": "2023-10-14",
-      "electronicPublicationDate": null,
-      "printPublicationDate": null,
-      "pubTypes": [
-        "Preprint"
-      ],
-      "publisher": "medRxiv",
-      "commentCorrections": [],
       "citedByCount": 0,
       "isOpenAccess": "N"
     },
