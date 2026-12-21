@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T11:10:39Z",
+  "generated": "2026-12-21T21:56:39Z",
   "works_count": 41,
-  "cited_by_count": 400,
+  "cited_by_count": 408,
   "h_index": 11,
   "i10_index": 11,
   "counts_by_year": [
@@ -78,7 +78,7 @@
     {
       "year": 2024,
       "works_count": 6,
-      "cited_by_count": 23
+      "cited_by_count": 25
     },
     {
       "year": 2025,
@@ -88,7 +88,7 @@
     {
       "year": 2026,
       "works_count": 15,
-      "cited_by_count": 141
+      "cited_by_count": 147
     }
   ],
   "by_year_role": [
@@ -252,7 +252,7 @@
     {
       "year": 2024,
       "works_count": 12,
-      "cited_by_count": 23
+      "cited_by_count": 25
     },
     {
       "year": 2025,
@@ -262,7 +262,7 @@
     {
       "year": 2026,
       "works_count": 18,
-      "cited_by_count": 141
+      "cited_by_count": 147
     }
   ],
   "adjusted_for_hidden": false,

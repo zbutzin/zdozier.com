@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T11:10:39Z",
+  "generated": "2026-12-21T21:56:39Z",
   "works": [
     {
       "id": "manual:wiley-environmental-health-nursing-chapter",
@@ -2439,7 +2439,7 @@
       "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2026/03/06/2026.03.06.26347799.full.pdf",
       "pmid": "41867235",
       "pmcid": "PMC13004077",
-      "cited_by": 3,
+      "cited_by": 4,
       "versions": [],
       "topics": [
         "digital-health"
@@ -3539,7 +3539,7 @@
       "oa_url": null,
       "pmid": "40644699",
       "pmcid": "PMC12299939",
-      "cited_by": 3,
+      "cited_by": 4,
       "versions": [
         {
           "doi": "10.2196/preprints.68143",
@@ -3687,7 +3687,7 @@
       "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2025/06/08/2025.06.06.25329168.full.pdf",
       "pmid": "40502605",
       "pmcid": "PMC12155030",
-      "cited_by": 4,
+      "cited_by": 5,
       "versions": [],
       "topics": [
         "causal-ml",
@@ -4662,7 +4662,7 @@
       "oa_url": "https://drc.bmj.com/content/13/1/e004536.full.pdf",
       "pmid": "39904520",
       "pmcid": "PMC11795369",
-      "cited_by": 14,
+      "cited_by": 15,
       "versions": [],
       "topics": [
         "covid"
@@ -6238,7 +6238,7 @@
       "oa_url": "https://mhealth.jmir.org/2024/1/e54622/PDF",
       "pmid": "38696234",
       "pmcid": "PMC11099816",
-      "cited_by": 47,
+      "cited_by": 49,
       "versions": [
         {
           "doi": "10.1101/2023.10.13.23296965",
@@ -7337,7 +7337,7 @@
       "oa_url": "https://www.mdpi.com/2079-6382/10/1/2/pdf?version=1608805768",
       "pmid": "33374513",
       "pmcid": "PMC7822171",
-      "cited_by": 13,
+      "cited_by": 14,
       "versions": [],
       "topics": [
         "hiv-id"
@@ -7417,7 +7417,7 @@
       "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3213033/pdf/nihms333504.pdf",
       "pmid": "20439794",
       "pmcid": "PMC3213033",
-      "cited_by": 166,
+      "cited_by": 167,
       "versions": [],
       "topics": [
         "child-health"
