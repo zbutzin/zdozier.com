@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T21:56:39Z",
+  "generated": "2026-12-28T23:39:10Z",
   "works": [
     {
       "id": "manual:wiley-environmental-health-nursing-chapter",
@@ -148,6 +148,167 @@
       "first_seen": "2026-10-09",
       "alt_ids": [],
       "openalex_id": null
+    },
+    {
+      "id": "10.1002/art.70361",
+      "doi": "10.1002/art.70361",
+      "title": "Higher Risk of Long COVID Among Patients With Autoimmune Rheumatic Diseases and Immunomodulatory Therapy: A Retrospective Cohort Analysis of National US Data",
+      "authors": [
+        {
+          "given": "Namrata",
+          "family": "Singh",
+          "name": "Namrata Singh",
+          "is_me": false,
+          "is_group": false,
+          "orcid": "0000-0001-7149-363X",
+          "suffix": null,
+          "apa": "Singh, N."
+        },
+        {
+          "given": "A. Jerrod",
+          "family": "Anzalone",
+          "name": "A. Jerrod Anzalone",
+          "is_me": false,
+          "is_group": false,
+          "orcid": "0000-0002-3212-7845",
+          "suffix": null,
+          "apa": "Anzalone, A. J."
+        },
+        {
+          "given": "Holland",
+          "family": "Stevenson",
+          "name": "Holland Stevenson",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Stevenson, H."
+        },
+        {
+          "given": "Londyn",
+          "family": "Robinson",
+          "name": "Londyn Robinson",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Robinson, L."
+        },
+        {
+          "given": "Lesley E.",
+          "family": "Jackson",
+          "name": "Lesley E. Jackson",
+          "is_me": false,
+          "is_group": false,
+          "orcid": "0000-0002-9373-7620",
+          "suffix": null,
+          "apa": "Jackson, L. E."
+        },
+        {
+          "given": "Sandra E.",
+          "family": "Safo",
+          "name": "Sandra E. Safo",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Safo, S. E."
+        },
+        {
+          "given": "Zachary",
+          "family": "Butzin-Dozier",
+          "name": "Zachary Butzin-Dozier",
+          "is_me": true,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Butzin-Dozier, Z."
+        },
+        {
+          "given": "Kaleb",
+          "family": "Michaud",
+          "name": "Kaleb Michaud",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Michaud, K."
+        },
+        {
+          "given": "Maria I.",
+          "family": "Danila",
+          "name": "Maria I. Danila",
+          "is_me": false,
+          "is_group": false,
+          "orcid": "0000-0001-9246-6200",
+          "suffix": null,
+          "apa": "Danila, M. I."
+        },
+        {
+          "given": "Jasvinder A.",
+          "family": "Singh",
+          "name": "Jasvinder A. Singh",
+          "is_me": false,
+          "is_group": false,
+          "orcid": "0000-0003-3485-0006",
+          "suffix": null,
+          "apa": "Singh, J. A."
+        },
+        {
+          "given": "Rena C.",
+          "family": "Patel",
+          "name": "Rena C. Patel",
+          "is_me": false,
+          "is_group": false,
+          "orcid": null,
+          "suffix": null,
+          "apa": "Patel, R. C."
+        },
+        {
+          "given": null,
+          "family": null,
+          "name": "the National Clinical Cohort Collaborative Consortium",
+          "is_me": false,
+          "is_group": true,
+          "orcid": null,
+          "suffix": null,
+          "apa": "the National Clinical Cohort Collaborative Consortium"
+        }
+      ],
+      "author_count": 12,
+      "my_position": 7,
+      "role": "coauthor",
+      "year": 2026,
+      "date": "2026-11-25",
+      "venue": "Arthritis & Rheumatology",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "type": "article",
+      "status": "published",
+      "status_note": null,
+      "url": "https://doi.org/10.1002/art.70361",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/art.70361",
+      "pmid": "42870675",
+      "pmcid": null,
+      "cited_by": 0,
+      "versions": [],
+      "topics": [
+        "covid"
+      ],
+      "contribution": "I provided subject-area and methodologic expertise regarding Long COVID, causal inference, and N3C. I provided feedback on the study design, and I gave written feedback on the manuscript draft.",
+      "featured": false,
+      "code_url": null,
+      "sources": [
+        "openalex",
+        "crossref",
+        "europepmc"
+      ],
+      "first_seen": "2026-10-09",
+      "alt_ids": [
+        "manual:singh-arthritis-rheumatology"
+      ],
+      "openalex_id": "W7221831451"
     },
     {
       "id": "10.1111/dom.71502",
@@ -705,167 +866,6 @@
       "first_seen": "2026-10-09",
       "alt_ids": [],
       "openalex_id": "W7165812738"
-    },
-    {
-      "id": "10.1002/art.70361",
-      "doi": "10.1002/art.70361",
-      "title": "Higher risk of Long COVID among patients with autoimmune rheumatic diseases and immunomodulatory therapy: a retrospective cohort analysis of national US data",
-      "authors": [
-        {
-          "given": "Namrata",
-          "family": "Singh",
-          "name": "Namrata Singh",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0000-0001-7149-363X",
-          "suffix": null,
-          "apa": "Singh, N."
-        },
-        {
-          "given": "A. Jerrod",
-          "family": "Anzalone",
-          "name": "A. Jerrod Anzalone",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0000-0002-3212-7845",
-          "suffix": null,
-          "apa": "Anzalone, A. J."
-        },
-        {
-          "given": "Holland",
-          "family": "Stevenson",
-          "name": "Holland Stevenson",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Stevenson, H."
-        },
-        {
-          "given": "Londyn",
-          "family": "Robinson",
-          "name": "Londyn Robinson",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Robinson, L."
-        },
-        {
-          "given": "Lesley E.",
-          "family": "Jackson",
-          "name": "Lesley E. Jackson",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0000-0002-9373-7620",
-          "suffix": null,
-          "apa": "Jackson, L. E."
-        },
-        {
-          "given": "Sandra E.",
-          "family": "Safo",
-          "name": "Sandra E. Safo",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Safo, S. E."
-        },
-        {
-          "given": "Zachary",
-          "family": "Butzin-Dozier",
-          "name": "Zachary Butzin-Dozier",
-          "is_me": true,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Butzin-Dozier, Z."
-        },
-        {
-          "given": "Kaleb",
-          "family": "Michaud",
-          "name": "Kaleb Michaud",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Michaud, K."
-        },
-        {
-          "given": "Maria I.",
-          "family": "Danila",
-          "name": "Maria I. Danila",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0000-0001-9246-6200",
-          "suffix": null,
-          "apa": "Danila, M. I."
-        },
-        {
-          "given": "Jasvinder A.",
-          "family": "Singh",
-          "name": "Jasvinder A. Singh",
-          "is_me": false,
-          "is_group": false,
-          "orcid": "0000-0003-3485-0006",
-          "suffix": null,
-          "apa": "Singh, J. A."
-        },
-        {
-          "given": "Rena C.",
-          "family": "Patel",
-          "name": "Rena C. Patel",
-          "is_me": false,
-          "is_group": false,
-          "orcid": null,
-          "suffix": null,
-          "apa": "Patel, R. C."
-        },
-        {
-          "given": null,
-          "family": null,
-          "name": "the National Clinical Cohort Collaborative (N3C) Consortium",
-          "is_me": false,
-          "is_group": true,
-          "orcid": null,
-          "suffix": null,
-          "apa": "the National Clinical Cohort Collaborative (N3C) Consortium"
-        }
-      ],
-      "author_count": 12,
-      "my_position": 7,
-      "role": "coauthor",
-      "year": 2026,
-      "date": "2026-10-14",
-      "venue": "Arthritis & Rheumatology",
-      "volume": null,
-      "issue": null,
-      "pages": null,
-      "type": "article",
-      "status": "published",
-      "status_note": null,
-      "url": "https://doi.org/10.1002/art.70361",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/art.70361",
-      "pmid": "42870675",
-      "pmcid": null,
-      "cited_by": 0,
-      "versions": [],
-      "topics": [
-        "covid"
-      ],
-      "contribution": "I provided subject-area and methodologic expertise regarding Long COVID, causal inference, and N3C. I provided feedback on the study design, and I gave written feedback on the manuscript draft.",
-      "featured": false,
-      "code_url": null,
-      "sources": [
-        "openalex",
-        "crossref",
-        "europepmc"
-      ],
-      "first_seen": "2026-10-09",
-      "alt_ids": [
-        "manual:singh-arthritis-rheumatology"
-      ],
-      "openalex_id": "W7221831451"
     },
     {
       "id": "10.1093/ofid/ofag560",
@@ -5193,7 +5193,7 @@
       "oa_url": "https://www.nature.com/articles/s41467-024-55801-x.pdf",
       "pmid": "39788996",
       "pmcid": "PMC11718192",
-      "cited_by": 15,
+      "cited_by": 16,
       "versions": [
         {
           "doi": "10.1101/2024.05.10.24307069",
@@ -6238,7 +6238,7 @@
       "oa_url": "https://mhealth.jmir.org/2024/1/e54622/PDF",
       "pmid": "38696234",
       "pmcid": "PMC11099816",
-      "cited_by": 49,
+      "cited_by": 50,
       "versions": [
         {
           "doi": "10.1101/2023.10.13.23296965",

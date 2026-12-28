@@ -1,13 +1,13 @@
 {
   "source": "openalex",
-  "fetched_at": "2026-12-21T21:56:26Z",
+  "fetched_at": "2026-12-28T23:38:59Z",
   "filter": "author.orcid:0000-0001-6419-0008",
   "author": {
     "id": "A5080035458",
     "display_name": "Zachary Butzin-Dozier",
     "orcid": "0000-0001-6419-0008",
     "works_count": 88,
-    "cited_by_count": 408,
+    "cited_by_count": 410,
     "summary_stats": {
       "2yr_mean_citedness": 2.6153846153846154,
       "h_index": 11,
@@ -108,10 +108,10 @@
         "year": 2026,
         "works_count": 18,
         "oa_works_count": 16,
-        "cited_by_count": 147
+        "cited_by_count": 149
       }
     ],
-    "updated_date": "2026-12-20T08:01:34"
+    "updated_date": "2026-12-28T07:31:31"
   },
   "works": [
     {
@@ -446,11 +446,11 @@
           "orcid": "0000-0001-9114-8737"
         }
       ],
-      "cited_by_count": 49,
+      "cited_by_count": 50,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 31
+          "cited_by_count": 32
         },
         {
           "year": 2025,
@@ -725,7 +725,7 @@
         {
           "position": "middle",
           "author_id": "A5102899942",
-          "display_name": "Amit K. Saha",
+          "display_name": "Amit Kumar Saha",
           "raw_author_name": "Amit Saha",
           "orcid": "0000-0002-3542-4319"
         },
@@ -1004,10 +1004,10 @@
         },
         {
           "position": "middle",
-          "author_id": "A5135104720",
-          "display_name": "Hemalkumar Mehta",
+          "author_id": "A5007145512",
+          "display_name": "Hemalkumar B. Mehta",
           "raw_author_name": "Hemalkumar Mehta",
-          "orcid": null
+          "orcid": "0000-0001-9134-6370"
         },
         {
           "position": "middle",
@@ -1067,10 +1067,10 @@
         },
         {
           "position": "middle",
-          "author_id": "A5086879030",
-          "display_name": "J M Gagnier",
+          "author_id": "A5070094081",
+          "display_name": "Joel Joseph Gagnier",
           "raw_author_name": "Joel Gagnier",
-          "orcid": null
+          "orcid": "0000-0002-3162-3935"
         },
         {
           "position": "middle",
@@ -1222,7 +1222,7 @@
         {
           "position": "middle",
           "author_id": "A5081652597",
-          "display_name": "Lili Portilla",
+          "display_name": "Lili M. Portilla",
           "raw_author_name": "Lili Portilla",
           "orcid": null
         },
@@ -1972,11 +1972,11 @@
           "orcid": "0000-0002-3877-3469"
         }
       ],
-      "cited_by_count": 15,
+      "cited_by_count": 16,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 12
+          "cited_by_count": 13
         },
         {
           "year": 2025,
@@ -1997,7 +1997,7 @@
       "doi": "10.1136/bmjdrc-2024-004536",
       "title": "Association of glycemic control with Long COVID in patients with type 2 diabetes: findings from the National COVID Cohort Collaborative (N3C)",
       "publication_year": 2025,
-      "publication_date": "2025-02-01",
+      "publication_date": "2025-02-04",
       "type": "article",
       "pmid": "https://pubmed.ncbi.nlm.nih.gov/39904520",
       "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11795369",
@@ -4068,10 +4068,10 @@
         },
         {
           "position": "middle",
-          "author_id": null,
+          "author_id": "A5011032655",
           "display_name": "Yuanfang Guan",
           "raw_author_name": "Yuanfang Guan",
-          "orcid": null
+          "orcid": "0000-0001-8275-2852"
         },
         {
           "position": "middle",
@@ -4749,10 +4749,10 @@
         },
         {
           "position": "middle",
-          "author_id": "A5014160871",
-          "display_name": "Martin Baca",
+          "author_id": "A5046747547",
+          "display_name": "Martin Bača",
           "raw_author_name": "Martin Baca",
-          "orcid": "0009-0004-4392-4120"
+          "orcid": "0000-0002-5758-0347"
         },
         {
           "position": "middle",
@@ -6316,10 +6316,10 @@
         },
         {
           "position": "middle",
-          "author_id": null,
-          "display_name": "Mahbubur Rahman",
+          "author_id": "A5089705081",
+          "display_name": "Mahbubur M. Rahman",
           "raw_author_name": "Mahbubur Rahman",
-          "orcid": null
+          "orcid": "0000-0003-0520-2683"
         },
         {
           "position": "middle",
@@ -6833,7 +6833,7 @@
         "pdf_url": null,
         "is_oa": false,
         "version": "submittedVersion",
-        "source": "OSF Preprints (OSF Preprints)",
+        "source": "Open Science Framework",
         "source_type": "repository"
       },
       "best_oa_location": null,
@@ -6845,7 +6845,7 @@
           "pdf_url": null,
           "is_oa": false,
           "version": "submittedVersion",
-          "source": "OSF Preprints (OSF Preprints)",
+          "source": "Open Science Framework",
           "source_type": "repository"
         }
       ],
@@ -6920,7 +6920,7 @@
         "pdf_url": null,
         "is_oa": false,
         "version": "submittedVersion",
-        "source": "OSF Preprints (OSF Preprints)",
+        "source": "Open Science Framework",
         "source_type": "repository"
       },
       "best_oa_location": null,
@@ -6932,7 +6932,7 @@
           "pdf_url": null,
           "is_oa": false,
           "version": "submittedVersion",
-          "source": "OSF Preprints (OSF Preprints)",
+          "source": "Open Science Framework",
           "source_type": "repository"
         }
       ],
@@ -6993,7 +6993,7 @@
         "pdf_url": null,
         "is_oa": false,
         "version": "submittedVersion",
-        "source": "OSF Preprints (OSF Preprints)",
+        "source": "Open Science Framework",
         "source_type": "repository"
       },
       "best_oa_location": null,
@@ -7005,7 +7005,7 @@
           "pdf_url": null,
           "is_oa": false,
           "version": "submittedVersion",
-          "source": "OSF Preprints (OSF Preprints)",
+          "source": "Open Science Framework",
           "source_type": "repository"
         }
       ],
@@ -7073,7 +7073,7 @@
         "pdf_url": null,
         "is_oa": false,
         "version": "submittedVersion",
-        "source": "OSF Preprints (OSF Preprints)",
+        "source": "Open Science Framework",
         "source_type": "repository"
       },
       "best_oa_location": null,
@@ -7085,7 +7085,7 @@
           "pdf_url": null,
           "is_oa": false,
           "version": "submittedVersion",
-          "source": "OSF Preprints (OSF Preprints)",
+          "source": "Open Science Framework",
           "source_type": "repository"
         }
       ],
@@ -7146,7 +7146,7 @@
         "pdf_url": null,
         "is_oa": false,
         "version": "submittedVersion",
-        "source": "OSF Preprints (OSF Preprints)",
+        "source": "Open Science Framework",
         "source_type": "repository"
       },
       "best_oa_location": null,
@@ -7158,7 +7158,7 @@
           "pdf_url": null,
           "is_oa": false,
           "version": "submittedVersion",
-          "source": "OSF Preprints (OSF Preprints)",
+          "source": "Open Science Framework",
           "source_type": "repository"
         }
       ],
@@ -7233,7 +7233,7 @@
         "pdf_url": null,
         "is_oa": false,
         "version": "submittedVersion",
-        "source": "OSF Preprints (OSF Preprints)",
+        "source": "Open Science Framework",
         "source_type": "repository"
       },
       "best_oa_location": null,
@@ -7245,7 +7245,7 @@
           "pdf_url": null,
           "is_oa": false,
           "version": "submittedVersion",
-          "source": "OSF Preprints (OSF Preprints)",
+          "source": "Open Science Framework",
           "source_type": "repository"
         }
       ],
@@ -7303,7 +7303,7 @@
       "title": "Optimized Impact of Water, Sanitation, Hygiene, and Nutrition Interventions on Child Growth by Environmental Enteric Dysfunction and Pathogen Status for Young Children in Bangladesh",
       "publication_year": 2024,
       "publication_date": "2024-03-21",
-      "type": "preprint",
+      "type": "other",
       "pmid": null,
       "pmcid": null,
       "primary_location": {
@@ -7313,7 +7313,7 @@
         "pdf_url": null,
         "is_oa": false,
         "version": "submittedVersion",
-        "source": "OSF Preprints (OSF Preprints)",
+        "source": "Open Science Framework",
         "source_type": "repository"
       },
       "best_oa_location": null,
@@ -7325,7 +7325,7 @@
           "pdf_url": null,
           "is_oa": false,
           "version": "submittedVersion",
-          "source": "OSF Preprints (OSF Preprints)",
+          "source": "Open Science Framework",
           "source_type": "repository"
         }
       ],
@@ -7379,7 +7379,7 @@
         "pdf_url": null,
         "is_oa": false,
         "version": "submittedVersion",
-        "source": "OSF Preprints (OSF Preprints)",
+        "source": "Open Science Framework",
         "source_type": "repository"
       },
       "best_oa_location": null,
@@ -7391,7 +7391,7 @@
           "pdf_url": null,
           "is_oa": false,
           "version": "submittedVersion",
-          "source": "OSF Preprints (OSF Preprints)",
+          "source": "Open Science Framework",
           "source_type": "repository"
         }
       ],
@@ -7445,7 +7445,7 @@
         "pdf_url": null,
         "is_oa": false,
         "version": "submittedVersion",
-        "source": "OSF Preprints (OSF Preprints)",
+        "source": "Open Science Framework",
         "source_type": "repository"
       },
       "best_oa_location": null,
@@ -7457,7 +7457,7 @@
           "pdf_url": null,
           "is_oa": false,
           "version": "submittedVersion",
-          "source": "OSF Preprints (OSF Preprints)",
+          "source": "Open Science Framework",
           "source_type": "repository"
         }
       ],
@@ -7511,7 +7511,7 @@
         "pdf_url": null,
         "is_oa": false,
         "version": "submittedVersion",
-        "source": "OSF Preprints (OSF Preprints)",
+        "source": "Open Science Framework",
         "source_type": "repository"
       },
       "best_oa_location": null,
@@ -7523,7 +7523,7 @@
           "pdf_url": null,
           "is_oa": false,
           "version": "submittedVersion",
-          "source": "OSF Preprints (OSF Preprints)",
+          "source": "Open Science Framework",
           "source_type": "repository"
         }
       ],
@@ -7916,7 +7916,7 @@
         {
           "position": "last",
           "author_id": "A5002162760",
-          "display_name": "B. Sines",
+          "display_name": "Benjamin J. Sines",
           "raw_author_name": "Benjamin Sines",
           "orcid": "0000-0001-5606-0238"
         }
@@ -8037,7 +8037,7 @@
         "pdf_url": null,
         "is_oa": false,
         "version": "submittedVersion",
-        "source": "OSF Preprints (OSF Preprints)",
+        "source": "Open Science Framework",
         "source_type": "repository"
       },
       "best_oa_location": null,
@@ -8049,7 +8049,7 @@
           "pdf_url": null,
           "is_oa": false,
           "version": "submittedVersion",
-          "source": "OSF Preprints (OSF Preprints)",
+          "source": "Open Science Framework",
           "source_type": "repository"
         }
       ],
@@ -8576,7 +8576,7 @@
         "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/dom.71502",
         "is_oa": true,
         "version": "publishedVersion",
-        "source": "Diabetes Obesity and Metabolism",
+        "source": "Diabetes, Obesity and Metabolism",
         "source_type": "journal"
       },
       "best_oa_location": {
@@ -8586,7 +8586,7 @@
         "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/dom.71502",
         "is_oa": true,
         "version": "publishedVersion",
-        "source": "Diabetes Obesity and Metabolism",
+        "source": "Diabetes, Obesity and Metabolism",
         "source_type": "journal"
       },
       "locations": [
@@ -8597,7 +8597,7 @@
           "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/dom.71502",
           "is_oa": true,
           "version": "publishedVersion",
-          "source": "Diabetes Obesity and Metabolism",
+          "source": "Diabetes, Obesity and Metabolism",
           "source_type": "journal"
         },
         {
@@ -9743,7 +9743,7 @@
           "author_id": "A5100765371",
           "display_name": "Jin Ge",
           "raw_author_name": "Jin Ge",
-          "orcid": "0000-0003-1574-1525"
+          "orcid": "0009-0007-9818-1717"
         },
         {
           "position": "middle",
@@ -9811,7 +9811,7 @@
         {
           "position": "middle",
           "author_id": "A5063071187",
-          "display_name": "Katie R. Bradwell",
+          "display_name": "Katie Rebecca Bradwell",
           "raw_author_name": "Katie Rebecca Bradwell",
           "orcid": "0000-0002-9730-1808"
         },
@@ -9881,7 +9881,7 @@
         {
           "position": "middle",
           "author_id": "A5081652597",
-          "display_name": "Lili Portilla",
+          "display_name": "Lili M. Portilla",
           "raw_author_name": "Lili M Portilla",
           "orcid": null
         },
@@ -10173,10 +10173,10 @@
         },
         {
           "position": "middle",
-          "author_id": "A5160978938",
-          "display_name": "Carolyn Bramante",
+          "author_id": "A5009702241",
+          "display_name": "Carolyn T. Bramante",
           "raw_author_name": "Carolyn Bramante",
-          "orcid": null
+          "orcid": "0000-0001-5858-2080"
         },
         {
           "position": "middle",
@@ -10201,10 +10201,10 @@
         },
         {
           "position": "middle",
-          "author_id": "A5160925462",
+          "author_id": "A5043069598",
           "display_name": "Til Stürmer",
           "raw_author_name": "Til Stürmer",
-          "orcid": null
+          "orcid": "0000-0002-9204-7177"
         },
         {
           "position": "middle",
@@ -10483,10 +10483,10 @@
         },
         {
           "position": "middle",
-          "author_id": "A5160978938",
-          "display_name": "Carolyn Bramante",
+          "author_id": "A5009702241",
+          "display_name": "Carolyn T. Bramante",
           "raw_author_name": "Carolyn Bramante",
-          "orcid": null
+          "orcid": "0000-0001-5858-2080"
         },
         {
           "position": "middle",
@@ -10511,10 +10511,10 @@
         },
         {
           "position": "middle",
-          "author_id": "A5160925462",
+          "author_id": "A5043069598",
           "display_name": "Til Stürmer",
           "raw_author_name": "Til Stürmer",
-          "orcid": null
+          "orcid": "0000-0002-9204-7177"
         },
         {
           "position": "middle",

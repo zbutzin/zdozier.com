@@ -1,13 +1,13 @@
 {
-  "started": "2026-12-21T21:56:25Z",
-  "finished": "2026-12-21T21:56:38Z",
+  "started": "2026-12-28T23:38:58Z",
+  "finished": "2026-12-28T23:39:10Z",
   "sources": {
     "orcid": {
       "ok": true,
       "count": 46,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-21T21:56:25Z",
+      "fetched_at": "2026-12-28T23:38:58Z",
       "requests": 3
     },
     "openalex": {
@@ -15,7 +15,7 @@
       "count": 54,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-21T21:56:26Z",
+      "fetched_at": "2026-12-28T23:38:59Z",
       "requests": 2
     },
     "europepmc": {
@@ -23,7 +23,7 @@
       "count": 46,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-21T21:56:27Z",
+      "fetched_at": "2026-12-28T23:39:00Z",
       "requests": 1
     },
     "crossref": {
@@ -31,15 +31,15 @@
       "count": 34,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-21T21:56:29Z",
-      "requests": 2
+      "fetched_at": "2026-12-28T23:39:02Z",
+      "requests": 7
     },
     "reporter": {
       "ok": true,
       "count": 1,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-21T21:56:34Z",
+      "fetched_at": "2026-12-28T23:39:05Z",
       "requests": 4
     },
     "github": {
@@ -47,7 +47,7 @@
       "count": 7,
       "error": null,
       "used_cache": false,
-      "fetched_at": "2026-12-21T21:56:38Z",
+      "fetched_at": "2026-12-28T23:39:10Z",
       "requests": 1
     }
   }

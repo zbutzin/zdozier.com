@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21T21:56:39Z",
+  "generated": "2026-12-28T23:39:10Z",
   "works_count": 41,
-  "cited_by_count": 408,
+  "cited_by_count": 410,
   "h_index": 11,
   "i10_index": 11,
   "counts_by_year": [
@@ -88,7 +88,7 @@
     {
       "year": 2026,
       "works_count": 15,
-      "cited_by_count": 147
+      "cited_by_count": 149
     }
   ],
   "by_year_role": [
@@ -262,7 +262,7 @@
     {
       "year": 2026,
       "works_count": 18,
-      "cited_by_count": 147
+      "cited_by_count": 149
     }
   ],
   "adjusted_for_hidden": false,
